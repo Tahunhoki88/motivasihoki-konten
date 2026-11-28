@@ -1,0 +1,78 @@
+{
+ "seed": 7,
+ "hook": "Ada satu bintang yang hampir padam tahun ini.",
+ "scenes": [
+  {
+   "bg": "night",
+   "mood": "sad",
+   "action": "idle",
+   "text": "Namanya Bintang. Tahun ini, cahayanya makin redup.",
+   "accent": [
+    "redup."
+   ],
+   "say": "Namanya Bintang. Tahun ini, cahayanya makin redup.",
+   "dur": 4.33
+  },
+  {
+   "bg": "rain",
+   "mood": "sad",
+   "action": "fall",
+   "text": "Dia sudah berusaha bersinar. Tapi semuanya terasa gelap.",
+   "accent": [
+    "gelap."
+   ],
+   "say": "Dia sudah berusaha bersinar. Tapi, semuanya terasa gelap.",
+   "dur": 4.66
+  },
+  {
+   "bg": "hill",
+   "mood": "determined",
+   "action": "walk",
+   "text": "Lalu dia sadar: tidak perlu langsung terang. Cukup sedikit, setiap hari.",
+   "accent": [
+    "sedikit,",
+    "setiap",
+    "hari."
+   ],
+   "say": "Lalu dia sadar. Dia tidak perlu langsung terang. Cukup bersinar sedikit, setiap hari.",
+   "dur": 6.74
+  },
+  {
+   "bg": "dawn",
+   "mood": "happy",
+   "action": "rise",
+   "friends": 4,
+   "text": "Pelan-pelan cahayanya kembali. Dan bintang lain ikut menyala.",
+   "accent": [
+    "kembali."
+   ],
+   "say": "Pelan pelan, cahayanya kembali. Dan bintang lain, ikut menyala.",
+   "dur": 5.26
+  },
+  {
+   "bg": "sunrise",
+   "mood": "happy",
+   "action": "shine",
+   "friends": 6,
+   "text": "Kalau kamu sedang redup, ini belum akhir ceritamu.",
+   "accent": [
+    "belum",
+    "akhir",
+    "ceritamu."
+   ],
+   "say": "Kalau kamu sedang redup, ini belum akhir ceritamu.",
+   "dur": 4.03
+  },
+  {
+   "bg": "sunrise",
+   "mood": "happy",
+   "action": "jump",
+   "text": "Kirim ke temanmu yang sedang redup.",
+   "accent": [
+    "temanmu"
+   ],
+   "say": "Kirim video ini, ke temanmu yang sedang redup.",
+   "dur": 3.49
+  }
+ ]
+}
