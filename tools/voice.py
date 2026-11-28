@@ -35,9 +35,17 @@ def ensure_model():
 
 
 def say(text, out):
-    subprocess.run([sys.executable, "-m", "piper", "-m", MODEL, "-f", out,
-                    "--length-scale", "0.88", "--sentence-silence", "0.08"],
+    raw = out + ".raw.wav"
+    subprocess.run([sys.executable, "-m", "piper", "-m", MODEL, "-f", raw,
+                    "--length-scale", "0.95", "--noise-scale", "0.8", "--noise-w-scale", "0.95",
+                    "--sentence-silence", "0.22"],
                    input=text.encode(), check=True, capture_output=True)
+    # gaya "pencerita": nada sedikit lebih rendah & hangat, gema ruang tipis
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
+                    "asetrate=22050*0.94,aresample=22050,atempo=1.0638,"
+                    "bass=g=4:f=160,equalizer=f=3000:t=q:w=1:g=2,treble=g=-3:f=8000,"
+                    "aecho=0.8:0.6:35|60:0.10|0.06,acompressor=threshold=0.1:ratio=3",
+                    "-ar", "22050", "-ac", "1", out], check=True)
     with wave.open(out) as w:
         sr = w.getframerate()
         data = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32)
@@ -55,7 +63,7 @@ def main(spec_in, spec_out, wav_out):
     tmpd = tempfile.mkdtemp()
     pieces = []
     for i, sc in enumerate(spec["scenes"]):
-        text = sc.get("say")
+        text = sc.get("say") or sc.get("text")
         if not text:
             text = " ".join(sc["lines"])
             if sc.get("num"):
