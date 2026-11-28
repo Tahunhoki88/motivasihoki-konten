@@ -1,0 +1,109 @@
+{
+ "seed": 3,
+ "hook": "GAJI 5 JUTA, KOK SELALU HABIS?",
+ "scenes": [
+  {
+   "lines": [
+    {
+     "t": "Gaji  = Rp5.000.000"
+    },
+    {
+     "t": "Tgl 20 sudah habis?",
+     "color": "red",
+     "circle": "habis?"
+    }
+   ],
+   "say": "Gaji lima juta, tapi tanggal dua puluh sudah habis? Ayo hitung bareng Bintang.",
+   "mood": "surprised",
+   "dur": 6.5
+  },
+  {
+   "lines": [
+    {
+     "t": "Aturan 50/30/20",
+     "size": 100,
+     "underline": true
+    },
+    {
+     "t": "50% Kebutuhan",
+     "color": "black"
+    },
+    {
+     "t": "= Rp2.500.000",
+     "circle": "Rp2.500.000"
+    }
+   ],
+   "say": "Pakai aturan lima puluh, tiga puluh, dua puluh. Lima puluh persen untuk kebutuhan. Dua setengah juta.",
+   "mood": "neutral",
+   "dur": 8.3
+  },
+  {
+   "keep": true,
+   "lines": [
+    {
+     "t": "30% Keinginan",
+     "color": "black"
+    },
+    {
+     "t": "= Rp1.500.000"
+    }
+   ],
+   "say": "Tiga puluh persen untuk keinginan. Satu setengah juta.",
+   "mood": "happy",
+   "dur": 4.63
+  },
+  {
+   "keep": true,
+   "lines": [
+    {
+     "t": "20% Tabungan",
+     "color": "green"
+    },
+    {
+     "t": "= Rp1.000.000",
+     "color": "green",
+     "circle": "Rp1.000.000"
+    }
+   ],
+   "say": "Dua puluh persen, langsung ditabung di awal bulan. Satu juta.",
+   "mood": "determined",
+   "dur": 5.49
+  },
+  {
+   "lines": [
+    {
+     "t": "Rp1.000.000 x 12 bulan"
+    },
+    {
+     "t": "= Rp12.000.000",
+     "color": "red",
+     "circle": "Rp12.000.000"
+    },
+    {
+     "t": "dalam 1 tahun!",
+     "underline": true
+    }
+   ],
+   "say": "Satu juta kali dua belas bulan. Dua belas juta setahun!",
+   "mood": "surprised",
+   "dur": 4.98
+  },
+  {
+   "lines": [
+    {
+     "t": "Tabung DULU,",
+     "size": 110,
+     "color": "red"
+    },
+    {
+     "t": "baru belanja.",
+     "size": 110,
+     "underline": true
+    }
+   ],
+   "say": "Ingat, tabung dulu, baru belanja. Kirim ke temanmu yang selalu bokek di tanggal tua.",
+   "mood": "happy",
+   "dur": 5.87
+  }
+ ]
+}

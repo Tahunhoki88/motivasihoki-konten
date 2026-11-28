@@ -26,6 +26,18 @@ setiap kali analisis performa menemukan pola baru. Riset awal: 28 November 2026.
 - Bahasa: santai, hangat, sedikit gaul yang umum (boleh "capek", "overthinking", "healing"), hindari slang yang cepat basi atau tidak jelas artinya.
 - Hindari: politik, isu SARA, berita duka/bencana, olahraga/tokoh nyata, merek, lagu/tokoh milik orang lain.
 
+## 2b. Pilar konten "Catatan Bintang" (ditambahkan 28 Nov 2026)
+Terinspirasi Reels edukasi bisnis yang sangat ramai di Facebook (12,5 rb like, 1,2 rb share): masalah relatable
+→ hitung-hitungan sederhana di kertas → angka penting dilingkari → subtitle karaoke tebal → narasi.
+Kekuatannya: **nilai praktis yang bisa langsung dipakai** + angka konkret (orang menyimpan & mengirim ke teman).
+- Dibuat dengan tools/explainer.py (tulisan tangan di buku bergaris, pena bergerak, lingkaran merah, Bintang di pojok).
+- Topik: keuangan pribadi sederhana (aturan 50/30/20, dana darurat, tanggal tua, nabung kecil-kecilan, cicilan vs tabungan),
+  produktivitas (aturan 2 menit, 1% lebih baik tiap hari = 37x setahun, jam tidur), kebiasaan (menghitung waktu scroll per tahun),
+  usaha kecil (harga jual, margin, titik impas) — semuanya dikaitkan dengan "hoki = kesiapan".
+- Angka harus benar dan dihitung ulang dengan Python sebelum dipakai. Sajikan sebagai panduan umum, bukan saran
+  investasi; tidak menyebut produk keuangan, merek, saham, kripto, atau pinjaman.
+- Hook berupa pertanyaan masalah ("Gaji 5 juta, kok selalu habis?"), penutup ajakan simpan/kirim.
+
 ## 3. Kalender momen Desember 2026 – Januari 2027
 | Tanggal | Momen | Ide episode |
 |---|---|---|
