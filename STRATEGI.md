@@ -63,3 +63,4 @@ Kekuatannya: **nilai praktis yang bisa langsung dipakai** + angka konkret (orang
 
 ## 5. Pelajaran dari data akun
 - (diisi otomatis setelah ada data Reels: hook/topik/durasi terbaik, jam terbaik, rasio share)
+- 2026-11-29: data awal sangat kecil (18 pengikut). Reel Cerita Bintang #1 (tayang 19.12 WIB): reach 9, tonton rata2 4,9 dtk, skip 75%; reel tipografi pagi: reach 3, skip 100%. Pelajaran sementara: 3 detik pertama belum menahan penonton → hook harus muncul sebagai teks besar di frame 1 + kalimat narasi pertama langsung ke masalah. Belum cukup data untuk membandingkan pilar.
