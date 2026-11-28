@@ -38,6 +38,13 @@ Kekuatannya: **nilai praktis yang bisa langsung dipakai** + angka konkret (orang
   investasi; tidak menyebut produk keuangan, merek, saham, kripto, atau pinjaman.
 - Hook berupa pertanyaan masalah ("Gaji 5 juta, kok selalu habis?"), penutup ajakan simpan/kirim.
 
+## 2c. Suara narasi (diputuskan pemilik 28 Nov 2026)
+- Semua narasi memakai suara ElevenLabs **"Reyy - Friendly, Calm Indonesian"** (voice_id `wMKUNhmaI6q0edIyjs4l`),
+  model `eleven_v4`, lewat connector ElevenLabs (creative_generate_speech, generations_count 1, satu potongan per adegan).
+- File diunduh dari URL hasil (domain elevenlabsusercontent.com), disimpan sebagai scene_N.mp3, lalu digabung dengan
+  tools/voice_files.py. Jangan tulis tag arah gaya berbahasa Indonesia di dalam kurung siku (bisa ikut terbaca).
+- Cadangan bila ElevenLabs gagal/kredit habis: tools/voice.py (Piper) — sebutkan di laporan.
+
 ## 3. Kalender momen Desember 2026 – Januari 2027
 | Tanggal | Momen | Ide episode |
 |---|---|---|
