@@ -1,0 +1,71 @@
+{
+ "seed": 5,
+ "scenes": [
+  {
+   "lines": [
+    "Kalau video ini lewat di berandamu,",
+    "ini bukan kebetulan."
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 2.6,
+   "big": true
+  },
+  {
+   "lines": [
+    "3 tanda 2027",
+    "bakal jadi tahun hokimu"
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 2.3,
+   "big": true
+  },
+  {
+   "num": "1",
+   "lines": [
+    "Kamu mulai capek",
+    "jadi orang yang sama."
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 2.8
+  },
+  {
+   "num": "2",
+   "lines": [
+    "Kamu mulai pilih-pilih",
+    "siapa yang boleh dekat."
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 2.8
+  },
+  {
+   "num": "3",
+   "lines": [
+    "Kamu masih bertahan",
+    "sampai detik ini."
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 2.8
+  },
+  {
+   "lines": [
+    "Kirim ke satu orang",
+    "yang perlu dengar ini hari ini."
+   ],
+   "accent": [
+    1
+   ],
+   "dur": 3.2,
+   "big": true
+  }
+ ]
+}
