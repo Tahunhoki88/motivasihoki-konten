@@ -112,7 +112,7 @@ def text_sprite(it):
 def schedule(scenes, pages):
     for si, sc in enumerate(scenes):
         items = [it for pg in pages for it in pg if it["scene"] == si]
-        span = max(0.8, sc["dur"] * 0.62)
+        span = max(0.8, sc["dur"] * 0.45)
         total_chars = sum(len(it["ln"]["t"]) for it in items) or 1
         t = 0.25
         for it in items:
@@ -246,7 +246,7 @@ def main(spec_path, out_path, voice=None):
     caps = [caption_chunks(s.get("say", ""), s["dur"]) for s in scenes]
     paper = make_paper(rnd)
     hook = spec.get("hook")
-    hook_f = font(PB, 66)
+    hook_f = font(PB, 80)
 
     tmpd = tempfile.mkdtemp(); vpath = os.path.join(tmpd, "v.mp4")
     proc = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
@@ -299,14 +299,24 @@ def main(spec_path, out_path, voice=None):
         d = ImageDraw.Draw(frame, "RGBA")
         # banner hook
         if si == 0 and hook:
-            a = ease(lt / 0.3)
-            tw = d.textlength(hook, font=hook_f)
-            while tw > W - 140 and hook_f.size > 30:
-                hook_f = font(PB, hook_f.size - 2); tw = d.textlength(hook, font=hook_f)
-            bw = tw + 70
-            y0 = 140 - 40 * (1 - a)
-            d.rounded_rectangle([(W - bw) / 2, y0, (W + bw) / 2, y0 + hook_f.size + 50], radius=20, fill=(220, 35, 45, int(255 * a)))
-            d.text(((W - tw) / 2, y0 + 16), hook, font=hook_f, fill=(255, 255, 255, int(255 * a)))
+            # hook besar 1–2 baris, terlihat penuh sejak frame pertama (3 detik pertama menentukan)
+            hf = font(PB, 92)
+            words_h = hook.split(); lines_h, cur_h = [], ""
+            for w_ in words_h:
+                tt = (cur_h + " " + w_).strip()
+                if d.textlength(tt, font=hf) <= W - 180:
+                    cur_h = tt
+                else:
+                    lines_h.append(cur_h); cur_h = w_
+            lines_h.append(cur_h)
+            bh = len(lines_h) * 112 + 40
+            fade = 1.0 if lt < max(0.5, sc["dur"] - 1.0) else ease((sc["dur"] - lt) / 1.0)
+            d.rounded_rectangle([50, 90, W - 50, 90 + bh], radius=28, fill=(220, 35, 45, int(255 * fade)))
+            yy = 108
+            for ln_ in lines_h:
+                tw = d.textlength(ln_, font=hf)
+                d.text(((W - tw) / 2, yy), ln_, font=hf, fill=(255, 255, 255, int(255 * fade)))
+                yy += 112
         # Bintang di pojok kanan bawah
         bob = 8 * math.sin(t * 3)
         pop = back_out(lt / 0.35) if si == 0 else 1.0

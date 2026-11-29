@@ -235,7 +235,7 @@ def wrap(d, text, f, maxw):
     return out
 
 
-def subtitle_layout(text, accent, size=66):
+def subtitle_layout(text, accent, size=72):
     tmp = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     f = font(PB, size)
     lines = wrap(tmp, text, f, W - 220)
@@ -357,7 +357,7 @@ def main(spec_path, out_path, voice=None):
             bgs[s["bg"]] = make_bg(s["bg"], rnd)
     subs = [subtitle_layout(s.get("text", ""), s.get("accent", [])) for s in scenes]
     hook = spec.get("hook")
-    hook_f = font(PB, 78)
+    hook_f = font(PB, 88)
     tmp = ImageDraw.Draw(Image.new("RGB", (8, 8)))
     hook_lines = wrap(tmp, hook, hook_f, W - 160) if hook else []
     handle_f = font(IM, 34)
@@ -406,13 +406,15 @@ def main(spec_path, out_path, voice=None):
                 d.polygon(star_pts(px, py, s, s * 0.45), fill=(255, 235, 170, int(220 * (1 - ph))))
         # judul hook (adegan pertama)
         if si == 0 and hook_lines:
-            a = ease(lt / 0.4)
-            y = 250
+            a = 1.0  # hook terlihat penuh sejak frame pertama
+            y = 230
+            hh = len(hook_lines) * int(88 * 1.25) + 50
+            d.rounded_rectangle([50, y - 30, W - 50, y - 30 + hh], radius=36, fill=(0, 0, 0, 110))
             for ln in hook_lines:
                 tw = d.textlength(ln, font=hook_f)
                 d.text(((W - tw) / 2 + 4, y + 5), ln, font=hook_f, fill=(0, 0, 0, int(140 * a)))
                 d.text(((W - tw) / 2, y), ln, font=hook_f, fill=CREAM + (int(255 * a),))
-                y += int(78 * 1.25)
+                y += int(88 * 1.25)
         # subtitle
         f, words, box = subs[si]
         if words:
