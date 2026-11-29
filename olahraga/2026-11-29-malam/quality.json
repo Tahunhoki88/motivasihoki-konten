@@ -1,0 +1,22 @@
+{
+ "sesi": "2026-11-29 malam (18.30 WIB)",
+ "konten": ["Reel 19 dtk: Big Match Malam Ini Arsenal vs Man City (preview)", "Story: jadwal Liga Inggris malam ini (WIB)"],
+ "angle_kandidat": [
+  {"judul":"Big Match: Arsenal vs Man City", "hook":"Man City cuma 1 poin dari 4 laga", "alasan":"laga puncak klasemen, paling ramai dibahas; DIPILIH"},
+  {"judul":"Derbi Merseyside Everton vs Liverpool", "hook":"Derbi 19.00 WIB", "alasan":"mulai 20 menit lagi, terlalu mepet untuk preview"},
+  {"judul":"Klasemen Liga Inggris pekan 12", "hook":"Arsenal 6 poin di atas", "alasan":"kurang mendesak, dipakai sebagai adegan"}
+ ],
+ "nilai": {"HOOK":4, "AKURASI":5, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.5,
+ "audio": "tanpa narasi: musik beat sintetis (numpy) + subtitle; ElevenLabs tier FREE (sesuai aturan tidak dipakai), Piper tidak dipakai karena dinilai kaku oleh pemilik. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 19.0,
+ "sumber_data": {
+  "jam kick-off 16.30 UK = 23.30 WIB, Emirates, pekan 12": ["sportsmole.co.uk preview Arsenal vs Man City", "premierleaguenewsnow.com 2026/11/29 preview", "sportschau.de (17:30 CET)"],
+  "Arsenal 28 poin, City 22 (selisih 6; menang = 9)": ["premierleaguenewsnow.com (klasemen 28 Nov)", "sportsmole.co.uk (six-point advantage)"],
+  "City menang 7 laga awal lalu 1 poin dari 4 laga": ["sportsmole.co.uk", "premierleaguenewsnow.com"],
+  "Arsenal 5/5 menang kandang, 10 gol kebobolan 2": ["sportsmole.co.uk", "premierleaguenewsnow.com"],
+  "Arsenal kalah 2 dari 9 duel terakhir": ["sportsmole.co.uk", "premierleaguenewsnow.com"],
+  "duel liga terakhir City 2-1 (19 Apr 2026)": ["premierleaguenewsnow.com", "thescore.com", "sportschau.de"],
+  "jadwal story (12.00/14.05/16.30 UK)": ["sport-flash.com kalender 29 Nov", "soccergraph.com jadwal November", "sportscafe.in (Everton-Liverpool)"]
+ }
+}

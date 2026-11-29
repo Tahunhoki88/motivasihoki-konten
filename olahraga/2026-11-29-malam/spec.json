@@ -1,0 +1,119 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "LIGA INGGRIS · PEKAN 12",
+ "cover_scene": 1,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "label": "BIG MATCH MALAM INI",
+   "lines": [
+    "MAN CITY",
+    "CUMA 1 POIN"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "dari 4 laga liga terakhir",
+   "size": 122,
+   "dur": 2.0,
+   "instant": true
+  },
+  {
+   "type": "matchup",
+   "home": [
+    "ARS",
+    "Arsenal",
+    [
+     58,
+     64,
+     78
+    ]
+   ],
+   "away": [
+    "MCI",
+    "Man City",
+    [
+     96,
+     102,
+     116
+    ]
+   ],
+   "big": "23.30 WIB",
+   "sub": "Minggu, 29 Nov · Emirates Stadium",
+   "say": "Arsenal vs City, setengah dua belas malam.",
+   "label": "BIG MATCH MALAM INI",
+   "dur": 2.6
+  },
+  {
+   "type": "bars",
+   "title": "KLASEMEN",
+   "items": [
+    [
+     "Arsenal",
+     28
+    ],
+    [
+     "Man City",
+     22
+    ]
+   ],
+   "note": "Menang = selisih 9 poin",
+   "say": "Menang malam ini, Arsenal unggul sembilan poin.",
+   "dur": 3.2
+  },
+  {
+   "type": "stat",
+   "kicker": "FAKTA 1 · ARSENAL",
+   "num": "5/5",
+   "lines": [
+    "MENANG DI KANDANG"
+   ],
+   "sub": "10 gol, cuma kebobolan 2",
+   "say": "Lima laga kandang, lima kemenangan.",
+   "dur": 2.6
+  },
+  {
+   "type": "stat",
+   "kicker": "FAKTA 2 · MAN CITY",
+   "num": "7",
+   "lines": [
+    "MENANG BERUNTUN",
+    "DI AWAL MUSIM"
+   ],
+   "accent": [],
+   "sub": "lalu 4 laga liga tanpa kemenangan",
+   "size": 320,
+   "say": "Tujuh menang beruntun, lalu seret empat laga.",
+   "dur": 2.8
+  },
+  {
+   "type": "stat",
+   "kicker": "FAKTA 3 · HEAD TO HEAD",
+   "num": "2",
+   "lines": [
+    "KEKALAHAN ARSENAL",
+    "DARI 9 DUEL TERAKHIR"
+   ],
+   "sub": "duel liga terakhir: City menang 2-1",
+   "size": 320,
+   "say": "Arsenal cuma kalah dua dari sembilan duel.",
+   "dur": 2.8
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SIAPA",
+    "MENANG?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Tulis jagoanmu di komentar",
+   "size": 150,
+   "say": "Siapa menurutmu? Tulis di komentar!",
+   "dur": 3.0
+  }
+ ]
+}

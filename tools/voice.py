@@ -5,6 +5,7 @@ Pemakaian:  python3 -I tools/voice.py spec.json spec_bersuara.json narasi.wav
   kalau tidak gabungan "lines" (+ "Nomor N." bila ada "num").
 - Mengatur ulang "dur" tiap adegan supaya cukup untuk narasinya (+ jeda),
   menulis spec_bersuara.json dan narasi.wav yang sinkron dengan adegan.
+spec.json boleh berisi "voice_style": "komentator" (olahraga, lebih cepat & energik).
 Lalu:  python3 -I tools/reel.py spec_bersuara.json reel.mp4 narasi.wav
 
 Persiapan sekali per sesi (otomatis jika belum ada):
@@ -34,17 +35,22 @@ def ensure_model():
     os.remove(tmp)
 
 
-def say(text, out):
+def say(text, out, style="pencerita"):
     raw = out + ".raw.wav"
+    ls = "0.8" if style == "komentator" else "0.95"
     subprocess.run([sys.executable, "-m", "piper", "-m", MODEL, "-f", raw,
-                    "--length-scale", "0.95", "--noise-scale", "0.8", "--noise-w-scale", "0.95",
-                    "--sentence-silence", "0.22"],
+                    "--length-scale", ls, "--noise-scale", "0.8", "--noise-w-scale", "0.95",
+                    "--sentence-silence", "0.12" if style == "komentator" else "0.22"],
                    input=text.encode(), check=True, capture_output=True)
     # gaya "pencerita": nada sedikit lebih rendah & hangat, gema ruang tipis
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af",
-                    "asetrate=22050*0.94,aresample=22050,atempo=1.0638,"
-                    "bass=g=4:f=160,equalizer=f=3000:t=q:w=1:g=2,treble=g=-3:f=8000,"
-                    "aecho=0.8:0.6:35|60:0.10|0.06,acompressor=threshold=0.1:ratio=3",
+    # gaya "komentator" (olahraga): tempo lebih cepat, nada asli, lebih terang & padat
+    af = ("asetrate=22050*0.94,aresample=22050,atempo=1.0638,"
+          "bass=g=4:f=160,equalizer=f=3000:t=q:w=1:g=2,treble=g=-3:f=8000,"
+          "aecho=0.8:0.6:35|60:0.10|0.06,acompressor=threshold=0.1:ratio=3")
+    if style == "komentator":
+        af = ("bass=g=2:f=150,equalizer=f=2800:t=q:w=1:g=3,"
+              "acompressor=threshold=0.08:ratio=4:attack=5:release=80")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af,
                     "-ar", "22050", "-ac", "1", out], check=True)
     with wave.open(out) as w:
         sr = w.getframerate()
@@ -68,8 +74,9 @@ def main(spec_in, spec_out, wav_out):
             text = " ".join(sc["lines"])
             if sc.get("num"):
                 text = f"Nomor {sc['num']}. " + text
-        sr, data = say(text, os.path.join(tmpd, f"{i}.wav"))
+        sr, data = say(text, os.path.join(tmpd, f"{i}.wav"), spec.get("voice_style", "pencerita"))
         need = LEAD + len(data) / sr + TAIL
+        sc["speech"] = [LEAD, round(len(data) / sr, 3)]   # awal & lama suara (untuk subtitle karaoke)
         sc["dur"] = round(max(sc.get("dur", 0), need), 2)
         pieces.append((sr, data))
     sr = pieces[0][0]
