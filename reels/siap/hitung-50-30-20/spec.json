@@ -15,7 +15,7 @@
    ],
    "say": "Gaji lima juta, tapi tanggal dua puluh sudah habis? Ayo hitung bareng Bintang.",
    "mood": "surprised",
-   "dur": 6.5
+   "dur": 3.2
   },
   {
    "lines": [
@@ -35,7 +35,7 @@
    ],
    "say": "Pakai aturan lima puluh, tiga puluh, dua puluh. Lima puluh persen untuk kebutuhan. Dua setengah juta.",
    "mood": "neutral",
-   "dur": 8.3
+   "dur": 5.15
   },
   {
    "keep": true,
@@ -50,7 +50,7 @@
    ],
    "say": "Tiga puluh persen untuk keinginan. Satu setengah juta.",
    "mood": "happy",
-   "dur": 4.63
+   "dur": 2.87
   },
   {
    "keep": true,
@@ -67,7 +67,7 @@
    ],
    "say": "Dua puluh persen, langsung ditabung di awal bulan. Satu juta.",
    "mood": "determined",
-   "dur": 5.49
+   "dur": 3.4
   },
   {
    "lines": [
@@ -86,7 +86,7 @@
    ],
    "say": "Satu juta kali dua belas bulan. Dua belas juta setahun!",
    "mood": "surprised",
-   "dur": 4.98
+   "dur": 3.09
   },
   {
    "lines": [
@@ -103,7 +103,7 @@
    ],
    "say": "Ingat, tabung dulu, baru belanja. Kirim ke temanmu yang selalu bokek di tanggal tua.",
    "mood": "happy",
-   "dur": 5.87
+   "dur": 3.64
   }
  ]
 }
