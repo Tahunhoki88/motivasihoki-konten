@@ -28,3 +28,4 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   jalan, lanjutkan. Rata-rata tonton 3,6 dtk dari 19 dtk -> hook harus berupa SKOR/angka besar di frame 1, adegan pertama <=1,5 dtk,
   Reel 12–18 dtk. Pengikut 18. Belum ada komentar. Carousel pagi pertama (Hasil Semalam, 6 slide) diposting 07.39 WIB; bandingkan besok.
 - 2026-11-30: Angka yang beda antar sumber (mis. menit gol Timber 83'/86') ditulis tanpa menit ("Akhir"), bukan ditebak.
+- 2026-11-30 (malam): Rekap hasil mengejutkan yang terlewat di carousel pagi (Como 3-0 Juve) dipakai sbg Reel malam + CTA laga dini hari. Klon bisa detached HEAD -> push dengan `git push origin HEAD:refs/heads/main`; raw URL baru bisa 404 ~1 menit, tunggu sampai 200.
