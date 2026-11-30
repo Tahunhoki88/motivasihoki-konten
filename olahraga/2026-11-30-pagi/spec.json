@@ -1,0 +1,23 @@
+{"username":"motivasihoki","slides":[
+ {"type":"cover","sport":"bola","label":"RANGKUMAN SEPAK BOLA","title":["HASIL","SEMALAM"],"date":"Senin, 30 November 2026",
+  "home":["Arsenal","ARS"],"away":["Man City","MCI"],"score":"2-2","note":"Big match Liga Inggris berakhir imbang, Arsenal tetap di puncak"},
+ {"type":"match","sport":"bola","label":"LIGA INGGRIS  ·  PEKAN 12","home":["Arsenal","ARS"],"away":["Man City","MCI"],"score":"2-2",
+  "goals":[["34'","Erling Haaland","away"],["40'","Kai Havertz","home"],["48'","Enzo Fernández","away"],["Akhir","Jurriën Timber","home"]],
+  "note":"Gol Timber lahir dari sepak pojok dan lolos cek VAR",
+  "note2":"Klasemen: Arsenal 29 poin, Man City 23 poin (sama-sama 12 laga)"},
+ {"type":"match","sport":"bola","label":"SUPER LEAGUE INDONESIA","home":["Persita","PST"],"away":["Persib","PSB"],"score":"2-1",
+  "goals":[["2 gol","Hokky Caraka","home"]],
+  "note":"Hokky Caraka borong dua gol untuk Persita",
+  "note2":"Persita naik ke peringkat 2 dan menempel Persija di puncak"},
+ {"type":"list","sport":"bola","label":"LIGA INGGRIS  ·  MINGGU 29 NOV","title":"HASIL LAINNYA","rows":[
+  ["Everton","1-1","Liverpool","Szoboszlai 5'  ·  Everton samakan lewat gol bunuh diri Frimpong"],
+  ["Brighton","0-1","Newcastle"],["Crystal Palace","2-3","Hull City"],["Fulham","1-2","Bournemouth"],["Sunderland","0-2","Tottenham"]]},
+ {"type":"list","sport":"bola","label":"LA LIGA  ·  PEKAN 14","title":"BARCA PESTA, MADRID TUMBANG","rows":[
+  ["Deportivo","1-5","Barcelona","Raphinha cetak hat-trick"],
+  ["Real Madrid","1-2","Alavés","Toni Martínez 22', Ángel Pérez 61'  ·  Mbappé balas satu gol"]],
+  "note":"Barcelona kini 39 poin di puncak, unggul 5 poin dari Atlético dan 6 dari Real Madrid"},
+ {"type":"fact","sport":"bola","label":"FAKTA PALING GILA SEMALAM","title":["MAN CITY","5 LAGA","TANPA MENANG"],
+  "bullets":["City belum menang di 5 laga Liga Inggris terakhir, padahal sempat menang 7 kali beruntun di awal musim",
+             "Gol ke Arsenal jadi gol liga ke-10 Haaland musim ini"],
+  "cta":"Follow biar nggak ketinggalan rangkuman tiap hari"}
+]}

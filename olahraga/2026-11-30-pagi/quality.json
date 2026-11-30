@@ -1,0 +1,26 @@
+{
+ "sesi": "2026-11-30 pagi (07.30 WIB)",
+ "konten": ["Carousel 6 slide: Hasil Semalam (Arsenal 2-2 City, Persita 2-1 Persib, hasil lain EPL, La Liga, fakta City 5 laga tanpa menang)"],
+ "angle_kandidat": [
+  {"judul":"Arsenal 2-2 Man City sebagai sampul", "alasan":"laga paling ramai dibahas; DIPILIH sebagai slide 1-2"},
+  {"judul":"Persita 2-1 Persib (brace Hokky Caraka)", "alasan":"prioritas liga Indonesia; slide 3"},
+  {"judul":"Real Madrid tumbang vs Alaves, Barca 5-1", "alasan":"hasil mengejutkan; slide 5"}
+ ],
+ "nilai": {"HOOK":4, "AKURASI":4, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":"n/a (carousel)", "BAHASA":5},
+ "rata_rata": 4.4,
+ "catatan_akurasi": "Menit gol Timber (83' ESPN/SportsMole vs 86' CNN) tidak ditampilkan -> 'Akhir'. Menit gol Persita (hanya Antara) & nama pencetak gol Persib tidak ditampilkan. Menit Mbappe (1 sumber) tidak ditampilkan. Persija 5-1 & Serie A tidak dipakai (hanya 1 sumber/headline).",
+ "sumber_data": {
+  "Arsenal 2-2 City; Haaland 34, Havertz 40, Enzo 48": ["espn.com report 401878753 (AP)", "sportsmole.co.uk", "cnnindonesia.com (34,40, awal babak 2)", "liputan6.com"],
+  "Timber gol dari sepak pojok, lolos VAR": ["espn.com", "sportsmole.co.uk", "cnnindonesia.com"],
+  "Arsenal 29, City 23, 12 laga": ["espn.com tabel", "bola.com", "liputan6.com"],
+  "City 5 laga liga tanpa menang": ["espn.com", "sportsmole.co.uk"],
+  "City 7 menang beruntun awal musim": ["sportsmole.co.uk (29 Nov preview)", "premierleaguenewsnow.com"],
+  "Haaland gol liga ke-10": ["espn.com", "tufutbolero.com"],
+  "Persita 2-1 Persib, 2 gol Hokky Caraka, Persita peringkat 2": ["antaranews.com", "bolaskor.merahputih.com (judul)", "republika.co.id (judul)", "viva.co.id (judul)"],
+  "Everton 1-1 Liverpool, Szoboszlai 5', OG Frimpong": ["bola.com", "liputan6.com", "antaranews (judul 1-1)"],
+  "Brighton 0-1 Newcastle, Palace 2-3 Hull, Fulham 1-2 Bournemouth, Sunderland 0-2 Spurs": ["bola.com", "liputan6.com"],
+  "Deportivo 1-5 Barcelona, hat-trick Raphinha": ["kilasjatim.com", "detik.com (judul)"],
+  "Real Madrid 1-2 Alaves, Toni Martinez 22, Angel Perez 61, Mbappe": ["kilasjatim.com", "detik.com"],
+  "Barca 39, Atletico 34, Madrid 33": ["kilasjatim.com", "detik.com (36 sebelum laga +3)"]
+ }
+}
