@@ -1,0 +1,61 @@
+{
+ "sesi": "2026-11-30 malam (18.30 WIB)",
+ "konten": [
+  "Reel 15,3 dtk: rekap Como 3-0 Juventus (Serie A giornata 13, Senin 30 Nov dini hari WIB) + ajakan Cagliari vs Milan",
+  "Story jadwal Selasa dini hari WIB"
+ ],
+ "angle_kandidat": [
+  {
+   "judul": "Como 3-0 Juventus, Juve 10 orang sejak menit 5",
+   "hook": "COMO 3-0 JUVENTUS",
+   "alasan": "hasil mengejutkan, belum dibahas di carousel pagi, data cocok di 2 sumber; DIPILIH"
+  },
+  {
+   "judul": "Preview Cagliari vs Milan",
+   "hook": "Milan bisa rebut posisi 4",
+   "alasan": "data klasemen poin Milan/Cagliari tidak tersedia di 2 sumber; dijadikan CTA"
+  },
+  {
+   "judul": "Derbi Besiktas vs Galatasaray",
+   "hook": "Derbi Istanbul",
+   "alasan": "jam kick-off hanya 1 sumber, kurang relevan dibanding Serie A"
+  }
+ ],
+ "nilai": {
+  "HOOK": 4,
+  "AKURASI": 5,
+  "KECEPATAN_RELEVANSI": 4,
+  "VISUAL": 4,
+  "AUDIO": 4,
+  "BAHASA": 5
+ },
+ "rata_rata": 4.33,
+ "audio": "tanpa narasi (ElevenLabs tier FREE; Piper tidak dipakai); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 15.3,
+ "sumber_data": {
+  "Como 3-0 Juventus; Paz 45+1' (tendangan bebas), Douvikas 63' & 80'; kartu merah Kolo Muani menit 5": [
+   "bola.net hasil-como-vs-juventus (51b35f)",
+   "sportmediaset.mediaset.it 119591441",
+   "judul sport.sky.it 'doppio Douvikas e punizione di Nico Paz'"
+  ],
+  "Como 29 poin posisi 4 sementara, Juve 21 poin posisi 7": [
+   "bola.net",
+   "sportmediaset",
+   "fanpage.it judul 'lariani al quarto posto'"
+  ],
+  "3 kemenangan beruntun Como atas Juve (2-0 Okt 2025, 2-0 Feb 2026, 3-0)": [
+   "bola.net preview H2H",
+   "sportmediaset (pertama sejak Parma 2010-11)"
+  ],
+  "Cagliari vs Milan 02.45 WIB Selasa; menang = Milan posisi 4": [
+   "bola.net prediksi 55454a",
+   "harianjogja.com",
+   "surabayainside.com 46430; sportmediaset (Como lewati Milan)"
+  ],
+  "Lecce-Atalanta 00.30, Espanyol-Getafe 03.00 WIB": [
+   "harianjogja.com",
+   "surabayainside.com 46424"
+  ],
+  "tidak dipakai (1 sumber)": "rekor start terbaik Como, kartu merah tercepat Juve era 3 poin, Besiktas-Galatasaray 01.00"
+ }
+}

@@ -1,0 +1,9 @@
+{"sport":"bola","username":"motivasihoki","label":"SERIE A · GIORNATA 13","cover_scene":1,"seed":13,
+"scenes":[
+{"type":"hook","lines":["COMO 3-0","JUVENTUS"],"accent":[0],"sub":"Juve main 10 orang sejak menit 5","size":150,"dur":1.5,"instant":true,"say":"Como bantai Juventus tiga nol!"},
+{"type":"stat","kicker":"MENIT 5","num":"5'","lines":["KARTU MERAH","KOLO MUANI"],"accent":[0],"size":300,"sub":"Kartu merah langsung usai insiden dengan Valle","say":"Menit lima, Kolo Muani kartu merah.","dur":2.4},
+{"type":"score","home":["COM","Como",[58,64,78]],"away":["JUV","Juventus",[96,102,116]],"hs":3,"as":0,"events":[["45+1'","Nico Paz (tendangan bebas)"],["63'","Douvikas"],["80'","Douvikas"]],"say":"Nico Paz dari tendangan bebas, lalu dua gol Douvikas.","dur":3.2},
+{"type":"stat","kicker":"HEAD TO HEAD","num":"3x","lines":["COMO MENANG","BERUNTUN ATAS JUVE"],"accent":[],"size":300,"sub":"2-0, 2-0, dan kini 3-0","say":"Tiga kemenangan beruntun atas Juve.","dur":2.6},
+{"type":"bars","title":"KLASEMEN SEMENTARA","items":[["Como",29],["Juventus",21]],"unit":"poin","note":"Como naik ke posisi 4, Juve ke-7","say":"Como naik ke posisi empat.","dur":2.6},
+{"type":"cta","label":"MALAM INI","lines":["CAGLIARI","VS MILAN"],"accent":[1],"sub":"Selasa 02.45 WIB · Menang, Milan rebut posisi 4. Siapa menang menurutmu?","size":130,"say":"Cagliari lawan Milan nanti malam, siapa menang?","dur":3.0}
+]}
