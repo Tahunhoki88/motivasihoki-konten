@@ -1,0 +1,17 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · SENIN PAGI WIB",
+ "cover_scene": 1,
+ "seed": 11,
+ "scenes": [
+  {"type":"hook","lines":["40 POIN","7 BLOK"],"accent":[1],"sub":"Wembanyama hajar Celtics","size":170,"dur":1.6,"instant":true,"say":"Empat puluh poin, tujuh blok!"},
+  {"type":"score","home":["SAS","Spurs",[70,74,84]],"away":["BOS","Celtics",[52,78,64]],"hs":126,"as":105,
+   "events":[["Q1","24-28"],["Q2","60-59"],["Q3","94-88"],["Q4","126-105"]],"say":"Spurs menang seratus dua puluh enam lawan seratus lima.","dur":3.0},
+  {"type":"bars","title":"KUARTER 4","items":[["Spurs",32],["Celtics",17]],"unit":"poin","note":"Dibuka run 11-2, Spurs langsung kabur","say":"Kuarter empat dibuka run sebelas dua.","dur":2.6},
+  {"type":"stat","kicker":"VICTOR WEMBANYAMA","num":"40-10-7","lines":["POIN · REB · BLOK"],"accent":[],"size":190,"sub":"11 poin di kuarter 3","say":"Empat puluh poin, sepuluh rebound, tujuh blok.","dur":2.6},
+  {"type":"stat","kicker":"REKOR KLUB","num":"#3","lines":["BLOK TERBANYAK","SEPANJANG SEJARAH SPURS"],"accent":[],"size":300,"sub":"kini di belakang Duncan & Robinson","say":"Kini peringkat tiga blok sepanjang sejarah Spurs.","dur":2.6},
+  {"type":"stat","kicker":"PEMAIN LAIN","num":"21","lines":["POIN DYLAN HARPER"],"accent":[],"size":300,"sub":"Castle 17 poin 9 assist · Tatum 23 untuk Celtics","say":"Harper dua puluh satu poin dari bangku cadangan.","dur":2.4},
+  {"type":"cta","lines":["MVP MUSIM","INI SIAPA?"],"accent":[1],"sub":"Spurs kini 17-4. Tulis jagoanmu di komentar","size":140,"say":"Siapa MVP versimu? Tulis di komentar!","dur":2.8}
+ ]
+}

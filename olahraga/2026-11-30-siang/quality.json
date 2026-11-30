@@ -1,0 +1,20 @@
+{
+ "sesi": "2026-11-30 siang (13.30 WIB)",
+ "konten": ["Reel 17,6 dtk: Wembanyama 40 poin 7 blok, Spurs 126-105 Celtics (NBA, Minggu 29 Nov waktu AS / Senin pagi WIB)"],
+ "angle_kandidat": [
+  {"judul":"Wembanyama 40-10-7 vs Celtics","hook":"40 POIN 7 BLOK","alasan":"performa individu luar biasa, pemain NBA paling ramai dibahas; data terverifikasi; DIPILIH"},
+  {"judul":"Warriors 105-103 Clippers","hook":"Menang 2 poin tanpa Curry","alasan":"laga ketat tapi detail penentu & statistik pemain tak tersedia di 2 sumber"},
+  {"judul":"Hawks 132-108 Knicks","hook":"6 menang beruntun","alasan":"sumber kedua (CBS) bertentangan soal statistik Towns"}
+ ],
+ "nilai": {"HOOK":4, "AKURASI":5, "KECEPATAN_RELEVANSI":4, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.33,
+ "audio": "tanpa narasi (ElevenLabs tier FREE; Piper tidak dipakai, dinilai kaku); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 17.6,
+ "sumber_data": {
+  "skor 126-105, Wembanyama 40 poin 10 rebound 7 blok, Harper 21, Castle 17p 9a, Tatum 23, Spurs 17-4": ["AP via abcnews.com & espn.com recap 401910052", "yardbarker.com (Ball Exclusives)", "worldofsports.io"],
+  "run 11-2 awal kuarter 4, 11 poin Wemby di Q3, Q3 34-29, unggul 1 poin di paruh waktu": ["AP (abcnews/espn)", "worldofsports.io"],
+  "skor per kuarter 24-28 / 36-31 / 34-29 / 32-17": ["ESPN linescore", "AP teks (tertinggal 28-24 di Q1, Q3 34-29) + worldofsports (paruh waktu +1)"],
+  "peringkat 3 blok sepanjang sejarah Spurs di belakang Duncan & Robinson": ["AP (abcnews/espn)", "worldofsports.io"],
+  "tidak dipakai (hanya 1 sumber)": "rekor 30-10-5 setara Duncan, 705 blok, Celtics 15/43 tripoin"
+ }
+}
