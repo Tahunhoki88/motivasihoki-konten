@@ -17,9 +17,14 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - tools/sport_common.py — warna, font, latar lapangan/ring, badge tim.
 - tools/sport_reel.py — Reel animasi (hook/matchup/bars/stat/score/cta) + subtitle karaoke + beat. Lihat docstring.
 - tools/sport_story.py — story jadwal laga.
+- tools/sport_card.py — slide carousel 1080x1350 (cover/match/list/fact). Lihat docstring.
 - tools/voice.py (Piper, voice_style "komentator") & tools/voice_files.py (ElevenLabs per adegan).
 
 ## Pelajaran (bertanggal)
 - 2026-11-29: Pemilik menilai suara Piper kaku -> jangan dipakai di Reel yang diposting. ElevenLabs masih tier FREE -> Reel tanpa narasi
   (beat + subtitle). Reel 12–22 dtk, hook tampil penuh sejak frame pertama ("instant": true), ganti adegan tiap 2–3 dtk.
 - 2026-11-29: Sesi malam pertama = preview big match (Arsenal vs City). Pantau performa preview vs rekap hasil di sesi pagi.
+- 2026-11-30 (data 30 hari): Reel olahraga pertama (preview Arsenal-City) reach 65 / views 69 vs konten motivasi lama 0–9 -> tema olahraga
+  jalan, lanjutkan. Rata-rata tonton 3,6 dtk dari 19 dtk -> hook harus berupa SKOR/angka besar di frame 1, adegan pertama <=1,5 dtk,
+  Reel 12–18 dtk. Pengikut 18. Belum ada komentar. Carousel pagi pertama (Hasil Semalam, 6 slide) diposting 07.39 WIB; bandingkan besok.
+- 2026-11-30: Angka yang beda antar sumber (mis. menit gol Timber 83'/86') ditulis tanpa menit ("Akhir"), bukan ditebak.
