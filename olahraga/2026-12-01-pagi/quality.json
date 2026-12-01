@@ -1,0 +1,20 @@
+{
+ "sesi": "2026-12-01 pagi (07.30 WIB)",
+ "konten": ["Carousel 5 slide: Hasil Semalam (Cagliari 0-1 Milan, Lecce 1-2 Atalanta), jadwal Liga Inggris pekan 13 (WIB), fakta 5 tim Serie A dalam 6 poin"],
+ "angle_kandidat": [
+  {"judul":"Milan kembali ke 4 besar (Rabiot 8')", "alasan":"laga besar semalam & lanjutan CTA Reel malam kemarin; DIPILIH sampul"},
+  {"judul":"Jadwal Liga Inggris pekan 13 (Brentford vs Arsenal)", "alasan":"semalam sepi laga besar; jadwal midweek berguna & disimpan"},
+  {"judul":"Klasemen Serie A super ketat", "alasan":"fakta terverifikasi; dipakai slide terakhir"}
+ ],
+ "nilai": {"HOOK":4, "AKURASI":5, "KECEPATAN_RELEVANSI":4, "VISUAL":4, "AUDIO":"n/a (carousel)", "BAHASA":5},
+ "rata_rata": 4.4,
+ "catatan_akurasi": "Menit gol Atalanta/Lecce hanya 1 sumber -> tidak ditampilkan. Fakta Rabiot 8 laga G/A, Milan 4 menang beruntun (1 sumber) tidak dipakai. Super League: tak ada laga 30 Nov.",
+ "sumber_data": {
+  "Cagliari 0-1 Milan, Rabiot 8', blunder Caprile": ["espn.com report 401875019", "acmilan.com", "football-italia.net", "tufutbolero.com (judul)"],
+  "Milan 30 poin posisi 4": ["espn.com tabel", "dongqiudi tabel", "netiz.id/bantenraya/journalarta (judul)"],
+  "Lecce 1-2 Atalanta, Elmas, Krstovic, Berisha; Atalanta ke-10 18 poin, Lecce 10": ["dongqiudi 297852 (TMW)", "dongqiudi 298022 (Sport Express)", "espn.com (judul skor)"],
+  "Lazio 35, Roma 33, Inter 32, Como 29": ["liga.id", "espn.com tabel", "dongqiudi tabel"],
+  "Jadwal EPL pekan 13": ["bola.net (WIB)", "espn.com schedule (ET, konsisten +12 jam)"],
+  "Arsenal 29, City 23": ["bola.net klasemen", "espn/bola.com (carousel 30 Nov)"]
+ }
+}

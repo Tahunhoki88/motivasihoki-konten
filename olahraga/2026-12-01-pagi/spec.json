@@ -1,0 +1,23 @@
+{"username":"motivasihoki","slides":[
+ {"type":"cover","sport":"bola","label":"RANGKUMAN SEPAK BOLA","title":["HASIL","SEMALAM"],"date":"Selasa, 1 Desember 2026",
+  "home":["Cagliari","CAG"],"away":["AC Milan","MIL"],"score":"0-1","note":"Gol cepat Rabiot bawa Milan kembali ke 4 besar Serie A"},
+ {"type":"match","sport":"bola","label":"SERIE A  ·  PEKAN 13","home":["Cagliari","CAG"],"away":["AC Milan","MIL"],"score":"0-1",
+  "goals":[["8'","Adrien Rabiot","away"]],
+  "note":"Gol lahir dari kesalahan kiper Cagliari, Elia Caprile",
+  "note2":"Milan kini 30 poin dan naik ke posisi 4, geser Como (29)"},
+ {"type":"match","sport":"bola","label":"SERIE A  ·  PEKAN 13","home":["Lecce","LEC"],"away":["Atalanta","ATA"],"score":"1-2",
+  "goals":[["Gol","Elif Elmas","away"],["Gol","Nikola Krstović","away"],["Gol","Medon Berisha","home"]],
+  "note":"Atalanta curi tiga poin dari markas Lecce",
+  "note2":"Atalanta naik ke peringkat 10 dengan 18 poin, Lecce tertahan di 10 poin"},
+ {"type":"list","sport":"bola","label":"LIGA INGGRIS  ·  PEKAN 13  ·  WIB","title":"JADWAL PEKAN INI","rows":[
+  ["Man City","02.30","Leeds","Kamis, 3 Desember"],
+  ["Liverpool","02.30","Sunderland","Kamis, 3 Desember"],
+  ["Chelsea","02.30","Crystal Palace","Kamis, 3 Desember"],
+  ["Brentford","03.15","Arsenal","Kamis, 3 Desember"],
+  ["Newcastle","03.15","Man United","Kamis, 3 Desember"],
+  ["Tottenham","03.00","Fulham","Jumat, 4 Desember"]]},
+ {"type":"fact","sport":"bola","label":"FAKTA PALING GILA SEMALAM","title":["SERIE A","LIMA TIM","DALAM 6 POIN"],
+  "bullets":["Lazio 35, Roma 33, Inter 32, Milan 30, Como 29: perebutan puncak Liga Italia makin panas",
+             "Di Inggris, Arsenal (29) unggul 6 poin dari Man City dan main ke markas Brentford Kamis dini hari"],
+  "cta":"Follow biar nggak ketinggalan rangkuman tiap hari"}
+]}
