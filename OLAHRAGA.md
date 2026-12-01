@@ -29,3 +29,7 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Reel 12–18 dtk. Pengikut 18. Belum ada komentar. Carousel pagi pertama (Hasil Semalam, 6 slide) diposting 07.39 WIB; bandingkan besok.
 - 2026-11-30: Angka yang beda antar sumber (mis. menit gol Timber 83'/86') ditulis tanpa menit ("Akhir"), bukan ditebak.
 - 2026-11-30 (malam): Rekap hasil mengejutkan yang terlewat di carousel pagi (Como 3-0 Juve) dipakai sbg Reel malam + CTA laga dini hari. Klon bisa detached HEAD -> push dengan `git push origin HEAD:refs/heads/main`; raw URL baru bisa 404 ~1 menit, tunggu sampai 200.
+- 2026-12-01 (data 30 hari): Reel NBA Wembanyama reach 100 / views 115 / 1 save (terbaik), preview Arsenal-City 78, Reel Como-Juve 8 (baru ~13 jam).
+  Carousel pagi 30 Nov reach 0 (carousel 28 Nov reach 1) -> carousel hampir tidak didistribusikan; Reel jauh lebih kuat. Basket >= sepak bola sejauh ini.
+  Terapkan: sesi siang tetap NBA tiap ada laga besar; pertimbangkan mengganti carousel pagi jadi Reel pendek "Hasil Semalam" (12-15 dtk) jika carousel 1 Des juga reach < 10.
+  Pengikut 18 (tetap). Belum ada komentar. Hari tenang (hanya Serie A) -> carousel = hasil + jadwal EPL pekan 13 (WIB) + fakta klasemen.
