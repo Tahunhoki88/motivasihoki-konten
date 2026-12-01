@@ -33,3 +33,6 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Carousel pagi 30 Nov reach 0 (carousel 28 Nov reach 1) -> carousel hampir tidak didistribusikan; Reel jauh lebih kuat. Basket >= sepak bola sejauh ini.
   Terapkan: sesi siang tetap NBA tiap ada laga besar; pertimbangkan mengganti carousel pagi jadi Reel pendek "Hasil Semalam" (12-15 dtk) jika carousel 1 Des juga reach < 10.
   Pengikut 18 (tetap). Belum ada komentar. Hari tenang (hanya Serie A) -> carousel = hasil + jadwal EPL pekan 13 (WIB) + fakta klasemen.
+- 2026-12-01 (siang): Reel NBA "Tanpa Wemby, Spurs tumbang" (Bucks 132-125) = sambungan cerita dari Reel Wemby kemarin (serial naratif). Sumber: ESPN/AP + Yahoo/AFP
+  (landofbasketball diblokir robots; CBS/ESPN boxscore sering tak bisa diambil -> cukup 2 recap teks). Angka 1 sumber (skor per kuarter, tripoin tim) dibuang.
+  Subtitle karaoke: kalimat "say" <= 5 kata agar tidak terpotong; CTA size 110 + sub pendek agar tidak menabrak tombol FOLLOW.
