@@ -36,3 +36,6 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-01 (siang): Reel NBA "Tanpa Wemby, Spurs tumbang" (Bucks 132-125) = sambungan cerita dari Reel Wemby kemarin (serial naratif). Sumber: ESPN/AP + Yahoo/AFP
   (landofbasketball diblokir robots; CBS/ESPN boxscore sering tak bisa diambil -> cukup 2 recap teks). Angka 1 sumber (skor per kuarter, tripoin tim) dibuang.
   Subtitle karaoke: kalimat "say" <= 5 kata agar tidak terpotong; CTA size 110 + sub pendek agar tidak menabrak tombol FOLLOW.
+- 2026-12-01 (malam): Malam piala (tanpa liga top) -> Reel preview "Hertha 13 laga belum kalah tantang Bayern" (DFB-Pokal 16 besar, 02.45 WIB), angle David vs Goliath.
+  Inter-Genoa (Coppa Italia) dibuang: tanggal beda antar sumber Indonesia vs Eropa -> selalu cek jam kick-off di sumber resmi/UTC. Tabel 2. Bundesliga: bundesliga.com + sky.de cocok.
+  Adegan "stat" berangka skor pakai "instant": true agar tidak tampil 0-0 saat animasi. Besok malam: preview Brentford vs Arsenal (Kamis 03.15 WIB). Pengikut 18.
