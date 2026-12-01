@@ -1,0 +1,15 @@
+{"sesi":"2026-12-01 malam (18.30 WIB)",
+"konten":["Reel 12,7 dtk: preview Bayern vs Hertha (DFB-Pokal 16 besar, Rabu 02.45 WIB), hook 'Hertha 13 laga belum kalah'","Story jadwal malam ini (I.League Cup + DFB-Pokal)"],
+"angle_kandidat":[
+ {"judul":"Hertha (pemuncak 2. Bundesliga, belum kalah) tantang Bayern","alasan":"cerita David vs Goliath, data cocok di 2 sumber; DIPILIH"},
+ {"judul":"Inter vs Genoa Coppa Italia","alasan":"tanggal/jam beda antar sumber (1 sumber 03.00 WIB Rabu, sumber lain 2 Des CET = Kamis WIB); dibuang"},
+ {"judul":"Preview Brentford vs Arsenal","alasan":"baru Kamis 03.15 WIB -> simpan untuk sesi malam 2 Des"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":4,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.33,
+"audio":"tanpa narasi (ElevenLabs tier FREE, Piper dilarang); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":12.7,
+"sumber_data":{
+ "Bayern vs Hertha, DFB-Pokal Achtelfinale, 1 Des 19:45 UTC = 02.45 WIB Rabu 2 Des":["bundesliga.com matchday page 2026-27 achtelfinale","sport-flash.com (19:45 UK, 20:45 Munich)","starting11.com (7:45pm GMT)","surabayainside.com 46610 (02.45 WIB)"],
+ "Hertha pemuncak 2. Bundesliga 37 poin dari 13 laga (12-1-0), Magdeburg 26":["bundesliga.com/en/2bundesliga/table","sport.sky.de tabel (update 29.11.2026)"],
+ "Duel Pokal terakhir Feb 2019 Hertha 2-3 Bayern (perpanjangan waktu)":["berliner-kurier.de 10552727","starting11.com H2H"],
+ "Persijap vs Madura United & Isenmulang vs RANS 19.00 WIB (I.League Cup)":["sport.harianjogja.com r-1281003","surabayainside.com 46610"],
+ "tidak dipakai":"cedera Kane/Olise (1 sumber), venue (konflik), total H2H (konflik 23 vs 38), posisi Bayern (tidak terambil)"}}

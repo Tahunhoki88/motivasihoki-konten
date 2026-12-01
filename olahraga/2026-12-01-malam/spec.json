@@ -1,0 +1,8 @@
+{"sport":"bola","username":"motivasihoki","label":"DFB-POKAL · 16 BESAR","cover_scene":1,"seed":21,
+"scenes":[
+{"type":"hook","lines":["13 LAGA","BELUM KALAH"],"accent":[1],"sub":"Hertha, pemuncak 2. Bundesliga, malam ini tantang Bayern","size":140,"dur":1.5,"instant":true,"say":"Belum kalah, tantang Bayern!"},
+{"type":"matchup","home":["FCB","Bayern",[150,40,48]],"away":["BSC","Hertha",[70,110,170]],"big":"02.45 WIB","sub":"Rabu dini hari, 2 Des · 16 besar DFB-Pokal","say":"Rabu dini hari, jam tiga kurang seperempat.","dur":2.6},
+{"type":"bars","title":"2. BUNDESLIGA","items":[["Hertha",37],["Magdeburg",26]],"unit":"poin","note":"12 menang, 1 seri, 0 kalah dari 13 laga","say":"Hertha unggul sebelas poin.","dur":2.8},
+{"type":"stat","kicker":"DUEL PIALA TERAKHIR","num":"3-2","lines":["BAYERN MENANG","PERPANJANGAN WAKTU"],"accent":[],"size":300,"instant":true,"sub":"Februari 2019, di Berlin","say":"Duel terakhir, Bayern menang tipis.","dur":2.8},
+{"type":"cta","lines":["SIAPA","MENANG?"],"accent":[1],"sub":"Bayern atau kejutan Hertha?","size":120,"say":"Tulis jagoanmu di komentar!","dur":3.0}
+]}
