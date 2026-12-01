@@ -1,0 +1,19 @@
+{
+ "sesi": "2026-12-01 siang (13.30 WIB)",
+ "konten": ["Reel 15 dtk: Bucks 132-125 Spurs tanpa Wembanyama + Rockets 110-105 Lakers (NBA Senin 30 Nov waktu AS / Selasa pagi WIB)"],
+ "angle_kandidat": [
+  {"judul":"Tanpa Wemby, Spurs tumbang di Milwaukee","hook":"TANPA WEMBY SPURS TUMBANG","alasan":"pemimpin NBA kalah, nyambung dgn Reel Wemby 40 poin kemarin (konten terbaik); DIPILIH"},
+  {"judul":"Rockets tekuk Lakers, 4 menang beruntun","hook":"Sengun 27 poin","alasan":"dijadikan adegan pendukung"},
+  {"judul":"Celtics 125-101 Mavericks","hook":"Celtics pesta","alasan":"kurang relevan bagi audiens"}
+ ],
+ "nilai": {"HOOK":4, "AKURASI":5, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.5,
+ "audio": "tanpa narasi (ElevenLabs tier FREE, 1152/10000 karakter; Piper tidak dipakai, dinilai kaku); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 15.0,
+ "sumber_data": {
+  "Bucks 132-125 Spurs, Rollins 21, Ware 20, Castle 27, Champagnie 27, Wembanyama absen (punggung), 6 pemain Bucks dobel digit": ["ESPN/AP recap 401910066", "Yahoo Sports/AFP 'Bucks upset NBA-leading Spurs, Rockets edge Lakers'"],
+  "Spurs 17-5": ["ESPN header", "17-4 terverifikasi kemarin + kalah"],
+  "Rockets 110-105 Lakers, Sengun 27, Thompson 22, Smith Jr. 18, 4 menang beruntun": ["ESPN/AP recap 401910064", "Yahoo/AFP"],
+  "tidak dipakai (1 sumber)": "skor per kuarter (Q1 43-29), 20 tripoin Bucks, poin Herro/Kuzma/Dieng/Green, Doncic 26 poin, rekor Bucks 4-18"
+ }
+}

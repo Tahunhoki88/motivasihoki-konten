@@ -1,0 +1,148 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · SELASA PAGI WIB",
+ "cover_scene": 1,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "TANPA WEMBY",
+    "SPURS TUMBANG"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Bucks 132-125 Spurs",
+   "size": 130,
+   "dur": 1.6,
+   "instant": true,
+   "say": "Tanpa Wemby, Spurs tumbang!"
+  },
+  {
+   "type": "score",
+   "home": [
+    "MIL",
+    "Bucks",
+    [
+     60,
+     120,
+     80
+    ]
+   ],
+   "away": [
+    "SAS",
+    "Spurs",
+    [
+     120,
+     120,
+     130
+    ]
+   ],
+   "hs": 132,
+   "as": 125,
+   "events": [
+    [
+     "MIL",
+     "Ryan Rollins 21"
+    ],
+    [
+     "MIL",
+     "Kel'el Ware 20"
+    ],
+    [
+     "SAS",
+     "Stephon Castle 27"
+    ],
+    [
+     "SAS",
+     "Julian Champagnie 27"
+    ]
+   ],
+   "say": "Bucks menang tujuh poin.",
+   "dur": 3.0
+  },
+  {
+   "type": "stat",
+   "kicker": "KENAPA?",
+   "num": "OUT",
+   "lines": [
+    "WEMBANYAMA ISTIRAHAT"
+   ],
+   "accent": [],
+   "size": 260,
+   "sub": "jaga punggung, sehari setelah cetak 40 poin",
+   "say": "Wemby istirahat, jaga punggung.",
+   "dur": 2.4
+  },
+  {
+   "type": "stat",
+   "kicker": "KUNCI BUCKS",
+   "num": "6",
+   "lines": [
+    "PEMAIN CETAK",
+    "DOBEL DIGIT"
+   ],
+   "accent": [],
+   "size": 300,
+   "sub": "dipimpin Rollins 21 & Ware 20",
+   "say": "Enam pemain Bucks dobel digit.",
+   "dur": 2.4
+  },
+  {
+   "type": "score",
+   "label": "NBA · LAGA LAIN",
+   "home": [
+    "HOU",
+    "Rockets",
+    [
+     170,
+     60,
+     60
+    ]
+   ],
+   "away": [
+    "LAL",
+    "Lakers",
+    [
+     150,
+     110,
+     200
+    ]
+   ],
+   "hs": 110,
+   "as": 105,
+   "events": [
+    [
+     "HOU",
+     "Alperen Sengun 27"
+    ],
+    [
+     "HOU",
+     "Amen Thompson 22"
+    ],
+    [
+     "HOU",
+     "Jabari Smith Jr. 18"
+    ]
+   ],
+   "say": "Rockets tekuk Lakers, empat menang beruntun.",
+   "dur": 2.8
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SPURS MASIH",
+    "RAJA BARAT?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Spurs kini 17-5",
+   "size": 110,
+   "say": "Tulis pendapatmu di komentar!",
+   "dur": 2.8
+  }
+ ]
+}
