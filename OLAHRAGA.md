@@ -39,3 +39,7 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-01 (malam): Malam piala (tanpa liga top) -> Reel preview "Hertha 13 laga belum kalah tantang Bayern" (DFB-Pokal 16 besar, 02.45 WIB), angle David vs Goliath.
   Inter-Genoa (Coppa Italia) dibuang: tanggal beda antar sumber Indonesia vs Eropa -> selalu cek jam kick-off di sumber resmi/UTC. Tabel 2. Bundesliga: bundesliga.com + sky.de cocok.
   Adegan "stat" berangka skor pakai "instant": true agar tidak tampil 0-0 saat animasi. Besok malam: preview Brentford vs Arsenal (Kamis 03.15 WIB). Pengikut 18.
+- 2026-12-02 (data 30 hari): Carousel pagi 1 Des reach 0 lagi (3x berturut-turut 0) -> carousel PAGI DIHENTIKAN, ganti Reel pendek "Hasil Semalam" 12-15 dtk.
+  Reel NBA tetap terkuat: Wemby 100 reach, Bucks-Spurs 59 (tonton 4,8 dtk); preview Bayern-Hertha baru 3 reach (tonton 1,6 dtk) -> preview piala/Jerman kurang menarik,
+  preview malam sebaiknya laga Liga Inggris/tim besar yang ramai di Indonesia. Hook angka/skor di frame 1 dipertahankan. Pengikut 18 (stagnan), belum ada komentar.
+  Pagi ini: Reel Bayern 6-1 Hertha (serial lanjutan preview semalam), hook "6-1" frame 1. Malam ini: preview Brentford vs Arsenal (Kamis 03.15 WIB) + EPL tengah pekan.
