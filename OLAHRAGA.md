@@ -46,3 +46,7 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-02 (siang): Reel NBA "Siakam 38 poin, Haliburton kembali" (Pacers 124-107 Cavs) + Bulls balik dari -17 (123-117 Knicks). Hook nama+angka besar frame 1.
   Sumber yang bisa diambil: Reuters (gmanetwork.com), AP (journalgazette.net / wral.com / thescore.com), Yahoo Sports. ESPN/CBS/nba.com gamecast tidak memuat skor (JS) -> cari headline AP lewat WebSearch "extended" lalu fetch sindikasinya.
   Rockets-Raptors dibuang (skor tak terverifikasi). Pengikut 18, belum ada komentar. TikTok belum tersambung di Windsor.
+- 2026-12-02 (malam): Reel preview "Arsenal 3x seri" -> Brentford vs Arsenal (Kamis 03.15 WIB) + story jadwal dini hari (6 laga EPL/La Liga, 2 disorot).
+  Sumber cocok: bola.net + liputan6 + jawapos + starting11 (kick-off), ebnewsdaily (klasemen). footballwebpages/flashscore/merahputih gagal diambil.
+  Persib vs The Cong-Viettel (ACL Two, 17.00 WIB) saat riset baru babak 1 (Persib 1-0, Uilliam Barros) -> PAGI 3 Des: verifikasi skor akhir Persib
+  + hasil EPL dini hari (Brentford-Arsenal, Newcastle-MU dll.) + Barca-Atletico -> Reel "Hasil Semalam". Pengikut 18, belum ada komentar.
