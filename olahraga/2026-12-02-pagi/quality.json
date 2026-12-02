@@ -1,0 +1,15 @@
+{"sesi":"2026-12-02 pagi (07.30 WIB)",
+"konten":["Reel 14,9 dtk 'Hasil Semalam': Bayern 6-1 Hertha (DFB-Pokal 16 besar), hat-trick Pavlovic, Köln & Gladbach tersingkir"],
+"alasan_format":"Carousel pagi 30 Nov & 1 Des reach 0 -> sesuai pelajaran 1 Des, pagi diganti Reel pendek. Lanjutan serial dari preview semalam.",
+"angle_kandidat":[
+ {"judul":"Bayern 6-1 Hertha, hat-trick Pavlovic","alasan":"sambungan langsung preview semalam, data cocok di 4 sumber; DIPILIH"},
+ {"judul":"Malam kejutan Pokal: Kiel 5-2 Köln, Darmstadt 2-1 Gladbach","alasan":"skor hanya 1 sumber (dpa) -> hanya fakta 'tersingkir' yang dipakai"},
+ {"judul":"Carousel klasemen Serie A","alasan":"carousel reach 0, tidak dipilih"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"tanpa narasi (ElevenLabs tier FREE 1152/10000 tapi tier free; Piper dilarang pemilik); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":14.9,
+"sumber_data":{
+ "Bayern 6-1 Hertha; Olise 2', Kimmich 12' (sepak pojok), Pavlovic 22' 82' 90+1', Sessa 45', Bischof 67'":["bundesliga.com match report 40242","ESPN/PA report 401932935","Yahoo/dpa","detik.com d-8779052"],
+ "Menang pertama Bayern sejak 7 Nov / akhiri 3 laga tanpa menang":["bundesliga.com","ESPN/PA","dpa (winless in three)"],
+ "Köln & Gladbach tersingkir oleh tim 2. Bundesliga":["dpa/Yahoo","t-online headline (Köln)","detik headline (Gladbach vs Darmstadt tersingkir)"],
+ "tidak dipakai":"skor Kiel-Köln & Darmstadt-Gladbach (1 sumber), gol 67' kadang tercatat Upamecano (ESPN line) -> 3 sumber Bischof, dipakai Bischof"}}

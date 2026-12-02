@@ -1,0 +1,125 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "DFB-POKAL · 16 BESAR",
+ "cover_scene": 1,
+ "seed": 22,
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "BAYERN VS HERTHA",
+   "num": "6-1",
+   "lines": [
+    "PESTA GOL BAYERN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Hertha, pemuncak 2. Bundesliga, tumbang",
+   "say": "Hertha dihajar enam gol!",
+   "dur": 1.5
+  },
+  {
+   "type": "score",
+   "home": [
+    "FCB",
+    "Bayern",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "away": [
+    "BSC",
+    "Hertha",
+    [
+     70,
+     110,
+     170
+    ]
+   ],
+   "hs": 6,
+   "as": 1,
+   "instant": true,
+   "events": [
+    [
+     "2'",
+     "Olise"
+    ],
+    [
+     "12'",
+     "Kimmich (sepak pojok)"
+    ],
+    [
+     "45'",
+     "Sessa (Hertha)"
+    ],
+    [
+     "67'",
+     "Tom Bischof"
+    ]
+   ],
+   "say": "Olise gol di menit dua.",
+   "dur": 3.0
+  },
+  {
+   "type": "stat",
+   "kicker": "HAT-TRICK",
+   "num": "3",
+   "lines": [
+    "GOL PAVLOVIC"
+   ],
+   "accent": [],
+   "size": 320,
+   "instant": true,
+   "sub": "Menit 22, 82, dan 90+1",
+   "say": "Pavlovic borong tiga gol!",
+   "dur": 2.6
+  },
+  {
+   "type": "stat",
+   "kicker": "PUASA MENANG BERAKHIR",
+   "num": "3",
+   "lines": [
+    "LAGA TANPA",
+    "KEMENANGAN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Bayern menang lagi, pertama sejak 7 November",
+   "say": "Bayern akhirnya menang lagi.",
+   "dur": 2.4
+  },
+  {
+   "type": "stat",
+   "kicker": "KEJUTAN MALAM INI",
+   "num": "2",
+   "lines": [
+    "TIM BUNDESLIGA",
+    "TERSINGKIR"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Köln dan Gladbach kalah dari tim divisi dua",
+   "say": "Köln dan Gladbach tersingkir!",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SIAPA JUARA",
+    "POKAL?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Tulis jagoanmu di komentar",
+   "size": 110,
+   "say": "Tulis jagoanmu di komentar!",
+   "dur": 2.8
+  }
+ ]
+}
