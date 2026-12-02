@@ -43,3 +43,6 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Reel NBA tetap terkuat: Wemby 100 reach, Bucks-Spurs 59 (tonton 4,8 dtk); preview Bayern-Hertha baru 3 reach (tonton 1,6 dtk) -> preview piala/Jerman kurang menarik,
   preview malam sebaiknya laga Liga Inggris/tim besar yang ramai di Indonesia. Hook angka/skor di frame 1 dipertahankan. Pengikut 18 (stagnan), belum ada komentar.
   Pagi ini: Reel Bayern 6-1 Hertha (serial lanjutan preview semalam), hook "6-1" frame 1. Malam ini: preview Brentford vs Arsenal (Kamis 03.15 WIB) + EPL tengah pekan.
+- 2026-12-02 (siang): Reel NBA "Siakam 38 poin, Haliburton kembali" (Pacers 124-107 Cavs) + Bulls balik dari -17 (123-117 Knicks). Hook nama+angka besar frame 1.
+  Sumber yang bisa diambil: Reuters (gmanetwork.com), AP (journalgazette.net / wral.com / thescore.com), Yahoo Sports. ESPN/CBS/nba.com gamecast tidak memuat skor (JS) -> cari headline AP lewat WebSearch "extended" lalu fetch sindikasinya.
+  Rockets-Raptors dibuang (skor tak terverifikasi). Pengikut 18, belum ada komentar. TikTok belum tersambung di Windsor.
