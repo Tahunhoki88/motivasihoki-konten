@@ -1,0 +1,17 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · RABU PAGI WIB",
+ "cover_scene": 0,
+ "seed": 11,
+ "scenes": [
+  {"type":"hook","lines":["SIAKAM","38 POIN"],"accent":[1],"sub":"Haliburton kembali, Pacers hajar Cavs","size":150,"dur":1.6,"instant":true,"say":"Siakam gila, tiga puluh delapan!"},
+  {"type":"score","home":["IND","Pacers",[200,160,40]],"away":["CLE","Cavaliers",[130,40,60]],"hs":124,"as":107,
+   "events":[["IND","Pascal Siakam 38"],["IND","Tyrese Haliburton 12"],["CLE","Donovan Mitchell 27"]],"say":"Pacers menang tujuh belas poin.","dur":3.0},
+  {"type":"stat","kicker":"KUARTER EMPAT","num":"31-16","lines":["PACERS NGAMUK"],"accent":[],"size":260,"instant":true,"sub":"sempat tertinggal 55-63 saat turun minum","say":"Tertinggal, lalu ngamuk di kuarter empat.","dur":2.6},
+  {"type":"stat","kicker":"HALIBURTON KEMBALI","num":"12","lines":["POIN & 6 ASSIST"],"accent":[],"size":300,"sub":"main 15 menit, absen sejak 26 Oktober","say":"Haliburton kembali, dua belas poin.","dur":2.6},
+  {"type":"score","label":"NBA · LAGA LAIN","home":["CHI","Bulls",[170,50,50]],"away":["NYK","Knicks",[60,100,180]],"hs":123,"as":117,
+   "events":[["CHI","Matas Buzelis 26"],["CHI","Jalen Smith 26"],["NYK","Jalen Brunson 27"]],"say":"Bulls balik dari minus tujuh belas!","dur":2.8},
+  {"type":"cta","lines":["MVP","SEMALAM?"],"accent":[1],"sub":"Siakam atau Buzelis?","size":120,"say":"Tulis jagoanmu di komentar!","dur":2.6}
+ ]
+}

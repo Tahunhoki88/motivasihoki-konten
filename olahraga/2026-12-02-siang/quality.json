@@ -1,0 +1,20 @@
+{
+ "sesi": "2026-12-02 siang (13.30 WIB)",
+ "konten": ["Reel 15 dtk: Pacers 124-107 Cavaliers (Siakam 38, Haliburton kembali) + Bulls 123-117 Knicks (NBA Selasa 1 Des waktu AS / Rabu pagi WIB)"],
+ "angle_kandidat": [
+  {"judul":"Siakam 38 poin di laga comeback Haliburton","hook":"SIAKAM 38 POIN","alasan":"angka besar + bintang kembali dari cedera, Pacers balik dari tertinggal; DIPILIH"},
+  {"judul":"Bulls balik dari -17, tekuk Knicks","hook":"BALIK DARI -17","alasan":"dijadikan adegan pendukung"},
+  {"judul":"Rockets 5 menang beruntun, Barnes 39 poin","hook":"5 beruntun","alasan":"sambungan cerita kemarin, tapi skor/angka belum terverifikasi 2 sumber -> dibuang"}
+ ],
+ "nilai": {"HOOK":5, "AKURASI":5, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.67,
+ "audio": "tanpa narasi (ElevenLabs tier FREE 1152/10000; Piper tidak dipakai); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 15.2,
+ "sumber_data": {
+  "Pacers 124-107 Cavaliers, Siakam 38 (season high), Haliburton 12 poin 6 assist, Mitchell 27": ["Reuters via gmanetwork.com", "AP via journalgazette.net", "IndyStar via Yahoo Sports"],
+  "Turun minum Cavs 63-55; kuarter 4 Pacers 31-16": ["Reuters", "IndyStar (63-55)", "AP (31-16)"],
+  "Haliburton absen sejak 26 Okt (hamstring), main ~15 menit": ["Reuters", "AP", "IndyStar 15:37"],
+  "Bulls 123-117 Knicks, balik dari tertinggal 17, 4 menang beruntun, Buzelis 26, Jalen Smith 26, Brunson 27": ["AP via wral.com/thescore.com", "Roundtable via Yahoo Sports", "nba.com caption '4th straight W'"],
+  "tidak dipakai (1 sumber / konflik)": "Siakam 17/23 FG, Merrill 20 vs 11, rebound/assist Siakam, skor Rockets-Raptors"
+ }
+}
