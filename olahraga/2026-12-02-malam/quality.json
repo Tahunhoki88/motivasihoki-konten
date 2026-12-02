@@ -1,0 +1,19 @@
+{"sesi":"2026-12-02 malam (18.30 WIB)",
+"konten":["Reel 18,9 dtk: preview Brentford vs Arsenal (Liga Inggris pekan 13, Kamis 03.15 WIB), hook 'Arsenal 3x seri'","Story jadwal dini hari (6 laga Liga Inggris + Barca-Atletico)"],
+"angle_kandidat":[
+ {"judul":"Brentford (13 poin kandang, 24 gol) tantang Arsenal yang 3x seri beruntun","alasan":"tim besar paling ramai di Indonesia, data cocok di >=2 sumber; DIPILIH (pelajaran: preview malam = EPL tim besar)"},
+ {"judul":"Hasil Viettel vs Persib (ACL Two)","alasan":"saat riset baru babak 1 (Persib 1-0, Uilliam Barros); skor akhir belum terverifikasi 2 sumber -> simpan untuk sesi pagi"},
+ {"judul":"Barcelona vs Atletico 03.30 WIB","alasan":"data H2H/klasemen belum terambil; cukup disorot di story"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"tanpa narasi (ElevenLabs tier FREE, Piper dilarang); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":18.9,
+"sumber_data":{
+ "Kick-off Kamis 3 Des 03.15 WIB (20:15 GMT Rabu), Gtech Community Stadium":["bola.net prediksi-brentford-vs-arsenal-3-desember-2026","liputan6.com 8345943","jawapos.com 2612020425","starting11.com fixtures/brentford-vs-arsenal"],
+ "Arsenal 3 laga beruntun seri (Newcastle 2-2, Dortmund 1-1, City 2-2)":["bola.net","liputan6.com 8345943"],
+ "Klasemen: Arsenal 29, Man City 23, Brentford 20 (ke-6), 12 laga":["ebnewsdaily.co.za 2026/12/02 latest-premier-league-table","bola.net/liputan6 (selisih 6 poin)"],
+ "Brentford 13 poin dari 6 laga kandang, kebobolan 3":["bola.net","liputan6.com"],
+ "Brentford 24 gol (ke-2 setelah Brighton 26), Arsenal 19":["bola.net","liputan6.com","jawapos.com"],
+ "Brentford baru 1 kali menang atas Arsenal di Liga Inggris":["bola.net (H2H PL 6-3-1)","starting11.com (semua kompetisi: Brentford 1 menang)"],
+ "Saka & Zubimendi absen, Rice diragukan":["jawapos.com","bola.net","starting11.com"],
+ "Jadwal story (02.30 Liverpool-Sunderland, City-Leeds, Chelsea-Palace; 03.15 Newcastle-MU, Brentford-Arsenal; 03.30 Barca-Atletico)":["sport.harianjogja.com r-1281122","goalmedia.co jadwal-bola-malam-ini-2-3-desember-2026","surabayainside.com 46783"],
+ "tidak dipakai":"skor 4-0 MU dan 4-0 Everton (1 sumber jelas), larangan Arteta di pinggir lapangan, skor akhir Persib (baru HT)"}}

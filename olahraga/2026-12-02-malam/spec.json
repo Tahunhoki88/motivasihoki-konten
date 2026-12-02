@@ -1,0 +1,17 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "LIGA INGGRIS · PEKAN 13",
+ "cover_scene": 0,
+ "seed": 7,
+ "scenes": [
+  {"type":"hook","lines":["ARSENAL","3X SERI"],"accent":[1],"sub":"beruntun. Malam ini ke markas Brentford","size":150,"dur":1.5,"instant":true,"say":"Arsenal seri tiga kali beruntun!"},
+  {"type":"matchup","home":["BRE","Brentford",[200,160,50]],"away":["ARS","Arsenal",[150,40,48]],"big":"03.15 WIB","sub":"Kamis, 3 Des · Gtech Community Stadium","say":"Brentford lawan Arsenal, Kamis dini hari.","dur":2.6},
+  {"type":"bars","title":"KLASEMEN","items":[["Arsenal",29],["Man City",23],["Brentford",20]],"unit":"poin","note":"Brentford peringkat 6","say":"Arsenal puncak, unggul enam poin.","dur":2.6},
+  {"type":"stat","kicker":"FAKTA 1","num":"13","lines":["POIN DI KANDANG"],"accent":[],"size":300,"sub":"6 laga, cuma kebobolan 3 gol","say":"Brentford galak di kandang.","dur":2.4},
+  {"type":"stat","kicker":"FAKTA 2","num":"24","lines":["GOL BRENTFORD"],"accent":[],"size":300,"sub":"terbanyak kedua di liga. Arsenal: 19","say":"Dua puluh empat gol, lebih tajam!","dur":2.4},
+  {"type":"stat","kicker":"FAKTA 3","num":"1","lines":["KALI MENANG"],"accent":[],"size":300,"sub":"Brentford atas Arsenal di Liga Inggris","say":"Tapi baru sekali kalahkan Arsenal.","dur":2.4},
+  {"type":"stat","kicker":"ARSENAL TANPA","num":"2","lines":["PILAR ABSEN"],"accent":[],"size":300,"sub":"Saka & Zubimendi. Rice diragukan","say":"Saka dan Zubimendi absen.","dur":2.4},
+  {"type":"cta","lines":["SIAPA","MENANG?"],"accent":[1],"sub":"Tulis skormu di komentar","size":120,"say":"Siapa menang menurutmu?","dur":2.6}
+ ]
+}
