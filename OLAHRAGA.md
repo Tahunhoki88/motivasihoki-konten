@@ -50,3 +50,10 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Sumber cocok: bola.net + liputan6 + jawapos + starting11 (kick-off), ebnewsdaily (klasemen). footballwebpages/flashscore/merahputih gagal diambil.
   Persib vs The Cong-Viettel (ACL Two, 17.00 WIB) saat riset baru babak 1 (Persib 1-0, Uilliam Barros) -> PAGI 3 Des: verifikasi skor akhir Persib
   + hasil EPL dini hari (Brentford-Arsenal, Newcastle-MU dll.) + Barca-Atletico -> Reel "Hasil Semalam". Pengikut 18, belum ada komentar.
+- 2026-12-03 (data 30 hari): Preview EPL tim besar (Brentford-Arsenal) reach 60 / tonton 3,7 dtk vs preview Bayern-Hertha 7 -> pelajaran "preview malam = EPL/tim besar" TERBUKTI.
+  Reel NBA Pacers 64, Reel pagi Bayern 6-1 reach 19 (carousel pagi sebelumnya 0) -> Reel pagi lebih baik dari carousel, tapi pagi tetap slot terlemah.
+  Tonton rata-rata masih 3–5 dtk -> pertahankan Reel <=15 dtk & hook angka frame 1. Pengikut 18 (stagnan), belum ada komentar sama sekali.
+  Coba: CTA dengan pertanyaan pilihan sederhana (A atau B) agar memancing komentar pertama.
+- 2026-12-03 (pagi): Reel 15 dtk "Hasil Semalam": hook Persib "6/6" (ACL Two, juara Grup E, 18 poin) + Brentford 1-1 Arsenal (Ouattara 88') + Arsenal 4 seri + Newcastle 2-1 MU.
+  Sumber: ESPN (tabel grup), afu.id, okezone (Persib); AP/ABC + ESPN + CNN Indonesia + bola.net (EPL). Kompas diblokir robots. Hati-hati: artikel Persib lama (14 Okt, laga kandang vs Viettel) muncul di pencarian -> selalu cek tanggal.
+  Event skor: tulis tim pencetak dalam kurung (mis. "Eze (Arsenal)") agar jelas.
