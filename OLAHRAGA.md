@@ -61,3 +61,7 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Baru: adegan "quarters" (papan skor per kuarter animasi, kolom disorot) di tools/sport_reel.py. CTA pilihan "A: Luka atau B: Wemby".
   Sumber: ESPN recap (skor per kuarter) + NerdSports + Sporting Tribune; AP via cfjctoday + thesportsleader. legionreport diblokir robots.
   Pencarian "NBA recap" umum sering memunculkan artikel tanggal lain -> cari per laga ("Tim A Tim B <tanggal>") dan cek tanggal terbit. Pengikut 18, belum ada komentar.
+- 2026-12-03 (malam): Reel 17,5 dtk "3 gol di menit 90+" (Chelsea 2-1 Palace comeback Colwill 90+4'/Estevao; Liverpool 2-1 Sunderland Barcola 90+5') + klasemen atas + adegan matchup Spurs-Fulham 03.00 WIB; story jadwal malam ini.
+  Angle = hasil dramatis yang terlewat di Reel pagi (pola "rekap kedua" seperti Como-Juve 30 Nov) — lebih kuat dari preview laga tim papan tengah. Menit Estevao beda (90+6 Sky vs 90+7 liputan6) -> ditulis "90+".
+  Flashscore news memuat versi laga yang salah (3-1, kartu merah) -> JANGAN pakai flashscore.com/news sebagai sumber. liga.id klasemen bisa basi (Arsenal 29 padahal sudah 30) -> cek jumlah laga.
+  Badge tim warna terang (putih) membuat inisial tak terbaca -> pakai warna gelap/sedang. Juve-Sassuolo dibuang (tanggal beda antar sumber). Pengikut 18, belum ada komentar.
