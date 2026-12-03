@@ -1,0 +1,17 @@
+{"sesi":"2026-12-03 malam (18.30 WIB)",
+"konten":["Reel 17,5 dtk 'Gol menit 90+': Chelsea 2-1 Palace, Liverpool 2-1 Sunderland, klasemen atas, CTA Spurs-Fulham 03.00 WIB","Story jadwal malam ini (Liga Arab Saudi + Tottenham-Fulham)"],
+"angle_kandidat":[
+ {"judul":"3 gol penentu di menit 90+ (Chelsea comeback, Barcola)","alasan":"dramatis, tim besar populer di Indonesia, belum dibahas di Reel pagi; DIPILIH"},
+ {"judul":"Preview Tottenham vs Fulham 03.00 WIB","alasan":"laga kurang besar, H2H tidak terverifikasi; jadi adegan 6 + story"},
+ {"judul":"Juventus vs Sassuolo Coppa Italia","alasan":"tanggal beda antar sumber (2 vs 3 Des) -> dibuang"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":4,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.33,
+"audio":"tanpa narasi (ElevenLabs tier FREE 1152/10000; Piper dilarang pemilik); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":17.5,
+"sumber_data":{
+ "Chelsea 2-1 Palace, Mateta 49', Colwill 90+4'":["liputan6 8347247","chelsea.news 2026/12","Sky Sports 13618364 (90+4)"],
+ "Estevao gol injury time (menit 90+6 vs 90+7 beda -> ditulis '90+')":["Sky Sports","chelsea.news","liputan6","bola.com"],
+ "Chelsea akhiri 3 kekalahan beruntun; Palace juru kunci":["Sky Sports","chelsea.news"],
+ "Liverpool 2-1 Sunderland, Wirtz 9', Isidor 33', Barcola 90+5'":["liputan6","sportingpedia 2026/12/03","anfieldindex 103901"],
+ "Klasemen Arsenal 30, City 26, Liverpool 25 (13 laga)":["liputan6 (City 26, Liv 25)","bola.com (City 26)","AP/ESPN/bola.net pagi (Arsenal unggul 4)"],
+ "Tottenham vs Fulham Jumat 03.00 WIB; Al Shabab-Al Ettifaq 21.40; Al Taawon-Abha 21.45":["liga.id jadwal 3 Des","surabayainside 47027","footballpredictions (tanggal 03-12-2026)"],
+ "tidak dipakai":"versi flashscore (3-1, kartu merah Wharton) bertentangan dengan Sky/chelsea.news; posisi Chelsea (8 vs 9); Juve-Sassuolo; Persis-Deltras (1 sumber)"}}

@@ -1,0 +1,12 @@
+{"sport":"bola","username":"motivasihoki","label":"LIGA INGGRIS · PEKAN 13","cover_scene":0,"seed":31,
+"scenes":[
+ {"type":"stat","kicker":"GOL PENENTU DI MENIT","num":"90+","lines":["3 GOL TELAT"],"accent":[],"size":320,"instant":true,"sub":"Chelsea & Liverpool menang di injury time","say":"Tiga gol di injury time!","dur":1.5},
+ {"type":"score","home":["CHE","Chelsea",[40,70,160]],"away":["CRY","Crystal Palace",[120,60,120]],"hs":2,"as":1,"instant":true,
+  "events":[["49'","Mateta (Palace)"],["90+4'","Colwill (Chelsea)"],["90+","Estevao (Chelsea)"]],"say":"Chelsea comeback dramatis!","dur":3.0},
+ {"type":"stat","kicker":"CHELSEA","num":"3","lines":["KALAH BERUNTUN","BERAKHIR"],"accent":[1],"size":300,"instant":true,"sub":"Palace tetap juru kunci","say":"Tiga kekalahan beruntun berakhir.","dur":2.4},
+ {"type":"score","home":["LIV","Liverpool",[170,30,40]],"away":["SUN","Sunderland",[200,90,50]],"hs":2,"as":1,"instant":true,
+  "events":[["9'","Wirtz (Liverpool)"],["33'","Isidor (Sunderland)"],["90+5'","Barcola (Liverpool)"]],"say":"Barcola menang di menit akhir!","dur":3.0},
+ {"type":"bars","title":"KLASEMEN","items":[["Arsenal",30],["Man City",26],["Liverpool",25]],"unit":"poin","note":"Semua sudah main 13 laga","say":"Papan atas makin rapat.","dur":2.6},
+ {"type":"matchup","home":["TOT","Tottenham",[40,55,100]],"away":["FUL","Fulham",[60,60,60]],"big":"03.00 WIB","sub":"Jumat dini hari, 4 Des · pekan 13","say":"Nanti: Tottenham lawan Fulham.","dur":2.4},
+ {"type":"cta","lines":["GOL TELAT","TERBAIK?"],"accent":[1],"sub":"A: Estevao atau B: Barcola","size":115,"say":"Pilih A atau B di komentar!","dur":2.6}
+]}
