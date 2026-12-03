@@ -1,0 +1,159 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "HASIL SEMALAM · 3 DES",
+ "cover_scene": 1,
+ "seed": 23,
+ "scenes": [
+  {
+   "type": "stat",
+   "kicker": "PERSIB · ACL TWO",
+   "num": "6/6",
+   "lines": [
+    "MENANG SEMPURNA"
+   ],
+   "accent": [],
+   "size": 320,
+   "instant": true,
+   "sub": "18 poin, juara Grup E",
+   "say": "Persib sapu bersih grup!",
+   "dur": 1.5
+  },
+  {
+   "type": "score",
+   "label": "ACL TWO · GRUP E",
+   "home": [
+    "TCV",
+    "The Cong-Viettel",
+    [
+     120,
+     60,
+     60
+    ]
+   ],
+   "away": [
+    "PSB",
+    "Persib",
+    [
+     40,
+     90,
+     170
+    ]
+   ],
+   "hs": 0,
+   "as": 1,
+   "instant": true,
+   "events": [
+    [
+     "30'",
+     "Uilliam Barros"
+    ]
+   ],
+   "say": "Uilliam Barros menit tiga puluh.",
+   "dur": 2.6
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "home": [
+    "BRE",
+    "Brentford",
+    [
+     170,
+     50,
+     50
+    ]
+   ],
+   "away": [
+    "ARS",
+    "Arsenal",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "hs": 1,
+   "as": 1,
+   "instant": true,
+   "events": [
+    [
+     "29'",
+     "Eze (Arsenal)"
+    ],
+    [
+     "88'",
+     "Ouattara (Brentford)"
+    ]
+   ],
+   "say": "Ouattara samakan di menit akhir!",
+   "dur": 3.0
+  },
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "kicker": "ARSENAL",
+   "num": "4",
+   "lines": [
+    "SERI BERUNTUN"
+   ],
+   "accent": [],
+   "size": 320,
+   "instant": true,
+   "sub": "Semua kompetisi. Kini unggul 4 poin dari City",
+   "say": "Empat seri, City makin dekat.",
+   "dur": 2.6
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "home": [
+    "NEW",
+    "Newcastle",
+    [
+     60,
+     60,
+     60
+    ]
+   ],
+   "away": [
+    "MU",
+    "Man United",
+    [
+     180,
+     30,
+     40
+    ]
+   ],
+   "hs": 2,
+   "as": 1,
+   "instant": true,
+   "events": [
+    [
+     "85'",
+     "Barnes (gol ke-2)"
+    ],
+    [
+     "",
+     "Shaw (MU)"
+    ]
+   ],
+   "say": "MU sebelas laga tanpa menang.",
+   "dur": 2.8
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "ARSENAL MASIH",
+    "JUARA?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Tulis pendapatmu di komentar",
+   "size": 110,
+   "say": "Tulis pendapatmu di komentar!",
+   "dur": 2.6
+  }
+ ]
+}

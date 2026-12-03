@@ -1,0 +1,16 @@
+{"sesi":"2026-12-03 pagi (07.30 WIB)",
+"konten":["Reel 15,1 dtk 'Hasil Semalam': Persib 6/6 di ACL Two (Viettel 0-1 Persib), Brentford 1-1 Arsenal, Newcastle 2-1 MU"],
+"alasan_format":"Pelajaran 2 Des: carousel pagi dihentikan (reach 0), Reel pendek. Persib = prioritas Indonesia; Arsenal = sambungan preview semalam.",
+"angle_kandidat":[
+ {"judul":"Persib sempurna 6/6 di ACL Two + Arsenal ditahan Brentford","alasan":"prioritas Indonesia + serial preview semalam; DIPILIH"},
+ {"judul":"Gol menit 88 Ouattara hentikan Arsenal","alasan":"kuat tapi Persib lebih dekat ke audiens Indonesia; jadi adegan 3-4"},
+ {"judul":"MU 11 laga tanpa menang","alasan":"ramai di Indonesia, dimasukkan sebagai adegan 5"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"tanpa narasi (ElevenLabs tier FREE; Piper dilarang pemilik); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":15.1,
+"sumber_data":{
+ "The Cong-Viettel 0-1 Persib, Uilliam Barros 30', Persib 6M 18 poin juara Grup E":["ESPN match 401912739 (tabel 6-0-0, 18)","afu.id (18 poin, 6 kemenangan)","okezone 3257585 (1-0, Uilliam 30')"],
+ "Brentford 1-1 Arsenal, Eze 29', Ouattara 88'":["ESPN reaction 50666720","CNN Indonesia 20261203044139","bola.net e93d54","AP/ABC (88th)"],
+ "Arsenal 4 seri beruntun semua kompetisi, unggul 4 poin dari City":["AP/ABC","ESPN","bola.net (selisih 4)"],
+ "Newcastle 2-1 MU, Barnes 2 gol (ke-2 menit 85), Shaw; MU 11 laga tanpa menang":["AP/ABC","ESPN"],
+ "tidak dipakai":"menit gol Shaw (tidak disebut eksplisit), klaim 'klub Indonesia pertama sapu bersih' (1 sumber), menit gol pertama Barnes (1 sumber)"}}
