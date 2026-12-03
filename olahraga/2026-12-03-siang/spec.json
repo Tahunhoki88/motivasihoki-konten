@@ -1,0 +1,18 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · KAMIS PAGI WIB",
+ "cover_scene": 0,
+ "seed": 12,
+ "scenes": [
+  {"type":"hook","lines":["LUKA","45-12-11"],"accent":[1],"sub":"triple-double 45 poin, Lakers comeback","size":160,"dur":1.6,"instant":true,"say":"Luka gila, empat puluh lima!"},
+  {"type":"score","home":["LAL","Lakers",[110,60,160]],"away":["NOP","Pelicans",[40,70,120]],"hs":129,"as":123,
+   "events":[["LAL","Luka Doncic 45"],["LAL","Ziaire Williams 20"],["NOP","Bryce McGowens 22"]],"say":"Lakers menang di New Orleans.","dur":2.8,"instant":true},
+  {"type":"quarters","title":"BALIK DI KUARTER 4","rows":[["LAL",[30,33,29,37]],["NOP",[35,34,29,25]]],"hl":3,
+   "note":"tertinggal 92-98, lalu ngamuk 37-25","say":"Tertinggal enam, lalu ngamuk di kuarter empat.","dur":3.0},
+  {"type":"stat","kicker":"LUKA SEMALAM","num":"7/16","lines":["TRIPOIN"],"accent":[],"size":260,"instant":true,"sub":"plus 5 steal, Lakers kini 17-5","say":"Tujuh tripoin, lima steal.","dur":2.4},
+  {"type":"score","label":"NBA · LAGA LAIN","home":["SAS","Spurs",[120,124,134]],"away":["TOR","Raptors",[170,40,50]],"hs":120,"as":109,
+   "events":[["SAS","Victor Wembanyama 34"],["SAS","Dylan Harper 31"],["TOR","Allen Graves 25"]],"say":"Wemby dan Harper, enam puluh lima poin!","dur":2.8,"instant":true},
+  {"type":"cta","lines":["MVP","SEMALAM?"],"accent":[1],"sub":"A: Luka  atau  B: Wemby","size":120,"say":"Pilih A atau B di komentar!","dur":2.6}
+ ]
+}

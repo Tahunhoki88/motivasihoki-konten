@@ -1,0 +1,19 @@
+{
+ "sesi": "2026-12-03 siang (13.30 WIB)",
+ "konten": ["Reel 15 dtk: Lakers 129-123 Pelicans (Doncic 45-12-11 triple-double, comeback Q4) + Spurs 120-109 Raptors (Wembanyama 34, Harper 31) — NBA Rabu 2 Des waktu AS / Kamis pagi WIB"],
+ "angle_kandidat": [
+  {"judul":"Luka 45-12-11, Lakers comeback di kuarter empat","hook":"LUKA 45-12-11","alasan":"bintang paling populer di Indonesia + angka besar + comeback; DIPILIH"},
+  {"judul":"Wemby & Harper 65 poin","hook":"65 POIN BERDUA","alasan":"sambungan serial Spurs; jadi adegan pendukung"},
+  {"judul":"Bucks (dulu 2 menang) tekuk Knicks, 3 beruntun","hook":"BUCKS 114-103","alasan":"hanya 1 sumber dicek -> tidak dipakai"}
+ ],
+ "nilai": {"HOOK":5, "AKURASI":5, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.67,
+ "audio": "tanpa narasi (ElevenLabs tier FREE 1152/10000; Piper tidak dipakai); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 15.2,
+ "sumber_data": {
+  "Lakers 129-123, per kuarter LAL 30-33-29-37 / NOP 35-34-29-25, Lakers 17-5": ["ESPN recap gameId 401910081", "NerdSports 2 Des 2026", "Sporting Tribune (17-5, Q4 37-25, 98-92 masuk Q4)"],
+  "Doncic 45 poin 12 rebound 11 assist 5 steal, tripoin 7/16; Ziaire Williams 20; McGowens 22": ["NerdSports", "Sporting Tribune"],
+  "Spurs 120-109 Raptors, Wembanyama 34 (11 reb), Harper 31, Graves 25": ["AP/Canadian Press via cfjctoday.com", "KNBR via thesportsleader.com"],
+  "tidak dipakai (1 sumber / konflik)": "rekor 'pertama dalam sejarah 45-pt TD + 5 steal + 5 tripoin', 16 poin Luka di Q4, poin Harper di Q4 (15 vs 16), Bucks-Knicks, 76ers-Nuggets"
+ }
+}

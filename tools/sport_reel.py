@@ -265,8 +265,57 @@ def scene_cta(im, d, sc, t, acc):
     alpha_text(im, (x, yy + 142), s, f, (12, 14, 20), a)
 
 
+def scene_quarters(im, d, sc, t, acc):
+    """Papan skor per kuarter: {"type":"quarters","title":"...","rows":[["LAL",[30,33,29,37]],["NOP",[35,34,29,25]]],
+    "hl":3 (indeks kolom disorot), "note":"..."}; kolom muncul berurutan, total berjalan."""
+    if sc.get("title"):
+        f = font(64, "Black")
+        alpha_text(im, ((W - text_w(d, sc["title"], f)) // 2, 420), sc["title"], f, WHITE, ease(t / 0.3))
+    rows = sc["rows"]
+    nq = len(rows[0][1])
+    x0, cw, y0, rh = 250, 140, 600, 170
+    hdr = font(40, "Bold")
+    hl = sc.get("hl", -1)
+    for q in range(nq):
+        lab = f"Q{q + 1}"
+        cx = x0 + q * cw + cw // 2
+        alpha_text(im, (cx - text_w(d, lab, hdr) // 2, y0), lab, hdr, acc if q == hl else GREY, ease((t - q * 0.18) / 0.3))
+    lab = "TOTAL"
+    cx = x0 + nq * cw + 90
+    alpha_text(im, (cx - text_w(d, lab, hdr) // 2, y0), lab, hdr, GREY, ease(t / 0.3))
+    if hl >= 0:
+        a = ease((t - hl * 0.18) / 0.3)
+        ov = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        hx = x0 + hl * cw
+        ImageDraw.Draw(ov).rounded_rectangle([hx + 8, y0 - 20, hx + cw - 8, y0 + 70 + rh * len(rows)], radius=20,
+                                             outline=acc + (int(230 * a),), width=4)
+        im.alpha_composite(ov)
+    for r, (code, qs) in enumerate(rows):
+        y = y0 + 80 + r * rh
+        fn = font(60, "Black")
+        alpha_text(im, (60, y + 20), code, fn, WHITE, ease(t / 0.3))
+        tot = 0
+        for q, v in enumerate(qs):
+            p = ease((t - 0.2 - q * 0.18) / 0.4)
+            tot += v * p
+            s = str(round(v * p))
+            fq = font(64, "Black")
+            cx = x0 + q * cw + cw // 2
+            alpha_text(im, (cx - text_w(d, s, fq) // 2, y + 18), s, fq, acc if q == hl else WHITE, ease((t - 0.2 - q * 0.18) / 0.3))
+        s = str(round(tot))
+        ft = font(80, "Black")
+        cx = x0 + nq * cw + 90
+        alpha_text(im, (cx - text_w(d, s, ft) // 2, y + 8), s, ft, WHITE, ease(t / 0.3))
+    if sc.get("note"):
+        fnote = font(54, "Black")
+        yy = y0 + 110 + rh * len(rows)
+        for s in wrap(d, sc["note"], fnote, 900):
+            alpha_text(im, ((W - text_w(d, s, fnote)) // 2, yy), s, fnote, acc, ease((t - 1.0) / 0.3))
+            yy += 66
+
+
 DRAW = {"hook": scene_hook, "matchup": scene_matchup, "bars": scene_bars, "stat": scene_stat,
-        "score": scene_score, "cta": scene_cta}
+        "score": scene_score, "cta": scene_cta, "quarters": scene_quarters}
 
 
 def render_frame(bg, spec, sc, t, acc):
