@@ -57,3 +57,7 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-03 (pagi): Reel 15 dtk "Hasil Semalam": hook Persib "6/6" (ACL Two, juara Grup E, 18 poin) + Brentford 1-1 Arsenal (Ouattara 88') + Arsenal 4 seri + Newcastle 2-1 MU.
   Sumber: ESPN (tabel grup), afu.id, okezone (Persib); AP/ABC + ESPN + CNN Indonesia + bola.net (EPL). Kompas diblokir robots. Hati-hati: artikel Persib lama (14 Okt, laga kandang vs Viettel) muncul di pencarian -> selalu cek tanggal.
   Event skor: tulis tim pencetak dalam kurung (mis. "Eze (Arsenal)") agar jelas.
+- 2026-12-03 (siang): Reel NBA "Luka 45-12-11" (Lakers 129-123 Pelicans, balik dari 92-98 di Q4) + Spurs 120-109 Raptors (Wemby 34, Harper 31). 15 dtk, tanpa narasi (ElevenLabs FREE).
+  Baru: adegan "quarters" (papan skor per kuarter animasi, kolom disorot) di tools/sport_reel.py. CTA pilihan "A: Luka atau B: Wemby".
+  Sumber: ESPN recap (skor per kuarter) + NerdSports + Sporting Tribune; AP via cfjctoday + thesportsleader. legionreport diblokir robots.
+  Pencarian "NBA recap" umum sering memunculkan artikel tanggal lain -> cari per laga ("Tim A Tim B <tanggal>") dan cek tanggal terbit. Pengikut 18, belum ada komentar.
