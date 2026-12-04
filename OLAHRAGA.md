@@ -75,3 +75,15 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-04 (siang): Malam NBA kecil (3 laga) -> Reel 14,8 dtk angle MILESTONE "Klay No. 3 tripoin sepanjang masa" (lewati Ray Allen 2.973) + Heat 125-121 Wizards (balik dari -16). Pantau: milestone/rekor vs rekap laga biasa.
   Sumber: ESPN (AP) + hoopsnightly + Yahoo/AFP + CBS Miami. Hati-hati angka karier "saat momen" vs "akhir laga" (Klay 2.974 saat lewati Allen, lalu +1 tripoin) -> tulis angka rekor yang dilewati, bukan total yg ambigu.
   Bar "bars" tanpa pemisah ribuan (4291) — bisa diperbaiki di renderer. Windsor get_data ter-cache (force_refresh tak tersedia di plan TRIAL) -> postingan hari ini belum muncul; andalkan log repo untuk cek duplikat. Pengikut 18, belum ada komentar.
+
+## ATURAN BARU dari pemilik (4 Des 2026, siang) — berlaku untuk SEMUA sesi berikutnya
+Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat, harusnya pakai animasi untuk memikat."
+1. SETIAP Reel WAJIB bernarasi. Urutan: (a) ElevenLabs Reyy (creative_create_flow + 1 generate_speech per adegan, generations_count 1),
+   lalu unduh content_url dengan curl ke audio/scene_N.mp3 -> tools/voice_files.py. (b) Jika unduhan gagal (4 Des: elevenlabsusercontent.com
+   diblokir proxy cloud, HTTP 403; WebFetch juga ditolak robots) -> JANGAN generate ElevenLabs (buang kredit), langsung Piper:
+   spec "voice_style":"komentator" -> tools/voice.py -> tools/sport_reel.py ... narasi.wav. Reel TANPA suara tidak boleh diposting lagi.
+   (Pelajaran 29 Nov "Piper kaku, jangan dipakai" DIGANTIKAN aturan ini: suara Piper > tanpa suara.)
+2. Tempo lebih pelan: 5-7 adegan, tiap adegan 1 kalimat narasi 8-14 kata (~4-5 dtk), total 25-35 dtk. Jangan lagi Reel 12-15 dtk.
+3. Animasi: tools/sport_reel.py v2 (lapisan gerak aktif default). Cek frame transisi (t = awal adegan + 0,2 dtk) saat QA.
+4. Konten: pilih angle yang paling dekat dengan penonton Indonesia (Timnas/Persib/Persija/Super League, pemain diaspora Indonesia di Eropa,
+   tim besar EPL/La Liga, bintang NBA paling terkenal). Malam NBA kecil -> boleh ganti Reel sepak bola.

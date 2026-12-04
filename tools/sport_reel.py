@@ -23,12 +23,18 @@ spec.json:
 }
 "dur" & "speech" diisi oleh voice.py / voice_files.py; tanpa narasi, isi "dur" sendiri (subtitle berjalan merata).
 "instant": true -> adegan langsung tampil penuh di frame pertama (wajib untuk hook).
-Pelajaran: Piper dinilai kaku oleh pemilik -> jangan dipakai untuk Reel yang diposting; tanpa Reyy, render tanpa narasi. Zona aman: teks penting di y 200..1670.
+v2 (4 Des 2026, permintaan pemilik "harus ada suara, slide jangan terlalu cepat, pakai animasi"):
+  - Lapisan gerak AKTIF default ("motion": false untuk mematikan): latar bergeser pelan, partikel, cahaya aksen berdenyut
+    ikut beat, adegan masuk geser+pop, zoom pelan (Ken Burns), keluar zoom+fade, bola (gambar sendiri) terbang + kilatan
+    di tiap pergantian, efek suara whoosh/impact sintetis.
+  - Adegan minimal 3,6 dtk (hook 2,6 dtk); "min_dur" per adegan bisa diisi. Reel ideal 25-35 dtk.
+  - WAJIB ada narasi: ElevenLabs Reyy -> tools/voice_files.py; bila unduhan audio gagal -> Piper voice_style "komentator".
+Zona aman: teks penting di y 200..1670. Render ~3 dtk per detik video.
 Hasil: MP4 H.264/AAC 30 fps + <output>_cover.jpg (adegan "cover_scene", default 1).
 """
 import json, math, os, subprocess, sys, tempfile, wave
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sport_common import (WHITE, GREY, DARK, font, accent_for, background, text_w, center, wrap, team_badge)
@@ -176,7 +182,7 @@ def scene_bars(im, d, sc, t, acc):
         d.rounded_rectangle([110, y + 70, 110 + max(bw, 8), y + 150], radius=16, fill=DARK)
         if bw > 8:
             d.rounded_rectangle([110, y + 70, 110 + bw, y + 150], radius=16, fill=col)
-        val = f"{round(v * p)}"
+        val = f"{round(v * p):,}".replace(",", ".")
         fv = font(64, "Black")
         unit = " " + sc.get("unit", "") if sc.get("unit") else ""
         alpha_text(im, (110 + max(bw, 8) + 20 if bw < 700 else 110 + bw - text_w(d, val, fv) - 24, y + 76), val,
@@ -318,16 +324,163 @@ DRAW = {"hook": scene_hook, "matchup": scene_matchup, "bars": scene_bars, "stat"
         "score": scene_score, "cta": scene_cta, "quarters": scene_quarters}
 
 
-def render_frame(bg, spec, sc, t, acc):
-    im = bg.copy().convert("RGBA")
+# ---------- lapisan gerak (v2, 4 Des 2026: pemilik minta lebih banyak animasi & tempo lebih pelan) ----------
+TIN, TOUT = 0.45, 0.22          # durasi transisi masuk / keluar adegan
+MIN_DUR = 3.6                   # adegan minimal 3,6 dtk agar sempat dibaca
+BPM = 112
+
+
+def ball_sprite(sport, r, ang):
+    """Bola digambar sendiri (bukan foto): sepak bola (panel) atau basket (garis)."""
+    S = r * 2 + 8
+    im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    header(im, d, sc.get("label", spec.get("label", "")), acc, t + (1.5 if sc.get("instant") else 0))
+    c = S // 2
+    if sport == "basket":
+        d.ellipse([c - r, c - r, c + r, c + r], fill=(235, 110, 20, 255), outline=(40, 20, 10, 255), width=4)
+        for k in range(2):
+            a = math.radians(ang + 90 * k)
+            dx, dy = math.cos(a) * r, math.sin(a) * r
+            d.line([c - dx, c - dy, c + dx, c + dy], fill=(40, 20, 10, 255), width=4)
+        d.arc([c - r * 1.6, c - r, c - r * 0.2, c + r], -60 + ang, 60 + ang, fill=(40, 20, 10, 255), width=4)
+        d.arc([c + r * 0.2, c - r, c + r * 1.6, c + r], 120 + ang, 240 + ang, fill=(40, 20, 10, 255), width=4)
+    else:
+        d.ellipse([c - r, c - r, c + r, c + r], fill=(245, 247, 250, 255), outline=(30, 30, 30, 255), width=3)
+        pr = r * 0.36
+        pts = [(c + pr * math.cos(math.radians(ang + 72 * k - 90)), c + pr * math.sin(math.radians(ang + 72 * k - 90))) for k in range(5)]
+        d.polygon(pts, fill=(25, 25, 30, 255))
+        for k in range(5):
+            a = math.radians(ang + 72 * k - 90)
+            x1, y1 = c + pr * math.cos(a), c + pr * math.sin(a)
+            x2, y2 = c + r * 0.95 * math.cos(a), c + r * 0.95 * math.sin(a)
+            d.line([x1, y1, x2, y2], fill=(30, 30, 30, 255), width=3)
+    return im
+
+
+class Motion:
+    """Latar bergerak + partikel + cahaya berdenyut ikut beat + bola terbang saat transisi."""
+
+    def __init__(self, sport, acc, seed=1):
+        from sport_common import background as bgf
+        self.big = bgf(W + 120, H + 120, sport).convert("RGBA")
+        self.acc, self.sport = acc, sport
+        rng = np.random.default_rng(seed)
+        self.parts = [(rng.uniform(0, W), rng.uniform(0, H), rng.uniform(2, 6), rng.uniform(20, 70), rng.uniform(0, 6.28))
+                      for _ in range(46)]
+        # cahaya radial aksen (pra-hitung 6 tingkat)
+        g = Image.new("L", (W, H), 0)
+        ImageDraw.Draw(g).ellipse([W // 2 - 520, 520, W // 2 + 520, 1480], fill=255)
+        g = g.filter(ImageFilter.GaussianBlur(170))
+        self.glows = []
+        for lv in range(6):
+            a = g.point(lambda v, lv=lv: int(v * (0.10 + 0.05 * lv)))
+            gl = Image.new("RGBA", (W, H), acc + (0,))
+            gl.putalpha(a)
+            self.glows.append(gl)
+        self.balls = [ball_sprite(sport, 46, a) for a in range(0, 360, 15)]
+
+    def frame(self, T, scene_t):
+        ox = int(60 + 50 * math.sin(T * 0.25)); oy = int(60 + 50 * math.cos(T * 0.19))
+        im = self.big.crop((ox, oy, ox + W, oy + H))
+        beat = 60.0 / BPM
+        ph = (T % beat) / beat
+        lv = min(5, int(5 * math.exp(-ph * 5)))
+        im.alpha_composite(self.glows[lv])
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        for x, y, r, sp, phs in self.parts:
+            yy = (y - T * sp) % H
+            xx = x + 14 * math.sin(T * 0.8 + phs)
+            a = int(40 + 50 * (0.5 + 0.5 * math.sin(T * 2 + phs)))
+            d.ellipse([xx - r, yy - r, xx + r, yy + r], fill=self.acc + (a,))
+        im.alpha_composite(ov)
+        return im
+
+    def transition_fx(self, im, scene_t, idx):
+        """Bola melintas + kilatan garis aksen pada awal adegan (kecuali adegan pertama)."""
+        if idx == 0 or scene_t > 0.6:
+            return
+        p = ease(scene_t / 0.6)
+        y = 470 if idx % 2 else 1320
+        x0, x1 = (-120, W + 120) if idx % 2 else (W + 120, -120)
+        x = x0 + (x1 - x0) * p
+        yy = y - math.sin(math.pi * p) * 140
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        d = ImageDraw.Draw(ov)
+        for k in range(1, 7):     # jejak gerak
+            q = max(0.0, p - 0.035 * k)
+            tx = x0 + (x1 - x0) * q; ty = y - math.sin(math.pi * q) * 140
+            r = 40 - 5 * k
+            d.ellipse([tx - r, ty - r, tx + r, ty + r], fill=self.acc + (int(120 / k),))
+        # garis kilat menyapu
+        sx = int(-300 + (W + 600) * ease(scene_t / 0.4))
+        d.polygon([(sx, 0), (sx + 90, 0), (sx - 260, H), (sx - 350, H)], fill=(255, 255, 255, int(40 * (1 - scene_t / 0.6))))
+        im.alpha_composite(ov)
+        b = self.balls[int(scene_t * 40) % len(self.balls)]
+        im.alpha_composite(b, (int(x - b.width / 2), int(yy - b.height / 2)))
+
+
+def render_frame(bg, spec, sc, t, acc, motion=None, T=0.0, idx=0):
+    if motion is None:                      # sampul / mode lama: latar statis
+        im = bg.copy().convert("RGBA")
+    else:
+        im = motion.frame(T, t)
+    tt = t + (1.5 if sc.get("instant") else 0)
     sc["_user"] = spec.get("username", "")
-    DRAW[sc["type"]](im, d, sc, t + (1.5 if sc.get("instant") else 0), acc)
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    DRAW[sc["type"]](layer, ImageDraw.Draw(layer), sc, max(0.0, t - (0.15 if motion and idx else 0)) + (1.5 if sc.get("instant") else 0), acc)
+    if motion is not None:
+        dur = sc["dur"]
+        pin = ease(t / TIN) if idx else 1.0
+        pout = ease((t - (dur - TOUT)) / TOUT) if t > dur - TOUT else 0.0
+        scale = (0.90 + 0.10 * pin) * (1 + 0.035 * t / dur) * (1 + 0.08 * pout)   # pop masuk + zoom pelan (Ken Burns)
+        dx = int((1 - pin) * (W * 0.45) * (1 if idx % 2 else -1))
+        alpha = pin * (1 - pout)
+        if abs(scale - 1) > 0.002:
+            nw, nh = int(W * scale), int(H * scale)
+            ly = layer.resize((nw, nh), Image.BILINEAR)
+            layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+            layer.alpha_composite(ly.crop((max(0, (nw - W) // 2), max(0, (nh - H) // 2), max(0, (nw - W) // 2) + min(W, nw), max(0, (nh - H) // 2) + min(H, nh))),
+                                  (max(0, (W - nw) // 2), max(0, (H - nh) // 2)))
+        if dx:
+            sh = Image.new("RGBA", (W, H), (0, 0, 0, 0)); sh.alpha_composite(layer, (dx, 0)) if dx > 0 else sh.alpha_composite(layer.crop((-dx, 0, W, H)), (0, 0))
+            layer = sh
+        if alpha < 0.999:
+            a = layer.getchannel("A").point(lambda v: int(v * alpha))
+            layer.putalpha(a)
+        im.alpha_composite(layer)
+        motion.transition_fx(im, t, idx)
+    else:
+        im.alpha_composite(layer)
+    d = ImageDraw.Draw(im)
+    header(im, d, sc.get("label", spec.get("label", "")), acc, tt)
     karaoke(im, d, sc, t, acc)
     footer(im, d, spec.get("username", ""))
     return im.convert("RGB")
 
+
+def sfx_track(scenes, total):
+    """Efek suara sintetis: whoosh tiap pergantian adegan, impact saat angka besar mendarat."""
+    n = int(total * SR); out = np.zeros(n, dtype=np.float32)
+    rng = np.random.default_rng(3)
+    L = int(0.5 * SR); tw = np.arange(L) / SR
+    noise = rng.standard_normal(L).astype(np.float32)
+    # whoosh: noise disaring dengan low-pass yang menyapu (perkiraan via rata-rata bergerak bertingkat)
+    env = np.sin(np.pi * np.clip(tw / 0.5, 0, 1)) ** 2
+    k = np.ones(6) / 6
+    wh = np.convolve(noise, k, "same") * env * 0.5
+    wh += np.sin(2 * np.pi * (300 + 900 * tw) * tw) * env * 0.08
+    Li = int(0.6 * SR); ti = np.arange(Li) / SR
+    imp = (np.sin(2 * np.pi * (42 + 70 * np.exp(-ti * 18)) * ti) * np.exp(-ti * 7) * 0.9
+           + rng.standard_normal(Li) * np.exp(-ti * 40) * 0.25)
+    t = 0.0
+    for i, sc in enumerate(scenes):
+        if i:
+            s = int(max(0, t - 0.15) * SR); e = min(n, s + L); out[s:e] += wh[:e - s]
+        if sc["type"] in ("hook", "stat", "score", "cta"):
+            s = int((t + (0.25 if i else 0.0)) * SR); e = min(n, s + Li); out[s:e] += imp[:e - s] * 0.8
+        t += sc["dur"]
+    return out
 
 def synth_music(total, bpm=118, seed=1):
     """Beat ringan sintetis (kick, hi-hat, bass) — bebas hak cipta."""
@@ -373,13 +526,17 @@ def main(spec_path, out, voice=None):
     scenes = spec["scenes"]
     for sc in scenes:
         sc.setdefault("dur", 3.0)
+        if spec.get("motion", True):
+            sc["dur"] = max(sc["dur"], sc.get("min_dur", MIN_DUR if sc["type"] != "hook" else 2.6))
         if not voice and sc.get("say") and not sc.get("speech"):
             sc["speech"] = [0.15, max(0.5, sc["dur"] - 0.5)]   # tanpa narasi: subtitle berjalan merata
     total = sum(sc["dur"] for sc in scenes)
     tmpd = tempfile.mkdtemp()
     # audio
-    music = synth_music(total, seed=spec.get("seed", 1))
-    mix = music * (0.06 if voice else 0.25)
+    music = synth_music(total, bpm=BPM, seed=spec.get("seed", 1))
+    mix = music * (0.10 if voice else 0.25)
+    if spec.get("motion", True):
+        mix += sfx_track(scenes, total) * (0.22 if voice else 0.35)
     if voice:
         v = read_wav(voice)[:len(mix)]
         mix[:len(v)] += v * 0.95
@@ -394,14 +551,17 @@ def main(spec_path, out, voice=None):
                           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "160k", "-ar", "44100", "-shortest", "-movflags", "+faststart", out],
                          stdin=subprocess.PIPE)
-    for sc in scenes:
+    motion = Motion(spec.get("sport", "bola"), acc, spec.get("seed", 1)) if spec.get("motion", True) else None
+    T = 0.0
+    for idx, sc in enumerate(scenes):
         nf = int(round(sc["dur"] * FPS))
         for k in range(nf):
-            p.stdin.write(render_frame(bg, spec, sc, k / FPS, acc).tobytes())
+            p.stdin.write(render_frame(bg, spec, sc, k / FPS, acc, motion, T + k / FPS, idx).tobytes())
+        T += nf / FPS
     p.stdin.close(); p.wait()
     ci = spec.get("cover_scene", 1)
-    cs = dict(scenes[ci]); cs.pop("say", None)
-    render_frame(bg, spec, cs, 5.0, acc).save(os.path.splitext(out)[0] + "_cover.jpg", quality=92)
+    cs = dict(scenes[ci]); cs.pop("say", None); cs["dur"] = 99
+    render_frame(bg, spec, cs, 5.0, acc, Motion(spec.get("sport", "bola"), acc) if motion else None, 1.0, 0).save(os.path.splitext(out)[0] + "_cover.jpg", quality=92)
     print("ok", out, f"{total:.1f}s")
 
 
