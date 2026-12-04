@@ -1,0 +1,120 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · JUMAT PAGI WIB",
+ "cover_scene": 0,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "KLAY",
+    "NO. 3"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "tripoin terbanyak sepanjang masa",
+   "size": 180,
+   "instant": true,
+   "say": "Klay Thompson resmi masuk tiga besar penembak tripoin terbanyak sepanjang masa!"
+  },
+  {
+   "type": "stat",
+   "kicker": "REKOR RAY ALLEN",
+   "num": "2.973",
+   "lines": [
+    "TRIPOIN DILEWATI"
+   ],
+   "accent": [],
+   "size": 230,
+   "instant": true,
+   "sub": "kuarter 3 vs Wizards, sisa 7:16",
+   "say": "Di kuarter ketiga lawan Wizards, dia melewati rekor Ray Allen."
+  },
+  {
+   "type": "bars",
+   "title": "TRIPOIN KARIER",
+   "items": [
+    [
+     "Stephen Curry (No. 1)",
+     4291
+    ],
+    [
+     "Ray Allen (kini No. 4)",
+     2973
+    ]
+   ],
+   "unit": "",
+   "note": "Klay kini di atas Allen, Harden No. 2",
+   "say": "Sekarang, di atas Klay cuma tinggal Stephen Curry dan James Harden.",
+   "instant": true
+  },
+  {
+   "type": "score",
+   "home": [
+    "MIA",
+    "Heat",
+    [
+     150,
+     40,
+     60
+    ]
+   ],
+   "away": [
+    "WAS",
+    "Wizards",
+    [
+     40,
+     70,
+     130
+    ]
+   ],
+   "hs": 125,
+   "as": 121,
+   "events": [
+    [
+     "MIA",
+     "Giannis 29 poin 13 reb"
+    ],
+    [
+     "MIA",
+     "Klay Thompson 18"
+    ],
+    [
+     "WAS",
+     "Kyshawn George 28"
+    ]
+   ],
+   "say": "Heat menang tipis, seratus dua puluh lima lawan seratus dua puluh satu!",
+   "instant": true
+  },
+  {
+   "type": "stat",
+   "kicker": "HEAT SEMPAT TERTINGGAL",
+   "num": "16",
+   "lines": [
+    "POIN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "kuarter 4 milik Heat 42-33",
+   "say": "Padahal Miami sempat tertinggal enam belas poin, lalu ngamuk di kuarter empat!"
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "TEMBUS 3.000",
+    "BULAN INI?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "A: Pasti  atau  B: Belum",
+   "size": 110,
+   "say": "Klay tembus tiga ribu bulan ini? Pilih A atau B di komentar, dan follow ya!"
+  }
+ ],
+ "voice_style": "komentator"
+}
