@@ -1,0 +1,26 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "SUPER LEAGUE · PEKAN 12",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 11,
+ "scenes": [
+  {"type":"hook","lines":["4 GOL","JOSE ENRIQUE"],"accent":[0],"sub":"Persik 4-2 Isenmulang · Jumat sore","size":170,"instant":true,
+   "say":"Jose Enrique borong empat gol, Persik hajar Isenmulang empat dua!"},
+  {"type":"score","home":["PSK","Persik",[120,40,130]],"away":["ISN","Isenmulang",[40,110,80]],"hs":4,"as":2,
+   "events":[["13'","Jose Enrique"],["30'","Jose Enrique"],["39'","Jose Enrique"],["50'","Jose Enrique"]],"instant":true,
+   "say":"Golnya di menit tiga belas, tiga puluh, tiga puluh sembilan, dan lima puluh!"},
+  {"type":"stat","kicker":"PERSIK AKHIRI","num":"5","lines":["LAGA TANPA MENANG"],"accent":[],"size":300,"instant":true,
+   "sub":"Isenmulang cuma balas 2 gol di akhir laga",
+   "say":"Kemenangan ini mengakhiri puasa lima laga tanpa menang Persik di Kediri."},
+  {"type":"score","home":["BAL","Bali United",[150,40,48]],"away":["PSM","PSM",[110,30,40]],"hs":1,"as":1,
+   "events":[["58'","Irfan Jaya (Bali United)"],["60'","Ananda Raehan (PSM)"]],"instant":true,
+   "say":"Di Gianyar, Bali United ditahan PSM satu sama, dua gol cuma berjarak dua menit."},
+  {"type":"matchup","label":"LIGA INGGRIS · BESOK MALAM","home":["CHE","Chelsea",[40,70,150]],"away":["LIV","Liverpool",[150,30,40]],
+   "big":"19.30 WIB","sub":"Sabtu, 5 Des · Stamford Bridge",
+   "say":"Besok malam, big match Chelsea lawan Liverpool, jam tujuh lewat tiga puluh WIB."},
+  {"type":"cta","label":"LIGA INGGRIS · BESOK MALAM","lines":["SIAPA MENANG?"],"accent":[0],"sub":"A: Chelsea  atau  B: Liverpool","size":110,
+   "say":"Siapa menang menurutmu? Jawab A atau B di komentar, dan follow ya!"}
+ ]
+}

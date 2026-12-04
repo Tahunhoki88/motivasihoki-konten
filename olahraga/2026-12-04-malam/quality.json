@@ -1,0 +1,16 @@
+{"sesi":"2026-12-04 malam (18.30 WIB)",
+"konten":["Reel 30,7 dtk 'Jose Enrique 4 gol' (Persik 4-2 Isenmulang) + Bali United 1-1 PSM + matchup Chelsea-Liverpool Sabtu 19.30 WIB + CTA A/B","Story 'Big Match Akhir Pekan': Chelsea-Liverpool Sab 19.30, Tottenham-Arsenal Min 23.30 WIB"],
+"angle_kandidat":[
+ {"judul":"Jose Enrique quattrick, Persik 4-2 Isenmulang","alasan":"berita Indonesia segar (<2 jam), angka besar untuk hook, konten Indonesia terbukti mengangkat reach; DIPILIH"},
+ {"judul":"Preview Chelsea vs Liverpool (Sabtu 19.30 WIB)","alasan":"laga besar tapi baru besok; jadi adegan 5 + story, preview penuh di sesi malam besok"},
+ {"judul":"Bhayangkara vs Persija malam ini (Palembang)","alasan":"jam kick-off hanya 1 sumber (jadwal 30 Nov) -> dibuang"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"Narasi Piper (voice_style komentator) - ElevenLabs tier FREE & unduhan diblokir proxy (aturan 4 Des). max_volume -1.0 dB, mean -14.7 dB",
+"durasi_detik":30.7,
+"sumber_data":{
+ "Persik 4-2 Isenmulang, Enrique 13' 30' 39' 50', pekan 12, Brawijaya":["bola.net 70aec7 (17.29 WIB)","JawaPos 2612040403","IDN Times","Antara megapolitan 567107 (typo 30/30)"],
+ "Persik akhiri 5 laga tanpa menang":["IDN Times","JawaPos"],
+ "Bali United 1-1 PSM, Irfan Jaya 58', Ananda Raehan 60', Gianyar":["JawaPos","IDN Times"],
+ "Chelsea vs Liverpool Sab 5 Des 12.30 GMT = 19.30 WIB, Stamford Bridge":["liverpoolfc.com ticker","footballpredictions.com","starting11.com"],
+ "Tottenham vs Arsenal Min 6 Des 16.30 GMT = 23.30 WIB":["starting11.com","footballpredictions.com","football365 livescore"],
+ "tidak dipakai":"menit gol Isenmulang (84/87 vs 85/88), klaim 'quattrick pertama musim ini' (1 sumber), penalti gagal Bali United (1 sumber), klasemen Bali United (1 sumber), jam Bhayangkara-Persija & Persebaya-Persib (1 sumber)"}}
