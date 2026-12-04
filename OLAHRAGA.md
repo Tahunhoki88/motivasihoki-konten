@@ -75,6 +75,11 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - 2026-12-04 (siang): Malam NBA kecil (3 laga) -> Reel 14,8 dtk angle MILESTONE "Klay No. 3 tripoin sepanjang masa" (lewati Ray Allen 2.973) + Heat 125-121 Wizards (balik dari -16). Pantau: milestone/rekor vs rekap laga biasa.
   Sumber: ESPN (AP) + hoopsnightly + Yahoo/AFP + CBS Miami. Hati-hati angka karier "saat momen" vs "akhir laga" (Klay 2.974 saat lewati Allen, lalu +1 tripoin) -> tulis angka rekor yang dilewati, bukan total yg ambigu.
   Bar "bars" tanpa pemisah ribuan (4291) — bisa diperbaiki di renderer. Windsor get_data ter-cache (force_refresh tak tersedia di plan TRIAL) -> postingan hari ini belum muncul; andalkan log repo untuk cek duplikat. Pengikut 18, belum ada komentar.
+- 2026-12-04 (malam): Reel 30,7 dtk (format v2 + Piper) "Jose Enrique 4 gol" Persik 4-2 Isenmulang + Bali United 1-1 PSM + matchup Chelsea-Liverpool (Sab 19.30 WIB) + CTA A/B;
+  story "Big Match Akhir Pekan" (Chelsea-Liverpool Sab 19.30, Tottenham-Arsenal Min 23.30 WIB). Super League sore (15.30 WIB) = bahan segar untuk sesi malam; berita terbit 17.30-18.05 WIB.
+  Sumber: bola.net + JawaPos + IDN Times + Antara (Antara typo menit). Jam kick-off EPL: starting11 + footballpredictions (+ ticker liverpoolfc.com). bola.com jadwal pekan = 1 sumber, jangan dipakai sendirian.
+  liverpoolfc.com/id/news/* mengembalikan beranda (tak terbaca). mediaindonesia gagal. ESPN gameId Persebaya-Persib = laga lama (Mar 2026) -> cek tanggal.
+  BESOK MALAM (5 Des): preview penuh Chelsea vs Liverpool 19.30 WIB (sesi 18.30 pas 1 jam sebelum kick-off). Pengikut 18, belum ada komentar.
 
 ## ATURAN BARU dari pemilik (4 Des 2026, siang) — berlaku untuk SEMUA sesi berikutnya
 Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat, harusnya pakai animasi untuk memikat."
