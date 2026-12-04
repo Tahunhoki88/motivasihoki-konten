@@ -1,0 +1,17 @@
+{"sesi":"2026-12-04 pagi (07.30 WIB)",
+"konten":["Reel 15,1 dtk 'Hasil Semalam': Tottenham 1-1 Fulham (2 gol dianulir) + klasemen atas + teaser derby London Utara Minggu"],
+"alasan_format":"Semalam hanya 1 laga liga top (Spurs-Fulham). Carousel pagi dihentikan (pelajaran 2 Des) -> Reel pendek; hook angka '2 gol dianulir' + jembatan ke derby Minggu (laga tim besar paling ramai di Indonesia).",
+"angle_kandidat":[
+ {"judul":"2 gol dianulir, Spurs ditahan Fulham + derby Minggu","alasan":"satu-satunya laga besar semalam + teaser NLD; DIPILIH"},
+ {"judul":"Klasemen EPL usai pekan 13 lengkap","alasan":"informatif tapi hook lemah; dipakai sbg adegan 4"},
+ {"judul":"Preview Super League: Bali United vs PSM malam ini","alasan":"lebih cocok untuk sesi malam"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"tanpa narasi (ElevenLabs tier FREE; Piper dilarang pemilik); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+"durasi_detik":15.1,
+"sumber_data":{
+ "Tottenham 1-1 Fulham, Muniz 21', Bergvall 60' (defleksi Bassey)":["CNN Indonesia 20261204054254","thesportsencounter.com 4 Des","berita11.com 4 Des"],
+ "Gol Porro dianulir (pelanggaran), gol Berge dianulir (offside)":["CNN Indonesia","berita11.com","TSE (Porro)"],
+ "Spurs 1 tembakan tepat sasaran":["TSE (1 on target)","berita11 (12 tembakan, 1 tepat sasaran)"],
+ "Klasemen: Arsenal 30, City 26, Liverpool 25; Spurs ke-8 19 poin":["berita11 (tabel lengkap)","TSE (Arsenal 30, Spurs 8/19)","konten terverifikasi 3 Des (30/26/25)"],
+ "Tottenham vs Arsenal Minggu 6 Des, kandang Spurs":["TSE ('Spurs host Arsenal next (Sunday)')","eventmasters.co.uk (Sun 6 Dec, Arsenal (H) dari sisi Spurs)"],
+ "tidak dipakai":"menit gol Berge (43' vs 44'), jam kick-off derby (1 sumber), possession/xG (1 sumber), Chelsea-Liverpool Sabtu (1 sumber)"}}

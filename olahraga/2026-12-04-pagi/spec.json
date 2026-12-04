@@ -1,0 +1,140 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "HASIL SEMALAM · 4 DES",
+ "cover_scene": 1,
+ "seed": 41,
+ "scenes": [
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "kicker": "SPURS 1-1 FULHAM",
+   "num": "2",
+   "lines": [
+    "GOL DIANULIR"
+   ],
+   "accent": [],
+   "size": 360,
+   "instant": true,
+   "sub": "Porro (Spurs) dan Berge (Fulham)",
+   "say": "Dua gol dianulir!",
+   "dur": 1.5
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "home": [
+    "TOT",
+    "Tottenham",
+    [
+     35,
+     45,
+     95
+    ]
+   ],
+   "away": [
+    "FUL",
+    "Fulham",
+    [
+     85,
+     85,
+     90
+    ]
+   ],
+   "hs": 1,
+   "as": 1,
+   "instant": true,
+   "events": [
+    [
+     "21'",
+     "Muniz (Fulham)"
+    ],
+    [
+     "60'",
+     "Bergvall (Spurs)"
+    ]
+   ],
+   "say": "Bergvall selamatkan Spurs.",
+   "dur": 2.8
+  },
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · PEKAN 13",
+   "kicker": "SPURS CUMA",
+   "num": "1",
+   "lines": [
+    "TEMBAKAN TEPAT SASARAN"
+   ],
+   "accent": [],
+   "size": 360,
+   "instant": true,
+   "sub": "Gol Bergvall pun berbelok kena Bassey",
+   "say": "Satu tembakan, satu gol.",
+   "dur": 2.6
+  },
+  {
+   "type": "bars",
+   "label": "KLASEMEN LIGA INGGRIS",
+   "title": "PAPAN ATAS",
+   "items": [
+    [
+     "Arsenal",
+     30
+    ],
+    [
+     "Man City",
+     26
+    ],
+    [
+     "Liverpool",
+     25
+    ]
+   ],
+   "unit": "poin",
+   "note": "Spurs ke-8 (19 poin)",
+   "say": "Arsenal masih unggul empat poin.",
+   "dur": 3.0,
+   "instant": true
+  },
+  {
+   "type": "matchup",
+   "label": "LIGA INGGRIS · PEKAN 14",
+   "home": [
+    "TOT",
+    "Tottenham",
+    [
+     35,
+     45,
+     95
+    ]
+   ],
+   "away": [
+    "ARS",
+    "Arsenal",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "big": "MINGGU",
+   "sub": "Derby London Utara di kandang Spurs",
+   "say": "Minggu ini derby London Utara!",
+   "dur": 2.6
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SPURS ATAU",
+    "ARSENAL?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Jawab A atau B di komentar",
+   "size": 110,
+   "say": "Tulis jagoanmu di komentar!",
+   "dur": 2.6
+  }
+ ]
+}
