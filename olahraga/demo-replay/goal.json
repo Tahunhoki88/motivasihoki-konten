@@ -1,0 +1,12 @@
+{
+ "username": "motivasihoki",
+ "label": "CONTOH · REPLAY ANIMASI",
+ "kicker": "MENIT 88'",
+ "scorer": {"name": "contoh: penyerang tim merah", "num": "9", "color": [200, 40, 50], "short": [240, 240, 240]},
+ "keeper": {"color": [230, 200, 40]},
+ "shot": "luar_kotak",
+ "target": "atas",
+ "caption": "Tendangan luar kotak, pojok atas!",
+ "voice": true,
+ "lines": [[0.3, "Bola dikuasai di depan kotak penalti."], [2.2, "Tendangan keras!"], [3.6, "Gol! Masuk pojok atas!"], [5.6, "Gila, kipernya cuma bisa melihat!"]]
+}

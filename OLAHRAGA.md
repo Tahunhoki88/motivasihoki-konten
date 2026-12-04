@@ -17,6 +17,8 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
 - tools/sport_common.py — warna, font, latar lapangan/ring, badge tim.
 - tools/sport_reel.py — Reel animasi (hook/matchup/bars/stat/score/cta) + subtitle karaoke + beat. Lihat docstring.
 - tools/sport_story.py — story jadwal laga.
+- tools/sport_anim.py — REPLAY ANIMASI 2D gol (figur pemain & kiper digambar sendiri, bola, jaring bergetar, GOL!, konfeti, penonton,
+  narasi Piper + efek suara). Demo: olahraga/demo-replay/. Hanya pakai gerakan yang tertulis di sumber (posisi tembakan, pojok, menit).
 - tools/sport_card.py — slide carousel 1080x1350 (cover/match/list/fact). Lihat docstring.
 - tools/voice.py (Piper, voice_style "komentator") & tools/voice_files.py (ElevenLabs per adegan).
 
