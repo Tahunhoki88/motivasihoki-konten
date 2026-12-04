@@ -83,6 +83,7 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
    diblokir proxy cloud, HTTP 403; WebFetch juga ditolak robots) -> JANGAN generate ElevenLabs (buang kredit), langsung Piper:
    spec "voice_style":"komentator" -> tools/voice.py -> tools/sport_reel.py ... narasi.wav. Reel TANPA suara tidak boleh diposting lagi.
    (Pelajaran 29 Nov "Piper kaku, jangan dipakai" DIGANTIKAN aturan ini: suara Piper > tanpa suara.)
+   4 Des: pemilik MENYETUJUI demo olahraga/2026-12-04-siang/v2/reel_piper.mp4 (animasi v2 + dub Piper komentator) sebagai standar Reel.
 2. Tempo lebih pelan: 5-7 adegan, tiap adegan 1 kalimat narasi 8-14 kata (~4-5 dtk), total 25-35 dtk. Jangan lagi Reel 12-15 dtk.
 3. Animasi: tools/sport_reel.py v2 (lapisan gerak aktif default). Cek frame transisi (t = awal adegan + 0,2 dtk) saat QA.
 4. Konten: pilih angle yang paling dekat dengan penonton Indonesia (Timnas/Persib/Persija/Super League, pemain diaspora Indonesia di Eropa,
