@@ -72,3 +72,6 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Sumber: CNN Indonesia + thesportsencounter + berita11 (tabel lengkap); jadwal derby: TSE + eventmasters (jam kick-off 1 sumber -> tidak ditulis).
   Adegan "bars" maks 3 item (5 item menabrak subtitle & username) + "instant": true. Sindonews/wartagarut/arsenal.com/spurs-web gagal diambil.
   Malam ini kandidat: Super League Bali United vs PSM (big match Jumat) / Persija tandang + Coppa Italia Juventus; Sabtu-Minggu: Chelsea-Liverpool & derby London Utara.
+- 2026-12-04 (siang): Malam NBA kecil (3 laga) -> Reel 14,8 dtk angle MILESTONE "Klay No. 3 tripoin sepanjang masa" (lewati Ray Allen 2.973) + Heat 125-121 Wizards (balik dari -16). Pantau: milestone/rekor vs rekap laga biasa.
+  Sumber: ESPN (AP) + hoopsnightly + Yahoo/AFP + CBS Miami. Hati-hati angka karier "saat momen" vs "akhir laga" (Klay 2.974 saat lewati Allen, lalu +1 tripoin) -> tulis angka rekor yang dilewati, bukan total yg ambigu.
+  Bar "bars" tanpa pemisah ribuan (4291) — bisa diperbaiki di renderer. Windsor get_data ter-cache (force_refresh tak tersedia di plan TRIAL) -> postingan hari ini belum muncul; andalkan log repo untuk cek duplikat. Pengikut 18, belum ada komentar.
