@@ -65,3 +65,10 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Angle = hasil dramatis yang terlewat di Reel pagi (pola "rekap kedua" seperti Como-Juve 30 Nov) — lebih kuat dari preview laga tim papan tengah. Menit Estevao beda (90+6 Sky vs 90+7 liputan6) -> ditulis "90+".
   Flashscore news memuat versi laga yang salah (3-1, kartu merah) -> JANGAN pakai flashscore.com/news sebagai sumber. liga.id klasemen bisa basi (Arsenal 29 padahal sudah 30) -> cek jumlah laga.
   Badge tim warna terang (putih) membuat inisial tak terbaca -> pakai warna gelap/sedang. Juve-Sassuolo dibuang (tanggal beda antar sumber). Pengikut 18, belum ada komentar.
+- 2026-12-04 (data 30 hari): Reel pagi 3 Des (Persib 6/6 + Arsenal) reach 60 / views 79 = pagi TERBAIK sejauh ini (Bayern 6-1 cuma 19) -> konten Indonesia (Persib/Timnas)
+  di frame 1 mengangkat slot pagi; prioritaskan bila ada. Preview Brentford-Arsenal naik ke 93, Pacers 70. Luka 20 & "gol 90+" 11 (masih <26 jam).
+  Tonton rata-rata tetap 3–5 dtk. Pengikut 18 (stagnan 6 hari), belum ada komentar. TikTok belum tersambung.
+- 2026-12-04 (pagi): Malam sepi (hanya Spurs 1-1 Fulham) -> Reel 15 dtk hook "2 gol dianulir" + 1 tembakan tepat sasaran + klasemen atas + teaser derby Spurs-Arsenal Minggu.
+  Sumber: CNN Indonesia + thesportsencounter + berita11 (tabel lengkap); jadwal derby: TSE + eventmasters (jam kick-off 1 sumber -> tidak ditulis).
+  Adegan "bars" maks 3 item (5 item menabrak subtitle & username) + "instant": true. Sindonews/wartagarut/arsenal.com/spurs-web gagal diambil.
+  Malam ini kandidat: Super League Bali United vs PSM (big match Jumat) / Persija tandang + Coppa Italia Juventus; Sabtu-Minggu: Chelsea-Liverpool & derby London Utara.
