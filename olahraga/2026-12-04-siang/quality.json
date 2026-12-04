@@ -1,0 +1,21 @@
+{
+ "sesi": "2026-12-04 siang (13.30 WIB)",
+ "konten": ["Reel 14,8 dtk: Klay Thompson lewati Ray Allen (No. 3 tripoin sepanjang masa) + Heat 125-121 Wizards (balik dari -16) — NBA Kamis 3 Des waktu AS / Jumat pagi WIB"],
+ "angle_kandidat": [
+  {"judul":"Klay No. 3 sepanjang masa, lewati Ray Allen","hook":"KLAY NO. 3","alasan":"milestone sejarah, nama besar dikenal di Indonesia; DIPILIH"},
+  {"judul":"Heat balik dari -16, menang 4 beruntun","hook":"-16 JADI MENANG","alasan":"comeback; jadi adegan pendukung"},
+  {"judul":"Blazers 40 poin di Q2, Avdija 27-8-10","hook":"40 POIN SEKUARTER","alasan":"laga kurang populer, rebound beda antar sumber; tidak dipakai"}
+ ],
+ "nilai": {"HOOK":5, "AKURASI":5, "KECEPATAN_RELEVANSI":5, "VISUAL":4, "AUDIO":4, "BAHASA":5},
+ "rata_rata": 4.67,
+ "audio": "tanpa narasi (ElevenLabs tier FREE 1152/10000; Piper tidak dipakai sesuai pelajaran 29 Nov); beat sintetis + subtitle. max_volume -0.7 dB, mean -14.2 dB",
+ "durasi_detik": 14.8,
+ "sumber_data": {
+  "Heat 125-121 Wizards, Heat 14-7, 4 menang beruntun": ["ESPN recap (AP) gameId 401910086", "hoopsnightly.com", "Yahoo Sports (AFP)"],
+  "Wizards unggul maks 16, Q4 Heat 42-33": ["ESPN (AP)", "hoopsnightly.com"],
+  "Giannis 29 poin 13 reb; Kyshawn George 28": ["ESPN", "hoopsnightly.com", "Yahoo/AFP (Giannis)"],
+  "Klay 18 poin, lewati Ray Allen 2.973, kuarter 3 sisa 7:16, gagal 7 tripoin pertama, Curry 4.291": ["ESPN AU", "CBS Miami (AP)", "Yahoo/AFP"],
+  "tidak dipakai": "total karier Klay akhir laga (2.974 saat melewati Allen, lalu ia cetak 1 tripoin lagi -> angka akhir tak dinyatakan jelas); angka Harden (3.442 vs 3.446 beda); skor per kuarter Q1/Q3 (1 sumber)"
+ },
+ "posting": "create_video_post instagram"
+}

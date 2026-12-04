@@ -1,0 +1,125 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · JUMAT PAGI WIB",
+ "cover_scene": 0,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "KLAY",
+    "NO. 3"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "tripoin terbanyak sepanjang masa",
+   "size": 180,
+   "dur": 1.6,
+   "instant": true,
+   "say": "Klay masuk tiga besar!"
+  },
+  {
+   "type": "stat",
+   "kicker": "REKOR RAY ALLEN",
+   "num": "2.973",
+   "lines": [
+    "TRIPOIN DILEWATI"
+   ],
+   "accent": [],
+   "size": 230,
+   "instant": true,
+   "sub": "kuarter 3, sisa 7:16",
+   "say": "Rekor Ray Allen dilewati.",
+   "dur": 2.6
+  },
+  {
+   "type": "bars",
+   "title": "TRIPOIN KARIER",
+   "items": [
+    [
+     "Stephen Curry (No. 1)",
+     4291
+    ],
+    [
+     "Ray Allen (kini No. 4)",
+     2973
+    ]
+   ],
+   "unit": "",
+   "note": "Klay kini di atas Allen, Harden No. 2",
+   "say": "Di atasnya cuma Curry, Harden.",
+   "dur": 2.8,
+   "instant": true
+  },
+  {
+   "type": "score",
+   "home": [
+    "MIA",
+    "Heat",
+    [
+     150,
+     40,
+     60
+    ]
+   ],
+   "away": [
+    "WAS",
+    "Wizards",
+    [
+     40,
+     70,
+     130
+    ]
+   ],
+   "hs": 125,
+   "as": 121,
+   "events": [
+    [
+     "MIA",
+     "Giannis 29 poin 13 reb"
+    ],
+    [
+     "MIA",
+     "Klay Thompson 18"
+    ],
+    [
+     "WAS",
+     "Kyshawn George 28"
+    ]
+   ],
+   "say": "Heat menang tipis atas Wizards.",
+   "dur": 2.8,
+   "instant": true
+  },
+  {
+   "type": "stat",
+   "kicker": "HEAT SEMPAT TERTINGGAL",
+   "num": "16",
+   "lines": [
+    "POIN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "kuarter 4 milik Heat 42-33",
+   "say": "Sempat tertinggal enam belas poin.",
+   "dur": 2.4
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "TEMBUS 3.000",
+    "BULAN INI?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "A: Pasti  atau  B: Belum",
+   "size": 110,
+   "say": "Pilih A atau B di komentar!",
+   "dur": 2.6
+  }
+ ]
+}
