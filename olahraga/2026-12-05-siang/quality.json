@@ -1,0 +1,16 @@
+{
+ "sesi": "2026-12-05 siang (13.30 WIB)",
+ "konten": "Reel 26,6 dtk: Wemby 40 poin, Spurs 129-122 Mavericks (Piala NBA perempat final, Jumat 4 Des waktu AS)",
+ "angle_kandidat": ["Wemby 40 poin, Spurs ke semifinal (DIPILIH: Wemby = Reel terkuat akun)", "Flagg 38 poin, remaja kedua tembus 2.000 poin setelah LeBron", "Hawks comeback singkirkan LeBron/76ers 107-98"],
+ "nilai": {"hook": 5, "akurasi": 4, "kecepatan_relevansi": 5, "visual": 4, "audio": 4, "bahasa": 4},
+ "suara": "Piper komentator (ElevenLabs tier free, unduhan content_url diblokir proxy -> tidak dipakai)",
+ "audio": {"durasi": 26.57, "max_volume_db": -1.1, "mean_volume_db": -15.4},
+ "sumber": {
+  "skor 129-122, Wemby 40, Harper 31, Flagg 38/7/8, Gafford 32/11/5, babak 1 63-48, unggul 17": ["AP via infonews.ca", "Yahoo Sports", "NBA.com live blog"],
+  "Fox 10 reb 13 ast triple-double": ["AP", "NBA.com"],
+  "Mavs samakan skor kuarter 4": ["Yahoo Sports", "NBA.com"],
+  "semifinal Selasa vs pemenang Memphis-Portland": ["AP", "Yahoo Sports"],
+  "Hawks singkirkan 76ers": ["ESPN recap", "NBA.com"]
+ },
+ "dibuang": ["poin Fox (16 AP vs 19 NBA.com)", "rekor Spurs 19-6 (1 sumber, bentrok dgn 18-5 pra-laga)", "skor per kuarter (1 sumber)", "rebound Wemby (1 sumber)"]
+}

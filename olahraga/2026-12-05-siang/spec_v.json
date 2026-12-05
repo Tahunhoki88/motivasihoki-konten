@@ -1,0 +1,146 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "PIALA NBA · PEREMPAT FINAL",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 21,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "WEMBY",
+    "40 POIN"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Spurs 129-122 Mavericks · lolos semifinal",
+   "size": 160,
+   "instant": true,
+   "say": "Wembanyama empat puluh poin, Spurs lolos semifinal Piala NBA!",
+   "speech": [
+    0.25,
+    4.11
+   ],
+   "dur": 4.71
+  },
+  {
+   "type": "score",
+   "home": [
+    "DAL",
+    "Mavericks",
+    [
+     30,
+     80,
+     160
+    ]
+   ],
+   "away": [
+    "SAS",
+    "Spurs",
+    [
+     90,
+     96,
+     110
+    ]
+   ],
+   "hs": 122,
+   "as": 129,
+   "events": [
+    [
+     "SAS",
+     "Victor Wembanyama 40"
+    ],
+    [
+     "SAS",
+     "Dylan Harper 31"
+    ],
+    [
+     "DAL",
+     "Cooper Flagg 38"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Dallas, Spurs menang seratus dua puluh sembilan, seratus dua puluh dua.",
+   "speech": [
+    0.25,
+    4.532
+   ],
+   "dur": 5.13
+  },
+  {
+   "type": "stat",
+   "kicker": "BABAK PERTAMA",
+   "num": "63-48",
+   "lines": [
+    "SPURS UNGGUL"
+   ],
+   "accent": [],
+   "size": 260,
+   "instant": true,
+   "sub": "sempat unggul 17, Mavs samakan skor di kuarter 4",
+   "say": "Sempat unggul tujuh belas, Mavs malah menyamakan skor.",
+   "speech": [
+    0.25,
+    3.088
+   ],
+   "dur": 3.69
+  },
+  {
+   "type": "stat",
+   "kicker": "DE'AARON FOX",
+   "num": "13",
+   "lines": [
+    "ASSIST"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "plus 10 rebound, triple-double",
+   "say": "Fox triple-double, tiga belas assist, sepuluh rebound.",
+   "speech": [
+    0.25,
+    3.434
+   ],
+   "dur": 4.03
+  },
+  {
+   "type": "stat",
+   "label": "PIALA NBA · KUBU MAVERICKS",
+   "kicker": "COOPER FLAGG",
+   "num": "38",
+   "lines": [
+    "POIN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "7 rebound, 8 assist · Gafford 32 poin",
+   "say": "Cooper Flagg tiga puluh delapan poin, tapi Mavs tetap kalah.",
+   "speech": [
+    0.25,
+    3.68
+   ],
+   "dur": 4.28
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SPURS",
+    "JUARA?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "A: Pasti  atau  B: Belum",
+   "size": 120,
+   "say": "Semifinal Selasa nanti. Spurs juara? Jawab A atau B!",
+   "speech": [
+    0.25,
+    4.153
+   ],
+   "dur": 4.75
+  }
+ ]
+}
