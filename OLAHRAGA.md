@@ -82,6 +82,13 @@ teks sekunder (160,168,180); label kompetisi di atas; @username di bawah. Feed 1
   Sumber: bola.net + JawaPos + IDN Times + Antara (Antara typo menit). Jam kick-off EPL: starting11 + footballpredictions (+ ticker liverpoolfc.com). bola.com jadwal pekan = 1 sumber, jangan dipakai sendirian.
   liverpoolfc.com/id/news/* mengembalikan beranda (tak terbaca). mediaindonesia gagal. ESPN gameId Persebaya-Persib = laga lama (Mar 2026) -> cek tanggal.
   BESOK MALAM (5 Des): preview penuh Chelsea vs Liverpool 19.30 WIB (sesi 18.30 pas 1 jam sebelum kick-off). Pengikut 18, belum ada komentar.
+- 2026-12-05 (data 30 hari): Reel pagi Persib (3 Des) 76 reach, preview Brentford-Arsenal 93, Persik 4 gol (Reel bernarasi v2 pertama) 45 reach & tonton 6,2 dtk
+  (tertinggi kedua; Spurs-Fulham 7,7 dtk) -> narasi + tempo pelan menaikkan waktu tonton. Klay milestone 10 reach -> milestone NBA tanpa bintang top lemah.
+  Pengikut 18 (stagnan 7 hari), belum ada komentar sama sekali.
+- 2026-12-05 (pagi): Reel 29,4 dtk "Hasil Semalam" hook "ARHAN KARTU MERAH" (Bhayangkara 0-0 Persija, Persija puncak 26) + Bologna 1-0 Roma (kalah pertama) + PSG 10 beruntun/Bayern 1-0.
+  Narasi Piper: 7 kalimat <= 10 kata -> 29 dtk (kalimat 12-15 kata = 40 dtk, kepanjangan). Piper harus di-install ulang tiap sesi (pip install piper-tts).
+  Sumber: tvOnenews/IDN/Antara Sumbar (Persija; menit kartu merah beda 84-86 -> "Akhir"), football-italia + sportsdunia (Roma), beIN + particle (PSG), Yahoo/GOAL (Bayern).
+  sportinglife fixtures tidak memuat skor (JS); aroundprague/archysport/mediaindonesia gagal diambil. Malam ini: preview/rekap Chelsea-Liverpool 19.30 WIB.
 
 ## ATURAN BARU dari pemilik (4 Des 2026, siang) — berlaku untuk SEMUA sesi berikutnya
 Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat, harusnya pakai animasi untuk memikat."

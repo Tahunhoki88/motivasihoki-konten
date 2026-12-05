@@ -1,0 +1,183 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "HASIL SEMALAM · 5 DES",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 5,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "ARHAN",
+    "KARTU MERAH"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Bhayangkara 0-0 Persija · Jumat malam",
+   "size": 160,
+   "instant": true,
+   "say": "Baru masuk dari cadangan, Arhan langsung kartu merah!",
+   "speech": [
+    0.25,
+    2.891
+   ],
+   "dur": 3.49
+  },
+  {
+   "type": "score",
+   "label": "SUPER LEAGUE · PEKAN 12",
+   "home": [
+    "BHY",
+    "Bhayangkara",
+    [
+     40,
+     60,
+     120
+    ]
+   ],
+   "away": [
+    "PSJ",
+    "Persija",
+    [
+     160,
+     50,
+     40
+    ]
+   ],
+   "hs": 0,
+   "as": 0,
+   "events": [
+    [
+     "Akhir",
+     "Kartu merah: Arhan (Persija)"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Palembang, Persija ditahan Bhayangkara tanpa gol.",
+   "speech": [
+    0.25,
+    3.146
+   ],
+   "dur": 3.75
+  },
+  {
+   "type": "stat",
+   "label": "SUPER LEAGUE · KLASEMEN",
+   "kicker": "PERSIJA TETAP PUNCAK",
+   "num": "26",
+   "lines": [
+    "POIN DARI 12 LAGA"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Kiper Aqil Savik jadi penyelamat",
+   "say": "Kiper Aqil Savik gemilang, Persija tetap puncak, dua puluh enam poin.",
+   "speech": [
+    0.25,
+    4.238
+   ],
+   "dur": 4.84
+  },
+  {
+   "type": "score",
+   "label": "SERIE A · ITALIA",
+   "home": [
+    "BOL",
+    "Bologna",
+    [
+     130,
+     30,
+     45
+    ]
+   ],
+   "away": [
+    "ROM",
+    "Roma",
+    [
+     150,
+     85,
+     30
+    ]
+   ],
+   "hs": 1,
+   "as": 0,
+   "events": [
+    [
+     "44'",
+     "Pobega (Bologna)"
+    ],
+    [
+     "53'",
+     "Penalti Malen digagalkan"
+    ]
+   ],
+   "instant": true,
+   "say": "Bologna tekuk Roma satu nol, penalti Malen ditepis!",
+   "speech": [
+    0.25,
+    3.216
+   ],
+   "dur": 3.82
+  },
+  {
+   "type": "stat",
+   "label": "SERIE A · ITALIA",
+   "kicker": "ROMA AKHIRNYA KALAH",
+   "num": "1",
+   "lines": [
+    "KEKALAHAN PERTAMA",
+    "MUSIM INI"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Rekor tak terkalahkan Roma di liga putus",
+   "say": "Kekalahan pertama Roma di Serie A musim ini.",
+   "speech": [
+    0.25,
+    2.67
+   ],
+   "dur": 3.27
+  },
+  {
+   "type": "stat",
+   "label": "LIGUE 1 · BUNDESLIGA",
+   "kicker": "PSG MENANG BERUNTUN",
+   "num": "10",
+   "lines": [
+    "LAGA LIGUE 1"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Toulouse 0-2 PSG · Bayern 1-0 Paderborn (Olise 11')",
+   "say": "PSG sepuluh kali menang beruntun, Bayern menang tipis lewat Olise.",
+   "speech": [
+    0.25,
+    4.269
+   ],
+   "dur": 4.87
+  },
+  {
+   "type": "cta",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "lines": [
+    "SIAPA MENANG?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "Chelsea vs Liverpool · 19.30 WIB",
+   "size": 110,
+   "say": "Malam ini Chelsea lawan Liverpool. Siapa menang? Komen dan follow!",
+   "speech": [
+    0.25,
+    4.478
+   ],
+   "dur": 5.08
+  }
+ ]
+}
