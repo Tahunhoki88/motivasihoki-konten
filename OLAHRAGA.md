@@ -102,3 +102,7 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
 3. Animasi: tools/sport_reel.py v2 (lapisan gerak aktif default). Cek frame transisi (t = awal adegan + 0,2 dtk) saat QA.
 4. Konten: pilih angle yang paling dekat dengan penonton Indonesia (Timnas/Persib/Persija/Super League, pemain diaspora Indonesia di Eropa,
    tim besar EPL/La Liga, bintang NBA paling terkenal). Malam NBA kecil -> boleh ganti Reel sepak bola.
+- 2026-12-05 (siang): Reel 26,6 dtk (Piper) "Wemby 40 poin" Spurs 129-122 Mavericks (Piala NBA perempat final) + Fox triple-double + Flagg 38; CTA "Spurs juara? A/B".
+  Kembali ke Wemby (Reel terkuat akun). Sumber: AP (infonews.ca) + Yahoo + NBA.com live blog; ESPN recap Hawks-76ers. legionreport diblokir robots.
+  Angka beda antar sumber dibuang (poin Fox 16 vs 19, rekor Spurs 19-6 vs 18-5 pra-laga). Pencarian "Spurs Mavericks" memunculkan laga lama -> sertakan skor/kata "NBA Cup quarterfinal".
+  ElevenLabs masih FREE (sisa ~8.400 karakter) tapi unduhan diblokir proxy -> Piper. Belum ada komentar. Pengikut 18. Semifinal Spurs Selasa (AS) = bahan sesi siang Rabu.
