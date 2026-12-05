@@ -1,0 +1,205 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "LIGA INGGRIS · MALAM INI",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 23,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "90+4' VS 90+5'",
+    "BIG MATCH"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "Chelsea vs Liverpool · 19.30 WIB",
+   "size": 120,
+   "instant": true,
+   "say": "Dua tim jago gol menit akhir bentrok malam ini di Stamford Bridge!",
+   "speech": [
+    0.25,
+    3.855
+   ],
+   "dur": 4.45
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · RABU LALU",
+   "home": [
+    "CHE",
+    "Chelsea",
+    [
+     40,
+     70,
+     150
+    ]
+   ],
+   "away": [
+    "CRY",
+    "Crystal Palace",
+    [
+     70,
+     60,
+     120
+    ]
+   ],
+   "hs": 2,
+   "as": 1,
+   "events": [
+    [
+     "49'",
+     "Mateta (Palace)"
+    ],
+    [
+     "90+4'",
+     "Colwill (Chelsea)"
+    ],
+    [
+     "90+",
+     "Estevao (Chelsea)"
+    ]
+   ],
+   "instant": true,
+   "say": "Rabu lalu Chelsea comeback lawan Palace lewat dua gol di injury time.",
+   "speech": [
+    0.25,
+    4.111
+   ],
+   "dur": 4.71
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · RABU LALU",
+   "home": [
+    "LIV",
+    "Liverpool",
+    [
+     150,
+     30,
+     40
+    ]
+   ],
+   "away": [
+    "SUN",
+    "Sunderland",
+    [
+     120,
+     60,
+     50
+    ]
+   ],
+   "hs": 2,
+   "as": 1,
+   "events": [
+    [
+     "9'",
+     "Wirtz (Liverpool)"
+    ],
+    [
+     "33'",
+     "Isidor (Sunderland)"
+    ],
+    [
+     "90+5'",
+     "Barcola (Liverpool)"
+    ]
+   ],
+   "instant": true,
+   "say": "Liverpool juga menang dramatis, Barcola jadi penentu di menit sembilan puluh lima.",
+   "speech": [
+    0.25,
+    4.783
+   ],
+   "dur": 5.38
+  },
+  {
+   "type": "stat",
+   "kicker": "LIVERPOOL TERAKHIR MENANG",
+   "num": "2020",
+   "lines": [
+    "DI STAMFORD BRIDGE"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Liga Inggris, September 2020",
+   "say": "Fakta panas, Liverpool belum pernah menang di kandang Chelsea sejak tahun dua ribu dua puluh.",
+   "speech": [
+    0.25,
+    5.358
+   ],
+   "dur": 5.96
+  },
+  {
+   "type": "stat",
+   "kicker": "DUEL PELATIH",
+   "num": "ALONSO",
+   "lines": [
+    "VS IRAOLA"
+   ],
+   "accent": [
+    1
+   ],
+   "size": 190,
+   "instant": true,
+   "sub": "Liverpool kini peringkat 3 · Reece James absen",
+   "say": "Xabi Alonso lawan Andoni Iraola, Liverpool datang sebagai peringkat tiga.",
+   "speech": [
+    0.25,
+    4.73
+   ],
+   "dur": 5.33
+  },
+  {
+   "type": "matchup",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "home": [
+    "CHE",
+    "Chelsea",
+    [
+     40,
+     70,
+     150
+    ]
+   ],
+   "away": [
+    "LIV",
+    "Liverpool",
+    [
+     150,
+     30,
+     40
+    ]
+   ],
+   "big": "19.30 WIB",
+   "sub": "Sabtu, 5 Des · Stamford Bridge",
+   "say": "Kick-off jam tujuh lewat tiga puluh malam ini. Jangan sampai ketinggalan!",
+   "speech": [
+    0.25,
+    4.369
+   ],
+   "dur": 4.97
+  },
+  {
+   "type": "cta",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "lines": [
+    "SIAPA MENANG?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "A: Chelsea  atau  B: Liverpool",
+   "size": 110,
+   "say": "Siapa menang menurutmu? Jawab A atau B di komentar, dan follow ya!",
+   "speech": [
+    0.25,
+    4.369
+   ],
+   "dur": 4.97
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{"sesi":"2026-12-05 malam (18.30 WIB)",
+"konten":["Reel 35,8 dtk preview 'Chelsea vs Liverpool 19.30 WIB' (hook 90+4' vs 90+5', 2 rekap Rabu, fakta 2020, duel pelatih, matchup, CTA A/B)","Story jadwal malam ini EPL pekan 14 (19.30 & 22.00 WIB)"],
+"angle_kandidat":[
+ {"judul":"Duel dua tim pencetak gol menit akhir (90+4' vs 90+5')","alasan":"sambung Reel 'gol 90+' 3 Des + rencana sesi kemarin; kick-off 1 jam lagi; DIPILIH"},
+ {"judul":"Liverpool belum menang di Stamford Bridge sejak 2020","alasan":"fakta kuat tapi kurang visual sebagai hook; jadi adegan 4"},
+ {"judul":"Alonso vs Iraola","alasan":"menarik tapi kurang angka; jadi adegan 5"}],
+"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
+"audio":"Narasi Piper (voice_style komentator) - ElevenLabs FREE & unduhan content_url diblokir proxy (aturan 4 Des). max_volume -1.0 dB, mean -15.6 dB",
+"durasi_detik":35.8,
+"sumber_data":{
+ "Kick-off Sab 5 Des 12.30 GMT = 19.30 WIB, Stamford Bridge":["Al Jazeera 4 Des","Yahoo/Liverpool Offside","Livescore/Pride of London","legz.com.au"],
+ "Chelsea 2-1 Palace (Mateta 49', Colwill 90+4', Estevao 90+), Liverpool 2-1 Sunderland (Wirtz 9', Isidor 33', Barcola 90+5')":["diverifikasi sesi 3 Des malam (Sky, liputan6, AP)","Livescore (Colwill 95')","Anfield Index/Yahoo (Barcola 95')"],
+ "Liverpool terakhir menang di Stamford Bridge (Liga Inggris) Sep 2020":["Al Jazeera","Yahoo/Liverpool Offside (Chelsea tak kalah di kandang vs Liverpool di PL sejak 2020)"],
+ "Liverpool peringkat 3":["The Hard Tackle","Last Word on Sports"],
+ "Pelatih Alonso & Iraola":["semua sumber"],
+ "Reece James absen":["Al Jazeera","Hard Tackle","LWOS","Livescore"],
+ "Pekan 14; Leeds-Ipswich, Villa-Palace, Bournemouth-Hull, MU-Coventry 15.00 GMT = 22.00 WIB":["legz.com.au round-14","footballwebpages (3pm)","Livescore (matchday 14)"],
+ "tidak dipakai":"Forest-Brighton & Brentford-City (jam 1 sumber), Isak 7 gol & Iraola 16 laga tandang tak kalah (1 sumber), status Gakpo/Gravenberch (beda antar sumber), klasemen Chelsea (tak ada sumber)"}}
