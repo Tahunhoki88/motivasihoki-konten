@@ -106,3 +106,7 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Kembali ke Wemby (Reel terkuat akun). Sumber: AP (infonews.ca) + Yahoo + NBA.com live blog; ESPN recap Hawks-76ers. legionreport diblokir robots.
   Angka beda antar sumber dibuang (poin Fox 16 vs 19, rekor Spurs 19-6 vs 18-5 pra-laga). Pencarian "Spurs Mavericks" memunculkan laga lama -> sertakan skor/kata "NBA Cup quarterfinal".
   ElevenLabs masih FREE (sisa ~8.400 karakter) tapi unduhan diblokir proxy -> Piper. Belum ada komentar. Pengikut 18. Semifinal Spurs Selasa (AS) = bahan sesi siang Rabu.
+- 2026-12-05 (malam): Reel 35,8 dtk (Piper) preview "90+4' vs 90+5'" Chelsea vs Liverpool (19.30 WIB, diposting ~18.45 WIB, <1 jam sebelum kick-off) + story jadwal EPL pekan 14 (19.30 & 22.00 WIB).
+  Fakta kuat: Liverpool belum menang di Stamford Bridge (PL) sejak Sep 2020 (Al Jazeera + Yahoo). Sumber preview: Al Jazeera, Hard Tackle, Livescore, LWOS, Yahoo (Liverpool Offside/Anfield Index).
+  legz.com.au fixtures = jam UK (cocok dgn jam yg sudah terverifikasi); footballwebpages basi (semua "3pm"). Kalimat "say" 7 adegan -> 35,8 dtk: batas atas, pangkas 1 adegan bila perlu.
+  Media id Reel 18111388916205538, story 18138156133785528. Pengikut 18, belum ada komentar. PAGI 6 Des: verifikasi skor Chelsea-Liverpool + laga 22.00 WIB -> Reel "Hasil Semalam"; malam 6 Des: derby Tottenham-Arsenal 23.30 WIB.
