@@ -1,18 +1,78 @@
-{"sesi":"2026-12-05 pagi (07.30 WIB)",
-"konten":["Reel 29,4 dtk 'Hasil Semalam': hook Arhan kartu merah (Bhayangkara 0-0 Persija) + Persija puncak 26 poin + Bologna 1-0 Roma (kekalahan pertama Roma) + PSG 10 menang beruntun & Bayern 1-0 Paderborn + CTA Chelsea-Liverpool 19.30 WIB"],
-"angle_kandidat":[
- {"judul":"Arhan kartu merah, Persija ditahan Bhayangkara","alasan":"konten Indonesia di frame 1 terbukti mengangkat slot pagi (Persib 3 Des reach 76); pemain Timnas terkenal; DIPILIH"},
- {"judul":"Roma kalah pertama kali musim ini, penalti Malen gagal","alasan":"hasil mengejutkan, jadi adegan 4-5"},
- {"judul":"PSG 10 menang beruntun","alasan":"rekor tapi kurang dekat penonton Indonesia; adegan 6"}],
-"nilai":{"HOOK":4,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},"rata_rata":4.5,
-"audio":"Narasi Piper (voice_style komentator); tools ElevenLabs gagal dimuat di sesi ini + aturan 4 Des (unduhan diblokir proxy). max_volume -1.1 dB, mean -15.1 dB",
-"durasi_detik":29.4,
-"sumber_data":{
- "Bhayangkara 0-0 Persija, Palembang (Gelora Sriwijaya), pekan 12, Arhan kartu merah menit akhir (84/85/86 beda -> ditulis 'Akhir')":["tvOnenews 481965","IDN Times","Antara Sumbar 793827","goodstats"],
- "Persija 26 poin, puncak, 12 laga":["tvOnenews","Antara Sumbar"],
- "Aqil Savik penyelamat":["IDN Times","Antara Sumbar"],
- "Bologna 1-0 Roma, Pobega 44', penalti Malen 53' ditepis Skorupski, kekalahan liga pertama Roma":["football-italia.net","sportsdunia.com","judul beIN/flashscoreusa/archysport"],
- "Toulouse 0-2 PSG, 10 menang beruntun Ligue 1":["beinsports.com","particle.news","judul CNA via ua.news"],
- "Bayern 1-0 Paderborn, Olise 11'":["Yahoo/GOAL","VAVEL live 11'","judul aroundprague"],
- "Chelsea vs Liverpool Sab 19.30 WIB":["liverpoolfc.com ticker","footballpredictions (sesi 4 Des malam)"]},
-"dibuang":["menit pasti kartu merah Arhan (84/85/86)","13 laga tak terkalahkan Roma (1 sumber terbaca)","menit gol PSG (beIN vs VAVEL beda)","Persita 24 poin (1 sumber)"]}
+{
+ "sesi": "2026-12-05 pagi (07.30 WIB)",
+ "konten": [
+  "Reel 29,4 dtk 'Hasil Semalam': hook Arhan kartu merah (Bhayangkara 0-0 Persija) + Persija puncak 26 poin + Bologna 1-0 Roma (kekalahan pertama Roma) + PSG 10 menang beruntun & Bayern 1-0 Paderborn + CTA Chelsea-Liverpool 19.30 WIB"
+ ],
+ "angle_kandidat": [
+  {
+   "judul": "Arhan kartu merah, Persija ditahan Bhayangkara",
+   "alasan": "konten Indonesia di frame 1 terbukti mengangkat slot pagi (Persib 3 Des reach 76); pemain Timnas terkenal; DIPILIH"
+  },
+  {
+   "judul": "Roma kalah pertama kali musim ini, penalti Malen gagal",
+   "alasan": "hasil mengejutkan, jadi adegan 4-5"
+  },
+  {
+   "judul": "PSG 10 menang beruntun",
+   "alasan": "rekor tapi kurang dekat penonton Indonesia; adegan 6"
+  }
+ ],
+ "nilai": {
+  "HOOK": 4,
+  "AKURASI": 5,
+  "KECEPATAN_RELEVANSI": 5,
+  "VISUAL": 4,
+  "AUDIO": 4,
+  "BAHASA": 5
+ },
+ "rata_rata": 4.5,
+ "audio": "Narasi Piper (voice_style komentator); tools ElevenLabs gagal dimuat di sesi ini + aturan 4 Des (unduhan diblokir proxy). max_volume -1.1 dB, mean -15.1 dB",
+ "durasi_detik": 29.4,
+ "sumber_data": {
+  "Bhayangkara 0-0 Persija, Palembang (Gelora Sriwijaya), pekan 12, Arhan kartu merah menit akhir (84/85/86 beda -> ditulis 'Akhir')": [
+   "tvOnenews 481965",
+   "IDN Times",
+   "Antara Sumbar 793827",
+   "goodstats"
+  ],
+  "Persija 26 poin, puncak, 12 laga": [
+   "tvOnenews",
+   "Antara Sumbar"
+  ],
+  "Aqil Savik penyelamat": [
+   "IDN Times",
+   "Antara Sumbar"
+  ],
+  "Bologna 1-0 Roma, Pobega 44', penalti Malen 53' ditepis Skorupski, kekalahan liga pertama Roma": [
+   "football-italia.net",
+   "sportsdunia.com",
+   "judul beIN/flashscoreusa/archysport"
+  ],
+  "Toulouse 0-2 PSG, 10 menang beruntun Ligue 1": [
+   "beinsports.com",
+   "particle.news",
+   "judul CNA via ua.news"
+  ],
+  "Bayern 1-0 Paderborn, Olise 11'": [
+   "Yahoo/GOAL",
+   "VAVEL live 11'",
+   "judul aroundprague"
+  ],
+  "Chelsea vs Liverpool Sab 19.30 WIB": [
+   "liverpoolfc.com ticker",
+   "footballpredictions (sesi 4 Des malam)"
+  ]
+ },
+ "dibuang": [
+  "menit pasti kartu merah Arhan (84/85/86)",
+  "13 laga tak terkalahkan Roma (1 sumber terbaca)",
+  "menit gol PSG (beIN vs VAVEL beda)",
+  "Persita 24 poin (1 sumber)"
+ ],
+ "posting": {
+  "instagram_media_id": "18138052732667660",
+  "waktu": "~07.55 WIB"
+ },
+ "komentar_dibalas": 0,
+ "pengikut": 18
+}
