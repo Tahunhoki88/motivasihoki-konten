@@ -1,0 +1,215 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "HASIL SEMALAM · 6 DES",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 6,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "CHELSEA 3-0",
+    "LIVERPOOL"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "Barcola kartu merah · Stamford Bridge",
+   "size": 150,
+   "instant": true,
+   "say": "Stamford Bridge berpesta, Liverpool dihajar tiga gol tanpa balas!",
+   "speech": [
+    0.25,
+    4.19
+   ],
+   "dur": 4.79
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · PEKAN 14",
+   "home": [
+    "CHE",
+    "Chelsea",
+    [
+     30,
+     60,
+     140
+    ]
+   ],
+   "away": [
+    "LIV",
+    "Liverpool",
+    [
+     150,
+     30,
+     40
+    ]
+   ],
+   "hs": 3,
+   "as": 0,
+   "events": [
+    [
+     "17'",
+     "Caicedo (Chelsea)"
+    ],
+    [
+     "60'",
+     "Kartu merah: Barcola (Liverpool)"
+    ],
+    [
+     "82'",
+     "Emegha (Chelsea)"
+    ],
+    [
+     "87'",
+     "Estevao (Chelsea)"
+    ]
+   ],
+   "instant": true,
+   "say": "Caicedo buka skor, Barcola diusir, lalu Emegha dan Estevao menutup laga.",
+   "speech": [
+    0.25,
+    5.039
+   ],
+   "dur": 5.64
+  },
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · PEKAN 14",
+   "kicker": "XABI ALONSO",
+   "num": "1",
+   "lines": [
+    "KEMENANGAN PERTAMA",
+    "ATAS LIVERPOOL"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Chelsea naik ke peringkat 6",
+   "say": "Kemenangan pertama Xabi Alonso atas Liverpool, Chelsea naik ke enam.",
+   "speech": [
+    0.25,
+    4.342
+   ],
+   "dur": 4.94
+  },
+  {
+   "type": "score",
+   "label": "LIGA INGGRIS · PEKAN 14",
+   "home": [
+    "MUN",
+    "Man United",
+    [
+     140,
+     25,
+     30
+    ]
+   ],
+   "away": [
+    "COV",
+    "Coventry",
+    [
+     40,
+     90,
+     150
+    ]
+   ],
+   "hs": 3,
+   "as": 1,
+   "events": [
+    [
+     "8'",
+     "Cunha (MU)"
+    ],
+    [
+     "10'",
+     "Cunha (MU)"
+    ],
+    [
+     "30'",
+     "Fernandes (MU)"
+    ],
+    [
+     "Pen.",
+     "Rudoni (Coventry)"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Old Trafford, Cunha borong dua gol, MU tekuk Coventry tiga satu.",
+   "speech": [
+    0.25,
+    4.21
+   ],
+   "dur": 4.81
+  },
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · PEKAN 14",
+   "kicker": "SEMPAT TERTUNDA",
+   "num": "±90",
+   "lines": [
+    "MENIT KARENA",
+    "PROTES SUPORTER"
+   ],
+   "accent": [],
+   "size": 260,
+   "instant": true,
+   "sub": "Kemenangan perdana Pochettino di MU",
+   "say": "Laga sempat tertunda sekitar sembilan puluh menit, tapi Pochettino akhirnya menang perdana.",
+   "speech": [
+    0.25,
+    4.969
+   ],
+   "dur": 5.57
+  },
+  {
+   "type": "matchup",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "home": [
+    "TOT",
+    "Tottenham",
+    [
+     60,
+     60,
+     90
+    ]
+   ],
+   "away": [
+    "ARS",
+    "Arsenal",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "big": "23.30 WIB",
+   "sub": "Minggu, 6 Des · Derby London Utara",
+   "say": "Malam ini derby London Utara, Tottenham lawan Arsenal!",
+   "speech": [
+    0.25,
+    3.587
+   ],
+   "dur": 4.19
+  },
+  {
+   "type": "cta",
+   "label": "DERBY LONDON UTARA",
+   "lines": [
+    "SIAPA MENANG?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "A. Spurs · B. Arsenal",
+   "size": 110,
+   "say": "Spurs atau Arsenal? Komen dan follow!",
+   "speech": [
+    0.25,
+    2.5
+   ],
+   "dur": 3.1
+  }
+ ]
+}
