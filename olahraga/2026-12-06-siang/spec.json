@@ -1,0 +1,26 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "PIALA NBA · PEREMPAT FINAL",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 22,
+ "scenes": [
+  {"type":"hook","lines":["JA MORANT","26 POIN"],"accent":[1],"sub":"tapi disingkirkan mantan timnya","size":150,"instant":true,
+   "say":"Ja Morant dua puluh enam poin, tapi disingkirkan mantan timnya!"},
+  {"type":"score","home":["POR","Trail Blazers",[150,40,48]],"away":["MEM","Grizzlies",[50,70,120]],"hs":88,"as":102,
+   "events":[["MEM","Cam Spencer 24"],["MEM","Ty Jerome 15"],["POR","Ja Morant 26"]],"instant":true,
+   "say":"Di Portland, Grizzlies menang seratus dua, delapan puluh delapan."},
+  {"type":"stat","label":"PIALA NBA · KUBU GRIZZLIES","kicker":"CAM SPENCER","num":"5","lines":["TRIPOIN"],"accent":[],"size":300,"instant":true,
+   "sub":"24 poin dari bangku cadangan","say":"Cam Spencer dari bangku cadangan, lima tripoin, dua puluh empat poin."},
+  {"type":"score","home":["DET","Pistons",[40,70,140]],"away":["BOS","Celtics",[30,110,70]],"hs":103,"as":117,
+   "events":[["BOS","Jayson Tatum 27"]],"instant":true,
+   "say":"Di Detroit, Tatum dua puluh tujuh poin, Celtics menang seratus tujuh belas."},
+  {"type":"stat","kicker":"KUARTER 3","num":"38-23","lines":["CELTICS NGAMUK"],"accent":[],"size":260,"instant":true,
+   "sub":"tertinggal 51-59 di babak pertama","say":"Tertinggal delapan poin saat jeda, Celtics menang kuarter tiga tiga puluh delapan, dua puluh tiga."},
+  {"type":"stat","kicker":"SEMIFINAL · RABU PAGI WIB","num":"4","lines":["TIM TERSISA"],"accent":[],"size":300,"instant":true,
+   "sub":"Spurs vs Grizzlies · Celtics vs Hawks","say":"Semifinal Rabu pagi: Spurs lawan Grizzlies, Celtics lawan Hawks."},
+  {"type":"cta","lines":["SIAPA","JUARA?"],"accent":[1],"sub":"A: Spurs  atau  B: Celtics","size":120,
+   "say":"Siapa juara Piala NBA? Jawab A, Spurs, atau B, Celtics!"}
+ ]
+}

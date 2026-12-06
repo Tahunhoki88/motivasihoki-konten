@@ -1,0 +1,21 @@
+{
+ "sesi": "2026-12-06 siang (13.30 WIB)",
+ "konten": "Reel 35,6 dtk: Ja Morant 26 poin disingkirkan mantan tim (Grizzlies 102-88 Blazers) + Celtics 117-103 Pistons (Tatum 27) + semifinal Piala NBA",
+ "angle_kandidat": [
+  "Ja Morant tersingkir oleh mantan timnya (DIPILIH: drama + bintang terkenal)",
+  "Tatum 27, Celtics balik dari -8 saat jeda",
+  "Semifinal lengkap: Wemby vs Grizzlies (sambungan serial Wemby)"
+ ],
+ "nilai": {"hook": 5, "akurasi": 4, "kecepatan_relevansi": 5, "visual": 4, "audio": 4, "bahasa": 4},
+ "suara": "Piper komentator (ElevenLabs tier free; unduhan content_url diblokir proxy -> tidak dipakai)",
+ "audio": {"durasi": 35.58, "max_volume_db": -1.0, "mean_volume_db": -15.3},
+ "sumber": {
+  "Grizzlies 102-88, Spencer 24 (5 tripoin), Jerome 15, Morant 26 vs mantan tim, semifinal vs Spurs": ["AP via KSL/Yahoo Sports", "NBA.com live blog"],
+  "Celtics 117-103, Tatum 27": ["NBA.com live blog", "Boston.com"],
+  "jeda 59-51 Pistons, kuarter 3 38-23": ["NBA.com (59-51, 89-82)", "Boston.com (38-23)"],
+  "semifinal Celtics vs Hawks Selasa malam AS": ["NBA.com", "Boston.com"],
+  "final Jumat Indianapolis": ["AP", "NBA.com"]
+ },
+ "dibuang": ["Pritchard 23 (1 sumber)", "Ausar Thompson triple-double (1 sumber)", "jam pasti semifinal ET (1 sumber) -> ditulis 'Rabu pagi WIB'", "'semifinal pertama Celtics' (1 sumber)"],
+ "pengikut": null
+}
