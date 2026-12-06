@@ -122,3 +122,9 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   (Tatum 27, kuarter 3 38-23) + semifinal (Spurs-Grizzlies, Celtics-Hawks, Rabu pagi WIB). Angle drama "lawan mantan tim" -> pantau vs Wemby/Luka.
   Sumber: AP (KSL/Yahoo) + NBA.com live blog + Boston.com. NBA.com game/box score & ESPN recap tidak memuat isi (JS); talkbasket gagal diambil.
   Angka 1 sumber dibuang (Pritchard 23, triple-double Ausar, jam pasti semifinal). Media id 18111002575958636. Pengikut 18, belum ada komentar. TikTok belum tersambung.
+- 2026-12-06 (malam): Reel 32,7 dtk (Piper) "Persib comeback 3-1" (Persebaya 1-3 Persib: Rivera pen VAR, Mutombo, Sekulic, Menalo; Persib peringkat 5, 22 poin)
+  + matchup derby Tottenham-Arsenal 23.30 WIB + fakta "Arsenal menang 4 kunjungan terakhir, tapi seri 4 beruntun" + CTA A/B; story "Big Match Malam Ini".
+  Menit gol beda 1 menit (Detik vs Antara/tvOne) -> event skor ditulis sebagai skor berjalan ("1-0","1-1"...) tanpa menit; label "Bbk 2" terlalu lebar (menabrak nama).
+  Inisial tim Indonesia: SBY (Persebaya), BDG (Persib). Berita Super League sore terbit 17.20-17.55 WIB. Sumber: detikSport, Antara Jabar, tvOnenews; derby: VAVEL, Khel Now, Sports Mole.
+  WebFetch langsung tak tersedia -> pakai agent web-fetch. Media id Reel 17946228045387401, story 18121886836801807. Pengikut 18, belum ada komentar.
+  PAGI 7 Des: verifikasi skor derby Tottenham-Arsenal -> Reel "Hasil Semalam" (serial preview -> hasil).
