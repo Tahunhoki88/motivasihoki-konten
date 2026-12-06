@@ -1,23 +1,77 @@
 {
  "sesi": "2026-12-06 pagi (07.30 WIB)",
- "konten": ["Reel 33,5 dtk 'Hasil Semalam': Chelsea 3-0 Liverpool (Barcola merah) + Alonso menang pertama atas Liverpool + MU 3-1 Coventry (tertunda ~90 mnt, perdana Pochettino) + matchup derby Tottenham-Arsenal 23.30 WIB + CTA A/B"],
- "angle_kandidat": [
-  {"judul":"Chelsea 3-0 Liverpool, Barcola merah","alasan":"big match paling ramai, lanjutan serial preview semalam (reach 95); DIPILIH sebagai hook"},
-  {"judul":"MU menang usai laga tertunda protes suporter","alasan":"MU basis fans besar di Indonesia; adegan 4-5"},
-  {"judul":"Teaser Persebaya vs Persib (Min 15.30 WIB)","alasan":"jam baru 1 sumber terbaca -> tidak dipakai; bahan sesi malam"}
+ "konten": [
+  "Reel 33,5 dtk 'Hasil Semalam': Chelsea 3-0 Liverpool (Barcola merah) + Alonso menang pertama atas Liverpool + MU 3-1 Coventry (tertunda ~90 mnt, perdana Pochettino) + matchup derby Tottenham-Arsenal 23.30 WIB + CTA A/B"
  ],
- "nilai": {"HOOK":5,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},
+ "angle_kandidat": [
+  {
+   "judul": "Chelsea 3-0 Liverpool, Barcola merah",
+   "alasan": "big match paling ramai, lanjutan serial preview semalam (reach 95); DIPILIH sebagai hook"
+  },
+  {
+   "judul": "MU menang usai laga tertunda protes suporter",
+   "alasan": "MU basis fans besar di Indonesia; adegan 4-5"
+  },
+  {
+   "judul": "Teaser Persebaya vs Persib (Min 15.30 WIB)",
+   "alasan": "jam baru 1 sumber terbaca -> tidak dipakai; bahan sesi malam"
+  }
+ ],
+ "nilai": {
+  "HOOK": 5,
+  "AKURASI": 5,
+  "KECEPATAN_RELEVANSI": 5,
+  "VISUAL": 4,
+  "AUDIO": 4,
+  "BAHASA": 5
+ },
  "rata_rata": 4.67,
  "audio": "Piper komentator (ElevenLabs tier FREE + unduhan diblokir proxy). max -1.0 dB, mean -14.9 dB",
  "durasi_detik": 33.5,
  "sumber_data": {
-  "Chelsea 3-0 Liverpool; Caicedo 17', Emegha 82', Estevao 87'": ["Al Jazeera (AFP)","Sky Sports report 559577","detikSport d-8784942","ESPN live blog (skor)","liverpoolfc.com match report"],
-  "Barcola kartu merah 60' (kuning kedua)": ["Sky Sports","detikSport","Al Jazeera ('after an hour')"],
-  "Kemenangan pertama Xabi Alonso atas Liverpool; Chelsea ke peringkat 6": ["Al Jazeera","detikSport","ESPN"],
-  "MU 3-1 Coventry: Cunha 8', ~10' (dua menit berselang), Fernandes 30', penalti Rudoni": ["bola.net","Antara Jabar 723283"],
-  "Tertunda ~90 menit karena protes suporter; kemenangan perdana Pochettino": ["Antara Jabar","bola.net ('hampir satu setengah jam')","judul republika/batampos (perdana)"],
-  "Tottenham vs Arsenal Min 6 Des 23.30 WIB": ["starting11","footballpredictions","football365 (sesi 4 Des)"]
+  "Chelsea 3-0 Liverpool; Caicedo 17', Emegha 82', Estevao 87'": [
+   "Al Jazeera (AFP)",
+   "Sky Sports report 559577",
+   "detikSport d-8784942",
+   "ESPN live blog (skor)",
+   "liverpoolfc.com match report"
+  ],
+  "Barcola kartu merah 60' (kuning kedua)": [
+   "Sky Sports",
+   "detikSport",
+   "Al Jazeera ('after an hour')"
+  ],
+  "Kemenangan pertama Xabi Alonso atas Liverpool; Chelsea ke peringkat 6": [
+   "Al Jazeera",
+   "detikSport",
+   "ESPN"
+  ],
+  "MU 3-1 Coventry: Cunha 8', ~10' (dua menit berselang), Fernandes 30', penalti Rudoni": [
+   "bola.net",
+   "Antara Jabar 723283"
+  ],
+  "Tertunda ~90 menit karena protes suporter; kemenangan perdana Pochettino": [
+   "Antara Jabar",
+   "bola.net ('hampir satu setengah jam')",
+   "judul republika/batampos (perdana)"
+  ],
+  "Tottenham vs Arsenal Min 6 Des 23.30 WIB": [
+   "starting11",
+   "footballpredictions",
+   "football365 (sesi 4 Des)"
+  ]
  },
- "dibuang": ["menit penalti Rudoni (50' vs 53')","jumlah laga tanpa menang MU (15 vs 16)","poin MU 11 (1 sumber)","statistik penguasaan bola (tak ada di 2 sumber)","Persebaya vs Persib 15.30 WIB (1 sumber)"],
- "komentar_dibalas": 0
+ "dibuang": [
+  "menit penalti Rudoni (50' vs 53')",
+  "jumlah laga tanpa menang MU (15 vs 16)",
+  "poin MU 11 (1 sumber)",
+  "statistik penguasaan bola (tak ada di 2 sumber)",
+  "Persebaya vs Persib 15.30 WIB (1 sumber)"
+ ],
+ "komentar_dibalas": 0,
+ "posting": {
+  "instagram_media_id": "18148797688516989",
+  "waktu": "~08.15 WIB"
+ },
+ "pengikut": 18
 }

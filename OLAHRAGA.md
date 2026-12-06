@@ -110,3 +110,11 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Fakta kuat: Liverpool belum menang di Stamford Bridge (PL) sejak Sep 2020 (Al Jazeera + Yahoo). Sumber preview: Al Jazeera, Hard Tackle, Livescore, LWOS, Yahoo (Liverpool Offside/Anfield Index).
   legz.com.au fixtures = jam UK (cocok dgn jam yg sudah terverifikasi); footballwebpages basi (semua "3pm"). Kalimat "say" 7 adegan -> 35,8 dtk: batas atas, pangkas 1 adegan bila perlu.
   Media id Reel 18111388916205538, story 18138156133785528. Pengikut 18, belum ada komentar. PAGI 6 Des: verifikasi skor Chelsea-Liverpool + laga 22.00 WIB -> Reel "Hasil Semalam"; malam 6 Des: derby Tottenham-Arsenal 23.30 WIB.
+- 2026-12-06 (data 30 hari): Reel pagi Arhan kartu merah (5 Des, 29 dtk, Piper) reach 115 / views 137 / tonton 11,0 dtk = WAKTU TONTON TERTINGGI sejauh ini;
+  Persik 4 gol (30 dtk, Piper) 104 / 7,8 dtk. Klay milestone 120 reach tapi tonton 1,4 dtk. Preview Chelsea-Liverpool 95 / 3,0 dtk, Wemby 40 poin 32 (baru).
+  -> Reel bernarasi 25-35 dtk dengan konten Indonesia/kartu merah/drama menaikkan waktu tonton 2-3x; pertahankan format v2 + Piper. Pengikut 18 (stagnan 8 hari), belum ada komentar.
+- 2026-12-06 (pagi): Reel 33,5 dtk "Chelsea 3-0 Liverpool" (Barcola merah 60', Caicedo 17'/Emegha 82'/Estevao 87', Alonso menang pertama atas Liverpool) + MU 3-1 Coventry
+  (Cunha 8'/10', Fernandes 30', pen. Rudoni; tertunda ~90 mnt protes suporter; perdana Pochettino) + matchup derby Tottenham-Arsenal 23.30 WIB. Serial preview -> hasil.
+  Sumber: Al Jazeera, Sky (report 559577), detikSport, ESPN live blog, liverpoolfc.com; bola.net + Antara Jabar (MU). premierleague.com news/4430600 & skysports report 531193 = laga Okt 2025 (jangan tertipu judul).
+  premierleague.com matchweek/fixtures & footballwebpages tidak memuat skor. cakaplah/bolaskor gagal diambil. MU "15 vs 16 laga tanpa menang" beda -> dibuang.
+  MALAM 6 Des: Persebaya vs Persib (Min 15.30 WIB, Radar Solo; verifikasi skor) + derby Tottenham vs Arsenal 23.30 WIB -> kandidat Reel "Persebaya-Persib" + preview derby + story jadwal.
