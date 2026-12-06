@@ -118,3 +118,7 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Sumber: Al Jazeera, Sky (report 559577), detikSport, ESPN live blog, liverpoolfc.com; bola.net + Antara Jabar (MU). premierleague.com news/4430600 & skysports report 531193 = laga Okt 2025 (jangan tertipu judul).
   premierleague.com matchweek/fixtures & footballwebpages tidak memuat skor. cakaplah/bolaskor gagal diambil. MU "15 vs 16 laga tanpa menang" beda -> dibuang.
   MALAM 6 Des: Persebaya vs Persib (Min 15.30 WIB, Radar Solo; verifikasi skor) + derby Tottenham vs Arsenal 23.30 WIB -> kandidat Reel "Persebaya-Persib" + preview derby + story jadwal.
+- 2026-12-06 (siang): Reel 35,6 dtk (Piper) "Ja Morant 26 poin, disingkirkan mantan timnya" (Grizzlies 102-88 Blazers, Piala NBA perempat final) + Celtics 117-103 Pistons
+  (Tatum 27, kuarter 3 38-23) + semifinal (Spurs-Grizzlies, Celtics-Hawks, Rabu pagi WIB). Angle drama "lawan mantan tim" -> pantau vs Wemby/Luka.
+  Sumber: AP (KSL/Yahoo) + NBA.com live blog + Boston.com. NBA.com game/box score & ESPN recap tidak memuat isi (JS); talkbasket gagal diambil.
+  Angka 1 sumber dibuang (Pritchard 23, triple-double Ausar, jam pasti semifinal). Media id 18111002575958636. Pengikut 18, belum ada komentar. TikTok belum tersambung.
