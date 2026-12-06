@@ -1,0 +1,22 @@
+{
+ "sesi": "2026-12-06 malam (18.30 WIB)",
+ "konten": ["Reel 32,7 dtk (Piper) 'Persib comeback 3-1' Persebaya 1-3 Persib + preview derby Tottenham vs Arsenal 23.30 WIB + CTA A/B", "Story 'Big Match Malam Ini' Tottenham vs Arsenal 23.30 WIB"],
+ "angle_kandidat": [
+  {"judul":"Persib comeback 3-1 di Surabaya","alasan":"konten Indonesia di frame 1 = pagi terbaik akun (Persib 3 Des); berita <2 jam; DIPILIH"},
+  {"judul":"Preview derby London Utara saja","alasan":"preview EPL besar kuat (93 reach) tapi Arsenal-Spurs sudah di-teaser pagi ini; dipakai sbg adegan 5-7"},
+  {"judul":"Persebaya 6 laga tanpa menang","alasan":"1 sumber (Detik) -> dibuang"}
+ ],
+ "nilai": {"HOOK":5,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},
+ "rata_rata": 4.67,
+ "audio": "Piper komentator (ElevenLabs tier FREE, unduhan content_url diblokir proxy). max -1.0 dB, mean -14.6 dB",
+ "durasi_detik": 32.7,
+ "sumber_data": {
+  "Persebaya 1-3 Persib; Rivera pen (VAR), Mutombo, Sekulic, Menalo": ["detikSport d-8785903", "Antara Jabar 723359", "tvOnenews 482258"],
+  "Menit gol beda 1 menit (Detik 47/77/80 vs Antara+tvOne 48/78/81) -> menit tidak ditulis; '2 gol dalam 3 menit' cocok di semua": ["detik","antara","tvone"],
+  "Persib peringkat 5, 22 poin, 12 laga": ["detikSport", "Antara Jabar"],
+  "Tottenham vs Arsenal 16.30 GMT = 23.30 WIB, Tottenham Hotspur Stadium": ["VAVEL 4 Des", "Khel Now 4 Des", "Sports Mole (4.30pm)"],
+  "Arsenal menang 4 kunjungan terakhir ke kandang Spurs": ["Sports Mole", "VAVEL"],
+  "Arsenal seri 4 laga beruntun (semua kompetisi)": ["VAVEL", "Khel Now (W-D-D-D-D)", "Sports Mole"]
+ },
+ "dibuang": ["Saka absen (Khel Now: sudah latihan)", "poin Spurs 19 (1 sumber sore ini)", "Persebaya 6 laga tanpa menang (1 sumber)"]
+}

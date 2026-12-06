@@ -1,0 +1,147 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "SUPER LEAGUE · PEKAN 12",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "PERSIB",
+    "COMEBACK 3-1"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Tertinggal dulu di Gelora Bung Tomo",
+   "size": 150,
+   "instant": true,
+   "say": "Persib comeback! Tertinggal dulu, menang tiga satu di Surabaya!"
+  },
+  {
+   "type": "score",
+   "home": [
+    "SBY",
+    "Persebaya",
+    [
+     30,
+     110,
+     60
+    ]
+   ],
+   "away": [
+    "BDG",
+    "Persib",
+    [
+     30,
+     70,
+     150
+    ]
+   ],
+   "hs": 1,
+   "as": 3,
+   "events": [
+    [
+     "1-0",
+     "Rivera, pen. (Persebaya)"
+    ],
+    [
+     "1-1",
+     "Mutombo (Persib)"
+    ],
+    [
+     "1-2",
+     "Sekulic (Persib)"
+    ],
+    [
+     "1-3",
+     "Menalo (Persib)"
+    ]
+   ],
+   "instant": true,
+   "say": "Penalti Rivera lewat VAR bikin Persebaya unggul jelang turun minum."
+  },
+  {
+   "type": "stat",
+   "kicker": "BABAK KEDUA",
+   "num": "3",
+   "lines": [
+    "GOL PERSIB",
+    "2 DALAM 3 MENIT"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Mutombo, Sekulic, Menalo",
+   "say": "Babak kedua, Mutombo menyamakan, lalu Sekulic dan Menalo menggila dalam tiga menit."
+  },
+  {
+   "type": "stat",
+   "kicker": "KLASEMEN",
+   "num": "5",
+   "lines": [
+    "PERINGKAT PERSIB"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "22 poin dari 12 laga",
+   "say": "Maung Bandung naik ke peringkat lima dengan dua puluh dua poin."
+  },
+  {
+   "type": "matchup",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "home": [
+    "TOT",
+    "Tottenham",
+    [
+     60,
+     60,
+     90
+    ]
+   ],
+   "away": [
+    "ARS",
+    "Arsenal",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "big": "23.30 WIB",
+   "sub": "Minggu, 6 Des · Derby London Utara",
+   "say": "Malam ini derby London Utara, Tottenham menjamu Arsenal jam setengah dua belas!"
+  },
+  {
+   "type": "stat",
+   "label": "LIGA INGGRIS · MALAM INI",
+   "kicker": "FAKTA DERBY",
+   "num": "4",
+   "lines": [
+    "MENANG BERUNTUN",
+    "ARSENAL DI KANDANG SPURS"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Tapi Arsenal seri 4 laga beruntun",
+   "say": "Arsenal selalu menang di empat kunjungan terakhir, tapi baru seri empat kali beruntun."
+  },
+  {
+   "type": "cta",
+   "label": "DERBY LONDON UTARA",
+   "lines": [
+    "SIAPA MENANG?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "A. Spurs · B. Arsenal",
+   "size": 110,
+   "say": "Spurs atau Arsenal? Komen jawabanmu dan follow!"
+  }
+ ]
+}
