@@ -1,0 +1,22 @@
+{
+ "sesi": "2026-12-07 malam (18.30 WIB)",
+ "konten": ["Reel 33,3 dtk (Piper) 'No. 17 jegal No. 2' PSS 3-2 Persita + klasemen + fakta 0 tim 4 besar menang + matchup Sevilla-Malaga 03.00 WIB + CTA A/B", "Story jadwal malam ini (Venezia-Sassuolo 00.30, Fiorentina-Cagliari 02.45, Sevilla-Malaga 03.00 WIB)"],
+ "angle_kandidat": [
+  {"judul":"PSS (peringkat 17) jegal Persita (no. 2), Persija aman","alasan":"konten Indonesia, kejutan, belum dibahas di akun; DIPILIH"},
+  {"judul":"Preview Sevilla vs Malaga","alasan":"Senin malam tanpa EPL; derbi kurang ramai di Indonesia -> jadi adegan teaser"},
+  {"judul":"Insiden pasca-laga Persebaya-Persib","alasan":"kekerasan/gosip -> dihindari"}
+ ],
+ "nilai": {"HOOK":5,"AKURASI":5,"KECEPATAN_RELEVANSI":4,"VISUAL":4,"AUDIO":4,"BAHASA":5},
+ "rata_rata": 4.5,
+ "audio": "Piper komentator (ElevenLabs tier FREE, unduhan content_url diblokir proxy). max -1.0 dB, mean -15.2 dB",
+ "durasi_detik": 33.3,
+ "sumber_data": {
+  "PSS 3-2 Persita, Maguwoharjo, Min 6 Des; Lorenzen, Ramalingom x2, Fornazari 51', Tocantins 55'; Persita unggul 2-1 babak 1": ["aktualtangerang.com 7 Des", "IDN Times 7 Des (menit 51/55, Persita sempat ke puncak)", "lintasbalikpapan 7 Des"],
+  "Klasemen: Persija 26, Persita 24, Dewa 24, Bali 23, Persib 22; PSS 8 poin (peringkat 17)": ["IDN Times", "lintasbalikpapan"],
+  "Tak ada tim 4 besar menang: Persija 0-0 Bhayangkara, Persita kalah, Dewa seri vs Madura, Bali 1-1 PSM": ["IDN Times", "detikSport", "lintasbalikpapan", "bola.net/JawaPos (Bali-PSM, 4 Des)"],
+  "Sevilla vs Malaga 20.00 GMT = 03.00 WIB Selasa": ["footballpredictions.com", "starting11.com", "surabayainside 7 Des"],
+  "Fiorentina vs Cagliari 20.45 CET = 02.45 WIB": ["fantacalcio.it", "sport-flash", "surabayainside"],
+  "Venezia vs Sassuolo 18.30 CET = 00.30 WIB": ["sport-flash", "surabayainside"]
+ },
+ "dibuang": ["menit penalti Ramalingom (1 sumber)", "Arema 4-2 Persijap (judul saja)", "insiden pemukulan pasca-laga (kekerasan)"]
+}

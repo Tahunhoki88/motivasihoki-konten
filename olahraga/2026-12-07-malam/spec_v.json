@@ -1,0 +1,196 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "SUPER LEAGUE · PEKAN 12",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 11,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "NO. 17",
+    "JEGAL",
+    "NO. 2"
+   ],
+   "accent": [
+    1,
+    2
+   ],
+   "sub": "PSS 3-2 Persita",
+   "size": 150,
+   "instant": true,
+   "say": "Kejutan! Tim peringkat tujuh belas menjegal tim peringkat dua!",
+   "speech": [
+    0.25,
+    3.554
+   ],
+   "dur": 4.15
+  },
+  {
+   "type": "score",
+   "home": [
+    "PSS",
+    "PSS Sleman",
+    [
+     30,
+     110,
+     60
+    ]
+   ],
+   "away": [
+    "TGR",
+    "Persita",
+    [
+     90,
+     50,
+     130
+    ]
+   ],
+   "hs": 3,
+   "as": 2,
+   "events": [
+    [
+     "1-0",
+     "Lorenzen (PSS)"
+    ],
+    [
+     "1-1",
+     "Ramalingom (Persita)"
+    ],
+    [
+     "1-2",
+     "Ramalingom (Persita)"
+    ],
+    [
+     "2-2",
+     "Fornazari (PSS)"
+    ],
+    [
+     "3-2",
+     "Tocantins (PSS)"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Maguwoharjo, Persita sempat unggul dua satu saat turun minum.",
+   "speech": [
+    0.25,
+    3.994
+   ],
+   "dur": 4.59
+  },
+  {
+   "type": "stat",
+   "kicker": "BABAK KEDUA",
+   "num": "4",
+   "lines": [
+    "MENIT",
+    "2 GOL PSS"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Fornazari 51' · Tocantins 55'",
+   "say": "Babak kedua, Fornazari dan Tocantins mencetak dua gol dalam empat menit!",
+   "speech": [
+    0.25,
+    4.132
+   ],
+   "dur": 4.73
+  },
+  {
+   "type": "bars",
+   "title": "KLASEMEN",
+   "items": [
+    [
+     "Persija",
+     26
+    ],
+    [
+     "Persita",
+     24
+    ],
+    [
+     "Dewa United",
+     24
+    ]
+   ],
+   "unit": "poin",
+   "note": "Bali United 23 · Persib 22",
+   "instant": true,
+   "say": "Persija aman di puncak dengan dua puluh enam poin, Persita dan Dewa mengejar.",
+   "speech": [
+    0.25,
+    4.563
+   ],
+   "dur": 5.16
+  },
+  {
+   "type": "stat",
+   "kicker": "FAKTA PEKAN 12",
+   "num": "0",
+   "lines": [
+    "TIM 4 BESAR",
+    "YANG MENANG"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Persija, Persita, Dewa, Bali",
+   "say": "Fakta gila pekan ini: tak satu pun tim empat besar menang!",
+   "speech": [
+    0.25,
+    3.36
+   ],
+   "dur": 3.96
+  },
+  {
+   "type": "matchup",
+   "label": "LA LIGA · DINI HARI",
+   "home": [
+    "SEV",
+    "Sevilla",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "away": [
+    "MAL",
+    "Malaga",
+    [
+     40,
+     80,
+     150
+    ]
+   ],
+   "big": "03.00 WIB",
+   "sub": "Selasa, 8 Des · Derbi Andalusia",
+   "say": "Dini hari nanti, derbi Andalusia, Sevilla lawan Malaga jam tiga pagi.",
+   "speech": [
+    0.25,
+    4.514
+   ],
+   "dur": 5.11
+  },
+  {
+   "type": "cta",
+   "label": "SUPER LEAGUE",
+   "lines": [
+    "PERSIJA JUARA?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "A. Pasti · B. Belum tentu",
+   "size": 110,
+   "say": "Persija juara musim ini? Jawab A atau B, dan follow buat rekap besok pagi!",
+   "speech": [
+    0.25,
+    4.985
+   ],
+   "dur": 5.58
+  }
+ ]
+}
