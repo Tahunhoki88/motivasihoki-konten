@@ -135,3 +135,7 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Sumber: Al Jazeera live blog, ESPN/PA report 401879209 (klasemen lengkap), ANTARA Sumbar, Opta Analyst (theanalyst.com: fakta & rekor, bagus). Pencarian standar memunculkan derby LAMA (Feb 2026, Apr 2024)
   -> untuk hasil semalam pakai WebSearch "extended" + bulan/tahun. Kompas robots, kickoff.com/rri/bolaskor gagal diambil. Serie A Minggu tidak terverifikasi -> dibuang. Media id 18035889176752567. Pengikut 18.
   MALAM 7 Des: cek laga Senin (EPL MNF / Super League sore) + NBA siang.
+- 2026-12-07 (siang): Reel 35,6 dtk (Piper) "Lakers balas" Lakers 117-113 Thunder (pertemuan pertama sejak disapu 0-4 di semifinal Barat, 11 Mei) — Luka 27-10, Reaves 26,
+  Caruso bola keluar 10 dtk tersisa, Lakers 18-5. Angle REVANS/lawan lama -> pantau vs Morant "mantan tim". Sumber: CBS LA (AP) + Bleacher Report; legionreport judul saja.
+  ESPN recap & VAVEL tersimpan versi PRA-LAGA (cache) -> tidak bisa dipakai pagi WIB; CBS News (AP) + Bleacher Report bisa. Wizards-Knicks skor akhir tak terverifikasi -> dibuang.
+  Media id 18342402331276200. Pengikut 18, belum ada komentar. ElevenLabs FREE (sisa ~8.400 karakter) -> Piper.
