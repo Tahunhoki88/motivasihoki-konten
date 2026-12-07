@@ -1,0 +1,159 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · MUSIM REGULER",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 7,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "LAKERS BALAS",
+    "117-113"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Mei lalu disapu 0-4 oleh Thunder",
+   "size": 140,
+   "instant": true,
+   "say": "Mei lalu disapu empat-nol, malam tadi Lakers balas menang!",
+   "speech": [
+    0.25,
+    3.634
+   ],
+   "dur": 4.23
+  },
+  {
+   "type": "score",
+   "home": [
+    "OKC",
+    "Thunder",
+    [
+     40,
+     90,
+     150
+    ]
+   ],
+   "away": [
+    "LAL",
+    "Lakers",
+    [
+     100,
+     50,
+     140
+    ]
+   ],
+   "hs": 113,
+   "as": 117,
+   "events": [
+    [
+     "LAL",
+     "Luka Doncic 27"
+    ],
+    [
+     "LAL",
+     "Austin Reaves 26"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Oklahoma City, Lakers menang seratus tujuh belas, seratus tiga belas.",
+   "speech": [
+    0.25,
+    4.191
+   ],
+   "dur": 4.79
+  },
+  {
+   "type": "stat",
+   "kicker": "LUKA DONCIC",
+   "num": "27-10",
+   "lines": [
+    "POIN · REBOUND"
+   ],
+   "accent": [],
+   "size": 260,
+   "instant": true,
+   "sub": "double-double di kandang Thunder",
+   "say": "Luka Doncic dua puluh tujuh poin dan sepuluh rebound.",
+   "speech": [
+    0.25,
+    3.128
+   ],
+   "dur": 3.73
+  },
+  {
+   "type": "stat",
+   "kicker": "AUSTIN REAVES",
+   "num": "26",
+   "lines": [
+    "POIN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "tandem maut bareng Luka",
+   "say": "Austin Reaves menambah dua puluh enam poin, duet yang bikin repot Thunder.",
+   "speech": [
+    0.25,
+    4.485
+   ],
+   "dur": 5.08
+  },
+  {
+   "type": "stat",
+   "kicker": "DETIK-DETIK AKHIR",
+   "num": "10",
+   "lines": [
+    "DETIK TERSISA"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "bola Caruso lepas keluar lapangan",
+   "say": "Sepuluh detik tersisa, bola Caruso lepas keluar lapangan. Lakers kunci kemenangan.",
+   "speech": [
+    0.25,
+    5.321
+   ],
+   "dur": 5.92
+  },
+  {
+   "type": "stat",
+   "kicker": "REKOR LAKERS",
+   "num": "18-5",
+   "lines": [
+    "MENANG-KALAH"
+   ],
+   "accent": [],
+   "size": 280,
+   "instant": true,
+   "sub": "Thunder kini 11-12",
+   "say": "Lakers kini delapan belas menang, lima kalah. Thunder sebelas, dua belas.",
+   "speech": [
+    0.25,
+    4.718
+   ],
+   "dur": 5.32
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "BINTANG",
+    "LAGA?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "A: Luka  atau  B: Reaves",
+   "size": 120,
+   "say": "Siapa bintangnya? A, Luka, atau B, Reaves? Follow buat rekap NBA tiap siang!",
+   "speech": [
+    0.25,
+    5.92
+   ],
+   "dur": 6.52
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "sesi": "2026-12-07 siang (13.30 WIB)",
+ "konten": "Reel 35,6 dtk (Piper): Lakers 117-113 Thunder, pertemuan pertama sejak disapu 0-4 di semifinal Wilayah Barat (Mei 2026)",
+ "angle_kandidat": [
+  "Lakers balas Thunder setelah disapu 0-4 di playoff (DIPILIH: Luka = bintang terkenal + drama revans)",
+  "Wizards kejutkan Knicks (skor akhir tak terverifikasi -> dibuang)",
+  "Rockets 121-110 Suns (kurang ramai)"
+ ],
+ "nilai": {"hook": 5, "akurasi": 4, "kecepatan_relevansi": 5, "visual": 4, "audio": 4, "bahasa": 4},
+ "suara": "Piper komentator (ElevenLabs tier FREE; unduhan content_url diblokir proxy)",
+ "audio": {"durasi": 35.6, "max_volume_db": -1.0, "mean_volume_db": -15.4},
+ "sumber": {
+  "Lakers 117-113 Thunder": ["CBS LA (AP)", "Bleacher Report", "ESPN/VAVEL judul"],
+  "Doncic 27 poin 10 rebound": ["Bleacher Report", "Legion Report (judul)"],
+  "Reaves 26": ["CBS LA (AP)", "Bleacher Report"],
+  "Caruso bola keluar 10 detik tersisa": ["CBS LA (AP)", "Bleacher Report"],
+  "rekor 18-5 / Thunder 11-12": ["CBS LA (AP) 18-5 & 11-12", "Bleacher Report 18-5; ESPN pra-laga 17-5 & 11-11"],
+  "disapu 0-4 Mei (Game 4, 11 Mei)": ["CBS LA (AP)", "CBS Sports recap 11 Mei 2026"]
+ },
+ "dibuang": ["SGA 23/13 (1 sumber)", "keunggulan Thunder 94-87 & skor per kuarter (1 sumber)", "Thunder kalah 8 dari 10 (1 sumber)", "Wizards 115-112 Knicks (skor akhir tak terverifikasi)"]
+}
