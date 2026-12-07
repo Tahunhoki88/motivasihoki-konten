@@ -1,0 +1,25 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "HASIL SEMALAM · 7 DES",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 8,
+ "scenes": [
+  {"type": "hook", "lines": ["SPURS 1-1", "ARSENAL"], "accent": [1], "sub": "Derby London Utara · seri lagi", "size": 150, "instant": true,
+   "say": "Derby London Utara panas, Arsenal lagi-lagi tertahan imbang!"},
+  {"type": "score", "label": "LIGA INGGRIS · PEKAN 14", "home": ["TOT", "Tottenham", [60, 60, 90]], "away": ["ARS", "Arsenal", [150, 40, 48]], "hs": 1, "as": 1,
+   "events": [["37'", "Kudus (Tottenham)"], ["74'", "Gabriel (Arsenal)"]], "instant": true,
+   "say": "Kudus buka skor lewat voli indah, Gabriel menyamakan lewat sundulan."},
+  {"type": "stat", "label": "LIGA INGGRIS · PEKAN 14", "kicker": "ARSENAL", "num": "4", "lines": ["SERI BERUNTUN", "DI LIGA INGGRIS"], "accent": [], "size": 300, "instant": true,
+   "sub": "Gabriel sundul umpan Rice",
+   "say": "Ini hasil imbang keempat beruntun Arsenal di Liga Inggris."},
+  {"type": "bars", "label": "KLASEMEN LIGA INGGRIS", "title": "KLASEMEN", "items": [["Arsenal", 31], ["Man City", 27], ["Tottenham", 20]], "unit": "poin", "note": "Tottenham peringkat 10", "instant": true,
+   "say": "Arsenal tetap di puncak, tapi City kini cuma tertinggal empat poin."},
+  {"type": "stat", "label": "LIGA INGGRIS · PEKAN 14", "kicker": "ANDY ROBERTSON", "num": "64", "lines": ["ASSIST", "SAMAI REKOR BEK"], "accent": [], "size": 300, "instant": true,
+   "sub": "milik Alexander-Arnold di Liga Inggris",
+   "say": "Assist Robertson jadi yang keenam puluh empat, menyamai rekor bek Alexander-Arnold."},
+  {"type": "cta", "label": "PERSAINGAN JUARA", "lines": ["ARSENAL JUARA?"], "accent": [0], "sub": "A. Tetap juara · B. City menyalip", "size": 110,
+   "say": "Arsenal tetap juara atau City menyalip? Komen dan follow!"}
+ ]
+}

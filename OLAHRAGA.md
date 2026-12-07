@@ -128,3 +128,9 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Inisial tim Indonesia: SBY (Persebaya), BDG (Persib). Berita Super League sore terbit 17.20-17.55 WIB. Sumber: detikSport, Antara Jabar, tvOnenews; derby: VAVEL, Khel Now, Sports Mole.
   WebFetch langsung tak tersedia -> pakai agent web-fetch. Media id Reel 17946228045387401, story 18121886836801807. Pengikut 18, belum ada komentar.
   PAGI 7 Des: verifikasi skor derby Tottenham-Arsenal -> Reel "Hasil Semalam" (serial preview -> hasil).
+- 2026-12-07 (data 30 hari): Reel pagi Chelsea 3-0 Liverpool (6 Des) reach 112 / tonton 9,9 dtk / 1 share pertama; Morant (siang 6 Des) 99 / 8,7 dtk;
+  Arhan kartu merah 115 / 11,0 dtk. -> Reel bernarasi 26-35 dtk konsisten 100+ reach & 8-11 dtk tonton; serial preview -> hasil big match bekerja. Persib comeback (malam) 19 (baru ~20 jam).
+  Pengikut 18 (stagnan 9 hari), belum ada komentar. Perlu pemicu follow: CTA follow di adegan akhir sudah ada; coba sebut "serial besok" (alasan follow) di narasi CTA.
+- 2026-12-07 (pagi): Reel 26 dtk (Piper) "Spurs 1-1 Arsenal" (Kudus 37' assist Robertson, Gabriel 74' sundulan dari FK Rice) + "4 seri beruntun di PL" + klasemen 31/27/20 + Robertson 64 assist samai rekor bek + CTA A/B.
+  Sumber: Al Jazeera live blog, ESPN/PA report 401879209 (klasemen lengkap), ANTARA Sumbar, Opta Analyst (theanalyst.com: fakta & rekor, bagus). Pencarian standar memunculkan derby LAMA (Feb 2026, Apr 2024)
+  -> untuk hasil semalam pakai WebSearch "extended" + bulan/tahun. Kompas robots, kickoff.com/rri/bolaskor gagal diambil. Serie A Minggu tidak terverifikasi -> dibuang.
