@@ -139,3 +139,8 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Caruso bola keluar 10 dtk tersisa, Lakers 18-5. Angle REVANS/lawan lama -> pantau vs Morant "mantan tim". Sumber: CBS LA (AP) + Bleacher Report; legionreport judul saja.
   ESPN recap & VAVEL tersimpan versi PRA-LAGA (cache) -> tidak bisa dipakai pagi WIB; CBS News (AP) + Bleacher Report bisa. Wizards-Knicks skor akhir tak terverifikasi -> dibuang.
   Media id 18342402331276200. Pengikut 18, belum ada komentar. ElevenLabs FREE (sisa ~8.400 karakter) -> Piper.
+- 2026-12-07 (malam): Senin tanpa EPL (hanya ACL Elite, Serie A Venezia-Sassuolo/Fiorentina-Cagliari, La Liga Sevilla-Malaga) -> Reel 33,3 dtk (Piper) rekap kejutan
+  Super League "No. 17 jegal No. 2" (PSS 3-2 Persita: Persita unggul 2-1 babak 1, Fornazari 51'/Tocantins 55') + klasemen + fakta "0 tim 4 besar menang" + teaser Sevilla-Malaga 03.00 WIB;
+  story jadwal 3 laga dini hari. Pola: malam sepi -> rekap kejutan Super League pekan berjalan yang belum dibahas. Hook 2 baris lebar ("JEGAL NO. 2") pecah jadi 4 baris -> pakai 3 baris pendek.
+  Sumber: aktualtangerang + IDN Times + lintasbalikpapan (genpi/rbtv.disway gagal); jam kick-off: footballpredictions + starting11 + fantacalcio + sport-flash + surabayainside.
+  Insiden pemukulan pasca Persebaya-Persib dihindari (kekerasan). Media id Reel 18110727932366778, story 18102523817558306. Belum ada komentar. Pengikut 18.
