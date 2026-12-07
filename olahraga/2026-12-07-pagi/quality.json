@@ -1,23 +1,69 @@
 {
  "sesi": "2026-12-07 pagi (07.30 WIB)",
- "konten": ["Reel 26,0 dtk 'Hasil Semalam': Tottenham 1-1 Arsenal (Kudus 37', Gabriel 74'), Arsenal 4 seri beruntun di PL, klasemen (31/27/20), Robertson 64 assist samai rekor bek, CTA A/B"],
- "angle_kandidat": [
-  {"judul": "Spurs 1-1 Arsenal, Arsenal seri 4x beruntun", "alasan": "big match terbesar akhir pekan, lanjutan serial preview semalam; DIPILIH"},
-  {"judul": "Robertson samai rekor assist bek Alexander-Arnold", "alasan": "fakta unik; dipakai sebagai adegan 5"},
-  {"judul": "Milan & Juventus menang (Serie A)", "alasan": "skor tidak terverifikasi 2 sumber (halaman gagal diambil) -> dibuang"}
+ "konten": [
+  "Reel 26,0 dtk 'Hasil Semalam': Tottenham 1-1 Arsenal (Kudus 37', Gabriel 74'), Arsenal 4 seri beruntun di PL, klasemen (31/27/20), Robertson 64 assist samai rekor bek, CTA A/B"
  ],
- "nilai": {"HOOK": 5, "AKURASI": 5, "KECEPATAN_RELEVANSI": 5, "VISUAL": 4, "AUDIO": 4, "BAHASA": 5},
+ "angle_kandidat": [
+  {
+   "judul": "Spurs 1-1 Arsenal, Arsenal seri 4x beruntun",
+   "alasan": "big match terbesar akhir pekan, lanjutan serial preview semalam; DIPILIH"
+  },
+  {
+   "judul": "Robertson samai rekor assist bek Alexander-Arnold",
+   "alasan": "fakta unik; dipakai sebagai adegan 5"
+  },
+  {
+   "judul": "Milan & Juventus menang (Serie A)",
+   "alasan": "skor tidak terverifikasi 2 sumber (halaman gagal diambil) -> dibuang"
+  }
+ ],
+ "nilai": {
+  "HOOK": 5,
+  "AKURASI": 5,
+  "KECEPATAN_RELEVANSI": 5,
+  "VISUAL": 4,
+  "AUDIO": 4,
+  "BAHASA": 5
+ },
  "rata_rata": 4.67,
  "audio": "Piper komentator (ElevenLabs tier FREE; unduhan diblokir proxy sejak 4 Des). max -0.9 dB, mean -15.1 dB",
  "durasi_detik": 26.0,
  "sumber_data": {
-  "Tottenham 1-1 Arsenal; Kudus 37', Gabriel 74'": ["Al Jazeera live blog 6/12/2026", "ESPN/PA report 401879209", "ANTARA Sumbar 794135", "iNews (Kudus 37')"],
-  "Assist Robertson (Kudus) & Rice (Gabriel, tendangan bebas, sundulan)": ["ESPN", "Opta Analyst", "ANTARA Sumbar"],
-  "Arsenal 4 seri beruntun di Liga Inggris": ["Opta Analyst", "ESPN"],
-  "Klasemen: Arsenal 31, unggul 4 dari City (27); Tottenham 10, 20 poin": ["ESPN", "ANTARA Sumbar"],
-  "Robertson 64 assist samai rekor bek Alexander-Arnold": ["Opta Analyst", "ESPN"]
+  "Tottenham 1-1 Arsenal; Kudus 37', Gabriel 74'": [
+   "Al Jazeera live blog 6/12/2026",
+   "ESPN/PA report 401879209",
+   "ANTARA Sumbar 794135",
+   "iNews (Kudus 37')"
+  ],
+  "Assist Robertson (Kudus) & Rice (Gabriel, tendangan bebas, sundulan)": [
+   "ESPN",
+   "Opta Analyst",
+   "ANTARA Sumbar"
+  ],
+  "Arsenal 4 seri beruntun di Liga Inggris": [
+   "Opta Analyst",
+   "ESPN"
+  ],
+  "Klasemen: Arsenal 31, unggul 4 dari City (27); Tottenham 10, 20 poin": [
+   "ESPN",
+   "ANTARA Sumbar"
+  ],
+  "Robertson 64 assist samai rekor bek Alexander-Arnold": [
+   "Opta Analyst",
+   "ESPN"
+  ]
  },
- "dibuang": ["possession/tembakan (tak ada di sumber terbaca)", "5 seri beruntun semua ajang (1 sumber)", "Spurs 9 laga tanpa menang vs Arsenal (angka 1 sumber)", "Liverpool 25 poin (1 sumber)", "hasil Serie A/La Liga Minggu (tak terverifikasi)"],
+ "dibuang": [
+  "possession/tembakan (tak ada di sumber terbaca)",
+  "5 seri beruntun semua ajang (1 sumber)",
+  "Spurs 9 laga tanpa menang vs Arsenal (angka 1 sumber)",
+  "Liverpool 25 poin (1 sumber)",
+  "hasil Serie A/La Liga Minggu (tak terverifikasi)"
+ ],
  "komentar_dibalas": 0,
- "pengikut": 18
+ "pengikut": 18,
+ "posting": {
+  "instagram_media_id": "18035889176752567",
+  "waktu": "~08.05 WIB"
+ }
 }

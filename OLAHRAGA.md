@@ -133,4 +133,5 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Pengikut 18 (stagnan 9 hari), belum ada komentar. Perlu pemicu follow: CTA follow di adegan akhir sudah ada; coba sebut "serial besok" (alasan follow) di narasi CTA.
 - 2026-12-07 (pagi): Reel 26 dtk (Piper) "Spurs 1-1 Arsenal" (Kudus 37' assist Robertson, Gabriel 74' sundulan dari FK Rice) + "4 seri beruntun di PL" + klasemen 31/27/20 + Robertson 64 assist samai rekor bek + CTA A/B.
   Sumber: Al Jazeera live blog, ESPN/PA report 401879209 (klasemen lengkap), ANTARA Sumbar, Opta Analyst (theanalyst.com: fakta & rekor, bagus). Pencarian standar memunculkan derby LAMA (Feb 2026, Apr 2024)
-  -> untuk hasil semalam pakai WebSearch "extended" + bulan/tahun. Kompas robots, kickoff.com/rri/bolaskor gagal diambil. Serie A Minggu tidak terverifikasi -> dibuang.
+  -> untuk hasil semalam pakai WebSearch "extended" + bulan/tahun. Kompas robots, kickoff.com/rri/bolaskor gagal diambil. Serie A Minggu tidak terverifikasi -> dibuang. Media id 18035889176752567. Pengikut 18.
+  MALAM 7 Des: cek laga Senin (EPL MNF / Super League sore) + NBA siang.
