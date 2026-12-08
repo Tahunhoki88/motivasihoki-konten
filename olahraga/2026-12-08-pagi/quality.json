@@ -1,0 +1,22 @@
+{
+ "sesi": "2026-12-08 pagi (07.30 WIB)",
+ "konten": ["Reel 28,8 dtk (Piper) 'Jay Idzes 10 orang sejak 18'' Venezia 2-1 Sassuolo + Sevilla 6-1 Malaga (serial teaser semalam) + Malaga 15 laga tanpa menang + CTA A/B"],
+ "angle_kandidat": [
+  {"judul":"Jay Idzes: Sassuolo 10 orang sejak menit 18, kalah 1-2","alasan":"kapten Timnas Indonesia, paling dekat penonton Indonesia; DIPILIH sebagai hook"},
+  {"judul":"Sevilla 6-1 Malaga","alasan":"skor besar, lanjutan teaser Reel malam 7 Des; jadi adegan kedua"},
+  {"judul":"Fiorentina vs Cagliari","alasan":"skor tak terverifikasi 2 sumber; dibuang"}
+ ],
+ "nilai": {"HOOK":5,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},
+ "rata_rata": 4.67,
+ "audio": "Piper komentator (ElevenLabs FREE, sisa 8.416 karakter; unduhan content_url diblokir proxy). max -1.0 dB, mean -14.7 dB",
+ "durasi_detik": 28.8,
+ "sumber_data": {
+  "Venezia 2-1 Sassuolo; Bowie 11', Adorante 48' & 73'": ["football-italia.net 7 Des", "liga.id 8 Des 07.00 WIB", "hasanah.id 8 Des"],
+  "Kartu merah Bowie 18' (VAR)": ["football-italia.net", "hasanah.id"],
+  "Jay Idzes starter, main 90 menit": ["liga.id", "hasanah.id", "football-italia.net (starting XI)"],
+  "Sassuolo 9 poin": ["liga.id (17., 9 poin)", "football-italia.net (9 poin pra-laga, kalah)"],
+  "Sevilla 6-1 Malaga; Vargas 8'/68', Salas bd 13', Suazo 30', Fofana 50', Peque 81', Romero 85'": ["La Nacion 7 Des", "VAVEL 8 Des", "Costa del Sol Online", "The Library", "wire.report (skor)"],
+  "Sevilla ke-5 (25 poin), Malaga juru kunci 5 poin, 0 menang dari 15": ["La Nacion", "VAVEL", "The Library", "Costa del Sol"]
+ },
+ "dibuang": ["rating Idzes 6,6 (1 sumber)", "Venezia 10 poin/keluar zona degradasi (angka pra/pasca ambigu)", "Sevilla 6 gol kandang pertama sejak 2016 (1 sumber)", "Sassuolo kalah 5 dari 6 (1 sumber)"]
+}

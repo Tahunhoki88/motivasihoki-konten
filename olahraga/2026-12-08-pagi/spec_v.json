@@ -1,0 +1,187 @@
+{
+ "sport": "bola",
+ "username": "motivasihoki",
+ "label": "SERIE A · PEKAN 14",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 12,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "JAY IDZES",
+    "10 ORANG",
+    "SEJAK 18'"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "Venezia 2-1 Sassuolo",
+   "size": 140,
+   "instant": true,
+   "say": "Jay Idzes dan Sassuolo harus main sepuluh orang sejak menit delapan belas!",
+   "speech": [
+    0.25,
+    4.149
+   ],
+   "dur": 4.75
+  },
+  {
+   "type": "score",
+   "home": [
+    "VEN",
+    "Venezia",
+    [
+     30,
+     90,
+     70
+    ]
+   ],
+   "away": [
+    "SAS",
+    "Sassuolo",
+    [
+     40,
+     110,
+     60
+    ]
+   ],
+   "hs": 2,
+   "as": 1,
+   "events": [
+    [
+     "11'",
+     "Bowie (Sassuolo)"
+    ],
+    [
+     "18'",
+     "Kartu merah Bowie"
+    ],
+    [
+     "48'",
+     "Adorante (Venezia)"
+    ],
+    [
+     "73'",
+     "Adorante (Venezia)"
+    ]
+   ],
+   "instant": true,
+   "say": "Bowie cetak gol, tujuh menit kemudian malah kartu merah.",
+   "speech": [
+    0.25,
+    3.274
+   ],
+   "dur": 3.87
+  },
+  {
+   "type": "stat",
+   "kicker": "JAY IDZES",
+   "num": "90'",
+   "lines": [
+    "MAIN PENUH",
+    "DI JANTUNG BERTAHAN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Sassuolo tertahan di 9 poin",
+   "say": "Idzes main penuh, tapi dua gol Adorante membalikkan keadaan.",
+   "speech": [
+    0.25,
+    3.82
+   ],
+   "dur": 4.42
+  },
+  {
+   "type": "score",
+   "label": "LA LIGA · DERBI ANDALUSIA",
+   "home": [
+    "SEV",
+    "Sevilla",
+    [
+     150,
+     40,
+     48
+    ]
+   ],
+   "away": [
+    "MAL",
+    "Malaga",
+    [
+     40,
+     80,
+     150
+    ]
+   ],
+   "hs": 6,
+   "as": 1,
+   "events": [
+    [
+     "8'",
+     "Vargas"
+    ],
+    [
+     "13'",
+     "Bunuh diri Salas"
+    ],
+    [
+     "30'",
+     "Suazo"
+    ],
+    [
+     "50'",
+     "Fofana"
+    ],
+    [
+     "68'+",
+     "Vargas, Peque, Romero"
+    ]
+   ],
+   "instant": true,
+   "say": "Di Spanyol, derbi Andalusia jadi pesta. Sevilla hajar Malaga enam satu!",
+   "speech": [
+    0.25,
+    4.739
+   ],
+   "dur": 5.34
+  },
+  {
+   "type": "stat",
+   "label": "LA LIGA",
+   "kicker": "MALAGA",
+   "num": "15",
+   "lines": [
+    "LAGA",
+    "TANPA MENANG"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Juru kunci, 5 poin · Sevilla naik ke-5",
+   "say": "Malaga kini lima belas laga tanpa menang, terpuruk di dasar klasemen.",
+   "speech": [
+    0.25,
+    4.212
+   ],
+   "dur": 4.81
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "SASSUOLO AMAN?"
+   ],
+   "accent": [
+    0
+   ],
+   "sub": "A. Aman · B. Bahaya",
+   "size": 110,
+   "say": "Sassuolo bisa lolos dari zona bawah? Jawab A atau B, dan follow buat rekap besok!",
+   "speech": [
+    0.25,
+    5.008
+   ],
+   "dur": 5.61
+  }
+ ]
+}
