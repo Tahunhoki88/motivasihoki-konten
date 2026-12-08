@@ -1,0 +1,115 @@
+{
+ "sport": "basket",
+ "username": "motivasihoki",
+ "label": "NBA · MUSIM REGULER",
+ "voice_style": "komentator",
+ "cover_scene": 0,
+ "seed": 8,
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "CURRY KEMBALI",
+    "47 POIN"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "setelah absen 9 laga karena cedera",
+   "size": 130,
+   "instant": true,
+   "say": "Absen sembilan laga, Stephen Curry kembali dengan empat puluh tujuh poin!"
+  },
+  {
+   "type": "stat",
+   "kicker": "TRIPOIN CURRY",
+   "num": "9/12",
+   "lines": [
+    "TEMBAKAN TIGA ANGKA"
+   ],
+   "accent": [],
+   "size": 280,
+   "instant": true,
+   "sub": "7 tripoin pertamanya masuk semua",
+   "say": "Sembilan dari dua belas tripoin, tujuh yang pertama masuk semua."
+  },
+  {
+   "type": "stat",
+   "kicker": "ZION WILLIAMSON",
+   "num": "29",
+   "lines": [
+    "POIN · 9 REBOUND"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "Pelicans sempat unggul 105-100",
+   "say": "Tapi Zion dua puluh sembilan poin, Pelicans sempat unggul lima."
+  },
+  {
+   "type": "score",
+   "home": [
+    "NOP",
+    "Pelicans",
+    [
+     120,
+     85,
+     35
+    ]
+   ],
+   "away": [
+    "GSW",
+    "Warriors",
+    [
+     30,
+     70,
+     150
+    ]
+   ],
+   "hs": 119,
+   "as": 120,
+   "events": [
+    [
+     "GSW",
+     "Curry 47"
+    ],
+    [
+     "NOP",
+     "Zion 29"
+    ],
+    [
+     "GSW",
+     "Layup penentu Bassey"
+    ]
+   ],
+   "instant": true,
+   "say": "Di menit terakhir, layup Bassey bawa Warriors menang seratus dua puluh, seratus sembilan belas."
+  },
+  {
+   "type": "stat",
+   "kicker": "REKOR NBA",
+   "num": "156",
+   "lines": [
+    "LAGA DENGAN 7+ TRIPOIN"
+   ],
+   "accent": [],
+   "size": 300,
+   "instant": true,
+   "sub": "terdekat Klay Thompson: 57 laga",
+   "say": "Laga ke seratus lima puluh enam Curry dengan tujuh tripoin lebih. Rekor NBA."
+  },
+  {
+   "type": "cta",
+   "lines": [
+    "CURRY",
+    "MASIH ELITE?"
+   ],
+   "accent": [
+    1
+   ],
+   "sub": "A: Masih  atau  B: Sudah lewat",
+   "size": 120,
+   "say": "Curry masih elite? Jawab A atau B, dan follow buat rekap NBA tiap siang!"
+  }
+ ]
+}

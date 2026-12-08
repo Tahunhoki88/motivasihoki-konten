@@ -1,0 +1,23 @@
+{
+ "sesi": "2026-12-08 siang (13.30 WIB)",
+ "konten": "Reel 30,6 dtk (Piper): Curry 47 poin saat kembali dari cedera, Warriors 120-119 Pelicans",
+ "angle_kandidat": [
+  {"judul":"Curry kembali, 47 poin, menang 1 poin","alasan":"bintang NBA paling terkenal di Indonesia + comeback + laga 1 poin; DIPILIH"},
+  {"judul":"Pacers 138-110 Heat","alasan":"skor besar tapi kurang ramai"},
+  {"judul":"Nets 118-91 Bulls","alasan":"kurang menarik"}
+ ],
+ "nilai": {"HOOK":5,"AKURASI":5,"KECEPATAN_RELEVANSI":5,"VISUAL":4,"AUDIO":4,"BAHASA":5},
+ "rata_rata": 4.67,
+ "suara": "Piper komentator (ElevenLabs FREE, sisa 8.416 karakter; unduhan content_url diblokir proxy)",
+ "audio": {"durasi": 30.6, "max_volume_db": -1.0, "mean_volume_db": -14.5},
+ "sumber": {
+  "Warriors 120-119 Pelicans, 7 Des (AS)": ["AP via WHIO", "AP via ESPN", "Bleacher Report", "ClutchPoints"],
+  "Curry 47 poin, 9/12 tripoin, 7 pertama masuk": ["AP (WHIO/ESPN)", "ClutchPoints", "Bleacher Report"],
+  "absen 9 laga (robekan otot oblique)": ["AP", "Bleacher Report", "ClutchPoints"],
+  "Zion 29 poin 9 rebound; Pelicans 105-100; 119-118 menit terakhir": ["AP (WHIO/ESPN)", "ClutchPoints"],
+  "layup Bassey penentu 120-119": ["AP", "Bleacher Report", "ClutchPoints"],
+  "156 laga 7+ tripoin, Klay 57": ["Bleacher Report", "ClutchPoints"]
+ },
+ "dibuang": ["Warriors 12-10 & menang tandang pertama dalam 40 hari (1 sumber)", "klub 47 poin usia 38+ bersama LeBron/Jordan/Crawford (1 sumber)", "asis Curry ke Bassey (1 sumber)"],
+ "komentar_dibalas": 0
+}
