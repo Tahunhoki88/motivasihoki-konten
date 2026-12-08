@@ -144,3 +144,11 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   story jadwal 3 laga dini hari. Pola: malam sepi -> rekap kejutan Super League pekan berjalan yang belum dibahas. Hook 2 baris lebar ("JEGAL NO. 2") pecah jadi 4 baris -> pakai 3 baris pendek.
   Sumber: aktualtangerang + IDN Times + lintasbalikpapan (genpi/rbtv.disway gagal); jam kick-off: footballpredictions + starting11 + fantacalcio + sport-flash + surabayainside.
   Insiden pemukulan pasca Persebaya-Persib dihindari (kekerasan). Media id Reel 18110727932366778, story 18102523817558306. Belum ada komentar. Pengikut 18.
+- 2026-12-08 (data 30 hari): PSS 3-2 Persita (malam 7 Des, rekap kejutan Super League) reach 110 / tonton 8,6 dtk / 1 share; Spurs 1-1 Arsenal 103 / 6,9 dtk;
+  Lakers-Thunder (siang 7 Des) baru 25 (NBA siang mulai melemah vs bola: Morant 99, Luka 35, Lakers 25). Persib comeback naik ke 61.
+  -> Reel bola bernarasi 26-35 dtk stabil ~100+ reach; konten Indonesia tetap terkuat. Pengikut 18 (stagnan 10 hari), belum ada komentar. TikTok belum tersambung.
+- 2026-12-08 (pagi): Reel 28,8 dtk (Piper) hook "JAY IDZES / 10 ORANG / SEJAK 18'" (Venezia 2-1 Sassuolo: Bowie 11' lalu merah 18' VAR, Adorante 48'/73', Idzes 90 mnt)
+  + Sevilla 6-1 Malaga (serial dari teaser semalam) + "Malaga 15 laga tanpa menang" + CTA A/B. Pertama kali angle PEMAIN DIASPORA/TIMNAS DI EROPA -> pantau vs Persib/Persija.
+  Sumber: football-italia + liga.id + hasanah.id (Idzes); La Nacion + VAVEL + Costa del Sol + The Library (Sevilla). rri.co.id, demokratis, scotsman gagal diambil.
+  Adegan "score" maks 5 event (7 event menabrak subtitle) -> gabung gol akhir ("68'+", "Vargas, Peque, Romero"). Hook 3 baris: baris ke-3 <= 9 karakter.
+  Rating pemain (SofaScore/FotMob via liga.id) biasanya 1 sumber -> jangan ditulis. Media id 17949166611083551.
