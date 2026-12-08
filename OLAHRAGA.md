@@ -152,3 +152,8 @@ Pemilik: "konten harian kurang menarik — tidak ada suara, slide terlalu cepat,
   Sumber: football-italia + liga.id + hasanah.id (Idzes); La Nacion + VAVEL + Costa del Sol + The Library (Sevilla). rri.co.id, demokratis, scotsman gagal diambil.
   Adegan "score" maks 5 event (7 event menabrak subtitle) -> gabung gol akhir ("68'+", "Vargas, Peque, Romero"). Hook 3 baris: baris ke-3 <= 9 karakter.
   Rating pemain (SofaScore/FotMob via liga.id) biasanya 1 sumber -> jangan ditulis. Media id 17949166611083551.
+- 2026-12-08 (siang): Reel 30,6 dtk (Piper) "Curry kembali 47 poin" (Warriors 120-119 Pelicans: absen 9 laga, 9/12 tripoin, 7 pertama masuk, Zion 29-9, layup Bassey penentu,
+  rekor 156 laga 7+ tripoin vs Klay 57). Kembali ke bintang NBA paling terkenal setelah Lakers-Thunder melemah -> pantau Curry vs Wemby/Morant.
+  Sumber: AP (WHIO + ESPN story) + Bleacher Report + ClutchPoints; ESPN story AP & WHIO bisa diambil pagi WIB. Draf pertama 7 adegan = 39 dtk -> buang 1 adegan & kalimat <= 12 kata -> 30,6 dtk.
+  Dibuang (1 sumber): Warriors 12-10, klub 47 poin usia 38+ (LeBron/Jordan/Crawford). Media id 18116093015271953. Pengikut 18, belum ada komentar.
+  Besok siang (9 Des): semifinal Piala NBA (Spurs-Grizzlies, Celtics-Hawks) -> serial lanjutan Reel Morant/Wemby.
